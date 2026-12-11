@@ -47,8 +47,10 @@ const DEFAULTS = {
 }
 
 let settings = { ...DEFAULTS }
-try { settings = { ...DEFAULTS, ...JSON.parse(fs.readFileSync(SETTINGS_FILE(), 'utf8')) } } catch {}
-const saveSettings = () => fs.writeFileSync(SETTINGS_FILE(), JSON.stringify(settings, null, 1))
+// PET_VIDEO=<recorder.js>: render a video with the real engine; never touches the user's settings
+const VIDEO = process.env.PET_VIDEO
+if (!VIDEO) try { settings = { ...DEFAULTS, ...JSON.parse(fs.readFileSync(SETTINGS_FILE(), 'utf8')) } } catch {}
+const saveSettings = () => VIDEO || fs.writeFileSync(SETTINGS_FILE(), JSON.stringify(settings, null, 1))
 
 let pet, panel, tray
 
@@ -196,7 +198,7 @@ function update(patch) {
   if (patch.petId && !settings.seen.includes(patch.petId)) patch.seen = [...settings.seen, patch.petId]
   settings = { ...settings, ...patch }
   if (settings.party.includes(settings.petId)) settings.party = settings.party.filter((id) => id !== settings.petId)
-  if ('startup' in patch) app.setLoginItemSettings({ openAtLogin: !!patch.startup, path: process.execPath, args: [ROOT] })
+  if ('startup' in patch && !VIDEO) app.setLoginItemSettings({ openAtLogin: !!patch.startup, path: process.execPath, args: [ROOT] })
   saveSettings()
   send('settings', settings)
   buildTray()
@@ -300,6 +302,7 @@ app.whenReady().then(() => {
     }
     return new Response(r.body, { status: r.status, headers: { 'content-type': TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream', 'access-control-allow-origin': '*', 'cache-control': 'max-age=31536000, immutable' } })
   })
+  if (VIDEO) return require(path.resolve(ROOT, VIDEO))({ PETS, STAGES, LIB, ROOT, src: __dirname, update, setPanel: (w) => { panel = w }, setPet: (w) => { pet = w } })
   createPet()
   buildTray()
   startTypingHook()

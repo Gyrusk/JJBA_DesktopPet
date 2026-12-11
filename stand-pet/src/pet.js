@@ -43,11 +43,15 @@ const WALK = 48             // px/s per unit of scale
 const HARD_LANDING = 950    // px/s: faster than this and you hit the ground like a MUGEN knockdown
 const rnd = (a, b) => a + Math.random() * (b - a)
 const pick = (a) => a[Math.floor(Math.random() * a.length)]
-const now = () => performance.now()
+// video mode (pet.html?video): a virtual clock that only moves when the recorder says so
+const VIDEO = new URLSearchParams(location.search).has('video')
+let vclock = VIDEO ? 0 : null
+const now = () => (vclock ?? performance.now())
 
 // ------------------------------------------------------------------ audio
 const voices = new Set()
 function play(url, vol = 1) {
+  if (VIDEO) { if (url) window.__video.log.push({ t: now(), url, vol }); return null }
   if (settings.muted || !url) return null
   const a = new Audio(url)
   a.volume = Math.max(0, Math.min(1, settings.volume * vol))
@@ -209,6 +213,8 @@ let fx = []
 const timers = []
 function after(ms, fn) { timers.push({ at: now() + ms, fn }) }
 function sfx(text, x, y, { color = '#140b16', fill = '#ffd400', size = 46, life = 1100, rise = 40, rot = -0.12, font = 'jp' } = {}) {
+  const half = text.length * size * (font === 'en' ? 0.32 : 0.55) + 12 // keep the whole word on screen
+  x = Math.max(worldLeft() + half, Math.min(worldRight() - half, x))
   fx.push({ kind: 'text', text, x, y, color, fill, size, life, t: 0, rise, rot: rot + rnd(-0.1, 0.1), font })
 }
 function label(text, x, y) { if (text) sfx(text.toUpperCase(), x, y, { size: 26, fill: '#f4efe4', color: '#140b16', life: 1700, rise: 18, rot: -0.05, font: 'en' }) }
@@ -224,6 +230,7 @@ function burst(x, y, life = 380) { fx.push({ kind: 'lines', x, y, t: 0, life, se
 // ------------------------------------------------------------------ desktop overlays (abilities, cut-ins)
 let overlay = null
 async function grab() {
+  if (VIDEO) return window.__video.desk ? [{ x: 0, y: 0, w: W, h: H, bmp: await createImageBitmap(window.__video.desk) }] : []
   try {
     const caps = await window.pet.capture()
     return Promise.all(caps.map(async (c) => ({ ...c, bmp: await createImageBitmap(new Blob([c.jpg], { type: 'image/jpeg' })) })))
@@ -326,10 +333,16 @@ function endOverlay() {
 
 // ------------------------------------------------------------------ fights
 let fighting = false
-async function fight(withId) {
+async function fight(withId, { winner } = {}) {
   if (fighting || overlay || !main || main.state !== 'idle' && main.state !== 'walk') return
   fighting = true
   let rival = withId ? actors.find((x) => x.entry.id === withId) : actors.find((x) => !x.isMain && !x.temp && x.state !== 'air')
+  if (!rival && withId && byId.has(withId)) {
+    rival = await spawn(withId, { temp: true })
+    const f = floorUnder(main.x), side = main.x - f.x1 > f.x2 - main.x ? -1 : 1
+    rival.teleport(Math.max(f.x1 + 90, Math.min(f.x2 - 90, main.x + side * rnd(420, 620))), -80)
+    rival.vy = 500; rival.state = 'air'; rival.alpha = 1; rival.anim('jumpUp') || rival.anim('idle')
+  }
   if (!rival) {
     const rule = RIVALS.find(([me]) => me.test(main.entry.name))
     const pool = pets.filter((p) => p.id !== main.entry.id && (rule ? rule[1].test(p.name) : p.stand))
@@ -371,7 +384,7 @@ async function fight(withId) {
     await wait(rnd(90, 150))
   }
   // the decisive blow
-  const aWins = Math.random() < 0.65
+  const aWins = winner ? winner === 'A' : Math.random() < 0.65
   const win = aWins ? A : B, lose = aWins ? B : A
   for (const x of [A, B]) if (x.stand) { x.stand.phase = 'idle'; x.stand.player = new Player(x.char, x.entry.stand.idle) }
   burst((A.x + B.x) / 2, A.y - A.height * settings.scale * 0.6, 520); shake = 14; hitSound(1); hitSound(1)
@@ -431,7 +444,7 @@ window.pet.on('settings', (s) => {
   if (scaleChanged) for (const a of actors) { a.state = 'air'; a.surf = null; a.vy = 0 } // re-settle at the new size
   fullDirty = true
 })
-window.pet.on('platforms', (p) => { platforms = p })
+window.pet.on('platforms', (p) => { if (!VIDEO) platforms = p })
 window.pet.on('geometry', (g) => { geometry = g; fullDirty = true; for (const a of actors) { a.state = 'air'; a.surf = null } })
 window.pet.on('battery', (b) => { battery = b })
 window.pet.on('paused', (p) => {
@@ -665,7 +678,7 @@ function stepWorld(dt) {
 // ------------------------------------------------------------------ rendering
 const snap = (v) => Math.round(v * DPR) / DPR
 function frame(t) {
-  if (paused) return
+  if (paused || VIDEO) return
   const dt = Math.min(0.1, (t - last) / 1000)
   // pacing: while anything moves, the display's own refresh (vsync; 144/165/200 Hz panels get it all);
   // calm desktop → 60 sim steps; battery → 60 / 30. Calm frames rarely repaint anything anyway.
@@ -976,12 +989,24 @@ setInterval(() => {
   if (!settings.encounters || paused || fighting || overlay || !main || main.busy) return
   if (Math.random() < 0.18) fight()
 }, 4 * 60 * 1000)
-setInterval(() => window.pet.command('stats', { fps: Math.round(fps), actors: actors.length, battery, hz: geometry.hz }), 2000)
+if (!VIDEO) setInterval(() => window.pet.command('stats', { fps: Math.round(fps), actors: actors.length, battery, hz: geometry.hz }), 2000)
 
 // ------------------------------------------------------------------ boot
-await setMain(settings.petId)
-await syncParty()
-requestAnimationFrame(frame)
+if (!VIDEO) { await setMain(settings.petId); await syncParty(); requestAnimationFrame(frame) }
+else window.__video = {
+  log: [], desk: null,
+  get t() { return vclock },
+  advance(ms) {
+    acc += ms / 1000
+    while (acc >= SIM - 1e-9) { vclock += SIM * 1000; stepWorld(SIM); acc -= SIM }
+    render(Math.max(0, acc / SIM))
+  },
+  setPlatforms(p) { platforms = p },
+  setGeometry(g) { geometry = g },
+  set(patch) { settings = { ...settings, ...patch } },
+  setMain, syncParty, jump, think, spawn, remove, summon, rush, signature, ability, fight, knock, walkTo, sfx, label, menacing, burst, spark, impact, cutin, floorUnder,
+  get actors() { return actors }, get main() { return main }, set main(a) { main = a }, get overlay() { return overlay }, get fighting() { return fighting },
+}
 // for the debug runner (PET_STEPS "js" steps)
 window.__pet = { actors, ability: () => ability(main), fight, spawn, remove, summon, rush, signature, knock, floorUnder, get main() { return main }, get fps() { return fps } }
 window.__errors = []
