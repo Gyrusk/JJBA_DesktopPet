@@ -16,3 +16,8 @@ tools/__pycache__/
 tools/cpk.py
 tools/stand_detect.py
 tools/build_roster.py
+
+# installer build: bundled assets and output
+stand-pet/runtime-lib/
+stand-pet/dist/
+brag-output/

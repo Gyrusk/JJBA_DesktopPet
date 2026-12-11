@@ -1008,7 +1008,7 @@ else window.__video = {
   get actors() { return actors }, get main() { return main }, set main(a) { main = a }, get overlay() { return overlay }, get fighting() { return fighting },
 }
 // for the debug runner (PET_STEPS "js" steps)
-window.__pet = { actors, ability: () => ability(main), fight, spawn, remove, summon, rush, signature, knock, floorUnder, get main() { return main }, get fps() { return fps } }
+window.__pet = { actors, ability: () => ability(main), fight, spawn, remove, summon, rush, signature, knock, floorUnder, jump, surfaces, get platforms() { return platforms }, get main() { return main }, get fps() { return fps } }
 window.__errors = []
 window.addEventListener('error', (e) => window.__errors.push(String(e.message)))
 window.addEventListener('unhandledrejection', (e) => window.__errors.push(String(e.reason && e.reason.message || e.reason)))

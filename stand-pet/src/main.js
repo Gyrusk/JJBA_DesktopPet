@@ -10,7 +10,10 @@ const { execFile } = require('child_process')
 
 const { spawn } = require('child_process')
 const ROOT = path.resolve(__dirname, '..')
-const LIB = path.resolve(ROOT, '..', 'assets', 'library')
+// Installed: the bundled library sits next to the app (resources/library). From source: the full extracted library.
+const LIB = app.isPackaged ? path.join(process.resourcesPath, 'library') : path.resolve(ROOT, '..', 'assets', 'library')
+// files a separate process must read can't live inside app.asar
+const UNPACKED = __dirname.replace(/app\.asar(?=[\\/]|$)/, 'app.asar.unpacked')
 const PETS = JSON.parse(fs.readFileSync(path.join(ROOT, 'pets.json'), 'utf8'))
 const STAGES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'stages.json'), 'utf8')) } catch { return [] } })()
 
@@ -21,7 +24,7 @@ const STAGES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 
 app.commandLine.appendSwitch('enable-gpu-rasterization')
 app.commandLine.appendSwitch('enable-zero-copy')
 app.commandLine.appendSwitch('disable-renderer-backgrounding')
-const APP_ICON = path.join(ROOT, 'build', 'icon.ico')
+const APP_ICON = app.isPackaged ? process.execPath : path.join(ROOT, 'build', 'icon.ico')
 app.setAppUserModelId('StandPet')
 const SETTINGS_FILE = () => path.join(app.getPath('userData'), 'settings.json')
 
@@ -36,7 +39,6 @@ const DEFAULTS = {
   idleTaunts: true,
   encounters: true,
   rushKeysPerSec: 7,
-  startup: false,
   arrowPulls: 0,
   seen: [],
   physics: true,
@@ -100,7 +102,7 @@ function createPet() {
 // ---------- window tops become platforms; fullscreen apps hide the layer ----------
 let watcher = null, fullscreen = false
 function startWindowWatch() {
-  const script = path.join(__dirname, 'native', 'windows.ps1')
+  const script = path.join(UNPACKED, 'native', 'windows.ps1')
   watcher = spawn('powershell.exe', ['-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-File', script], {
     env: { ...process.env, STANDPET_PID: String(process.pid) }, windowsHide: true, stdio: ['ignore', 'pipe', 'pipe'],
   })
@@ -198,7 +200,6 @@ function update(patch) {
   if (patch.petId && !settings.seen.includes(patch.petId)) patch.seen = [...settings.seen, patch.petId]
   settings = { ...settings, ...patch }
   if (settings.party.includes(settings.petId)) settings.party = settings.party.filter((id) => id !== settings.petId)
-  if ('startup' in patch && !VIDEO) app.setLoginItemSettings({ openAtLogin: !!patch.startup, path: process.execPath, args: [ROOT] })
   saveSettings()
   send('settings', settings)
   buildTray()
@@ -286,7 +287,7 @@ ipcMain.handle('capture', async () => {
 ipcMain.handle('set-wallpaper', (_, rel) => setWallpaper(rel))
 ipcMain.handle('shortcut', () => {
   const lnk = path.join(app.getPath('desktop'), 'Stand Pet.lnk')
-  return shell.writeShortcutLink(lnk, { target: process.execPath, args: `"${ROOT}"`, cwd: ROOT, description: 'Stand Pet — your Stand lives on the desktop', icon: APP_ICON, iconIndex: 0, appUserModelId: 'StandPet' })
+  return shell.writeShortcutLink(lnk, { target: process.execPath, args: app.isPackaged ? '' : `"${ROOT}"`, cwd: app.isPackaged ? path.dirname(process.execPath) : ROOT, description: 'Stand Pet — your Stand lives on the desktop', icon: APP_ICON, iconIndex: 0, appUserModelId: 'StandPet' })
 })
 
 app.whenReady().then(() => {
@@ -303,6 +304,8 @@ app.whenReady().then(() => {
     return new Response(r.body, { status: r.status, headers: { 'content-type': TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream', 'access-control-allow-origin': '*', 'cache-control': 'max-age=31536000, immutable' } })
   })
   if (VIDEO) return require(path.resolve(ROOT, VIDEO))({ PETS, STAGES, LIB, ROOT, src: __dirname, update, setPanel: (w) => { panel = w }, setPet: (w) => { pet = w } })
+  // Stand Pet never starts itself: clear a start-with-Windows entry an older version may have left behind
+  try { app.setLoginItemSettings(app.isPackaged ? { openAtLogin: false } : { openAtLogin: false, path: process.execPath, args: [ROOT] }) } catch {}
   createPet()
   buildTray()
   startTypingHook()
@@ -345,5 +348,6 @@ function debugRun(dir, script) {
   const run = custom
     ? custom.map(([t, kind, a, b]) => [t, () => kind === 'cmd' ? send('cmd', a, b) : kind === 'shot' ? shot(a === 'panel' ? panel : pet, b) : kind === 'panel' ? (openPanel(a), panel.webContents.on('console-message', log('panel'))) : kind === 'update' ? update(a) : kind === 'tab' ? panel.webContents.send('tab', a) : kind === 'js' ? (b === 'panel' ? panel : pet).webContents.executeJavaScript(a).then((r) => r !== undefined && console.log('[js]', JSON.stringify(r)), (e) => console.log('[js error]', e.message)) : kind === 'quit' ? app.quit() : null])
     : steps[script]
+  fs.writeFileSync(path.join(dir, 'ready.txt'), String(Date.now())) // lets an outside director sync to the step clock
   for (const [t, fn] of run) setTimeout(fn, t)
 }

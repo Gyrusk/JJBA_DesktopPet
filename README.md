@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/shots/desktop.png" alt="Jotaro, Star Platinum, Giorno and Josuke standing on a Cairo street at night" width="100%">
+<img src="docs/shots/desktop.png" alt="Jotaro standing on top of the Windows Calculator while it is dragged across a real Windows 11 desktop, Notepad full of ora ora beside it" width="100%">
 
 # スタンド　STAND PET
 
@@ -9,6 +9,8 @@ They wander along your taskbar, climb onto your windows, summon their Stand when
 fly when you throw them, pick fights with their rivals, and stop time across your whole screen.
 
 <sub>106 characters · 52 Stands wired up · rival fights · 6 desktop-wide Stand abilities · runs at your monitor's refresh rate</sub>
+
+<sub>Every picture here is a frame from one live, unedited run on a real Windows 11 desktop: stock wallpaper, real Notepad and Calculator, real mouse and keyboard.</sub>
 
 </div>
 
@@ -27,6 +29,8 @@ fly when you throw them, pick fights with their rivals, and stop time across you
 
 The screen itself is the stage. Abilities take a frozen picture of your desktop (the pets keep themselves
 out of it) and bend it:
+
+<img src="docs/shots/timestop.png" alt="Star Platinum's time stop: an inverted sphere bursting out over a real desktop, 時よ止まれ" width="100%">
 
 | Stand | What happens to your screen |
 |---|---|
@@ -56,9 +60,9 @@ A manga page, not a dashboard. Right-click any character, click the tray icon or
 
 | | |
 |---|---|
-| <img src="docs/shots/panel-arrow.png" alt="The Bow and Arrow: Giorno revealed"> | **The Arrow.** Pierce, and someone new awakens. Unmet characters come up more often; keep them as your main or add them to the party. |
-| <img src="docs/shots/panel-stages.png" alt="Stage gallery with backdrop and wallpaper buttons"> | **Stages.** 83 stage backdrops from the pack — use one behind the panel or set it as your Windows wallpaper in one click. |
-| <img src="docs/shots/panel-settings.png" alt="Settings: frame rate, fullscreen hiding, live stats"> | **Settings.** Size, volume, physics, window platforms, rivals, typing rush, frame rate, start with Windows, a desktop shortcut — and a live FPS / refresh-rate readout. |
+| <img src="docs/shots/panel-arrow.png" alt="The Bow and Arrow: Stroheim revealed"> | **The Arrow.** Pierce, and someone new awakens. Unmet characters come up more often; keep them as your main or add them to the party. |
+| <img src="docs/shots/panel-stages.png" alt="Stage gallery with backdrop and wallpaper buttons"> | **Stages.** 83 stage backdrops from the pack — use one behind the panel, or set it as your Windows wallpaper with a click (only if you click it — the app never touches your wallpaper on its own). |
+| <img src="docs/shots/panel-settings.png" alt="Settings: frame rate, fullscreen hiding, live stats"> | **Settings.** Size, volume, physics, window platforms, rivals, typing rush, frame rate, a desktop shortcut — and a live FPS / refresh-rate readout. |
 
 ## Built to stay out of your way
 
@@ -71,6 +75,8 @@ A manga page, not a dashboard. Right-click any character, click the tray icon or
   16-thread laptop with a 200 Hz panel: **~6 % of one core idle**, ~100 fps while things are flying.
 - **Gets out of the way.** A fullscreen game or video in front hides the pets entirely (so they never sit
   on top of your game's frames), the lock screen pauses them, and on battery the frame rate drops.
+- **Nothing in the background.** Stand Pet runs only while you have it open; it never registers itself to
+  start with Windows. Quit from the tray and the window watcher, the keyboard hook and everything else stop.
 - **Pixel-exact clicks.** Only the opaque pixels of a character catch the mouse; everything else clicks
   straight through to your desktop.
 
@@ -115,7 +121,7 @@ library yourself from the MUGEN packs you downloaded:
    npm start
    ```
 
-   Then open the panel → *Settings* → **Start with Windows** and **Put a shortcut on the desktop**.
+   Want an icon? Panel → *Settings* → **Put a shortcut on the desktop**.
 
 ## Controls
 
@@ -145,7 +151,7 @@ tools/                     Python, standard library only
   build_stages.py          → stand-pet/stages.json (recombines RGB-split stage layers)
 stand-pet/                 Electron
   src/main.js              transparent always-on-top layer across monitors, tray, hotkeys, settings,
-                           keyboard-rate hook, idle watch, screen capture, wallpaper, start-up
+                           keyboard-rate hook, idle watch, screen capture, wallpaper (on click only)
   src/native/windows.ps1   window tops + fullscreen detection (Win32 EnumWindows / DWM, per-monitor DPI)
   src/sprites.js           MUGEN animation player (60 ticks/s, axis-correct mirroring), alpha-mask hit test
   src/pet.js               the world: physics, AI, Stands, fights, abilities, effects, layered renderer
@@ -168,6 +174,11 @@ $env:PET_SNAPSHOT = "$PWD\shots"; $env:PET_STEPS = '@test/stress.steps.json'; np
 
 `test/stress.js` spawns all 106 characters six at a time, summons, rushes and knocks every one of them
 down, and reports anything that throws, never draws or lands somewhere impossible.
+
+`test/live/director.ps1` is the live test behind the screenshots: it records the real screen (ffmpeg,
+Desktop Duplication + NVENC), opens Notepad and Calculator, starts the app with `test/live/live.steps.json`
+and plays the human part with real input — double-click to summon, typing in Notepad, dragging and closing
+the window a character stands on, grab-and-throw. Then the panel tour, all on one clock.
 
 ## Credits
 

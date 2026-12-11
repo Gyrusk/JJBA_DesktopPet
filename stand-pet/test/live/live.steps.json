@@ -1,0 +1,71 @@
+[
+ [60, "js", "(() => { const p = HTMLMediaElement.prototype.play; window.__slog = []; HTMLMediaElement.prototype.play = function () { window.__slog.push({ t: Date.now(), url: this.src, vol: this.volume }); return p.call(this) }; return 'slog on' })()", "pet"],
+ [120, "update", {"wander": false, "encounters": false, "idleTaunts": false, "party": [], "scale": 2.5, "volume": 1, "muted": false, "windowPlatforms": true, "physics": true}],
+
+ [3900, "js", "(() => { const m = __pet.main; return 'POS ' + Math.round(m.x) + ' ' + Math.round(m.y - m.height * 2.5 * 0.45) })()", "pet"],
+ [20800, "js", "(() => { const m = __pet.main; return 'POS ' + Math.round(m.x) + ' ' + Math.round(m.y - m.height * 2.5 * 0.45) })()", "pet"],
+
+ [13000, "js", "@test/live/jump.js", "pet"],
+ [13500, "js", "@test/live/jump.js", "pet"],
+ [14000, "js", "@test/live/jump.js", "pet"],
+ [14500, "js", "@test/live/jump.js", "pet"],
+
+ [24600, "js", "(() => { const m = __pet.main; if (m.state !== 'idle' && m.state !== 'walk') return 'home: ' + m.state; const x = 1150; m.target = x; m.state = 'walk'; m.facing = Math.sign(x - m.x) || 1; m.anim('walk') || m.anim('idle'); m.nextThink = performance.now() + 4000; return 'home from ' + Math.round(m.x) })()", "pet"],
+ [25600, "js", "(() => { const m = __pet.main; if (m.state !== 'idle' && m.state !== 'walk') return 'home: ' + m.state; const x = 1150; m.target = x; m.state = 'walk'; m.facing = Math.sign(x - m.x) || 1; m.anim('walk') || m.anim('idle'); m.nextThink = performance.now() + 4000; return 'home from ' + Math.round(m.x) })()", "pet"],
+ [27500, "js", "__pet.fight('made_in_mugen/dio', { winner: 'A' }), 'fight'", "pet"],
+
+ [45000, "update", {"party": ["made_in_mugen/giorno", "made_in_mugen/josuke"]}],
+ [48600, "js", "@test/live/walk.js", "pet"],
+ [49200, "cmd", "ability"],
+
+ [57000, "update", {"petId": "made_in_mugen/diavolo"}],
+ [57700, "js", "window.__dropX = 1000, 'x'", "pet"],
+ [57720, "js", "@test/live/drop.js", "pet"],
+ [58300, "js", "@test/live/drop.js", "pet"],
+ [59700, "js", "@test/live/walk.js", "pet"],
+ [60200, "cmd", "ability"],
+
+ [64500, "update", {"petId": "made_in_mugen/kira"}],
+ [65200, "js", "window.__dropX = 1000, 'x'", "pet"],
+ [65220, "js", "@test/live/drop.js", "pet"],
+ [65800, "js", "@test/live/drop.js", "pet"],
+ [66600, "js", "@test/live/walk.js", "pet"],
+ [68600, "cmd", "ability"],
+
+ [72000, "update", {"petId": "made_in_mugen/pucci"}],
+ [72700, "js", "window.__dropX = 1050, 'x'", "pet"],
+ [72720, "js", "@test/live/drop.js", "pet"],
+ [73300, "js", "@test/live/drop.js", "pet"],
+ [74400, "js", "@test/live/walk.js", "pet"],
+ [74900, "cmd", "ability"],
+
+ [81000, "update", {"petId": "made_in_mugen/giorno"}],
+ [81700, "js", "window.__dropX = 900, 'x'", "pet"],
+ [81720, "js", "@test/live/drop.js", "pet"],
+ [82300, "js", "@test/live/drop.js", "pet"],
+ [83800, "cmd", "ability"],
+
+ [87500, "panel"],
+ [87700, "js", "(() => { const p = HTMLMediaElement.prototype.play; window.__slog = []; HTMLMediaElement.prototype.play = function () { window.__slog.push({ t: Date.now(), url: this.src, vol: this.volume }); return p.call(this) }; return 'panel slog on' })()", "panel"],
+ [89500, "shot", "panel", "panel-cast"],
+ [90500, "tab", "arrow"],
+ [91500, "js", "document.querySelector('#pierce').click(), 'pierce'", "panel"],
+ [94000, "shot", "panel", "panel-arrow"],
+ [94500, "tab", "stages"],
+ [96500, "shot", "panel", "panel-stages"],
+ [97000, "tab", "settings"],
+ [97600, "js", "(() => { const el = document.querySelector('.tab:not([hidden])'); el.scrollTop = 520; return 'scrolled' })()", "panel"],
+ [99000, "shot", "panel", "panel-settings"],
+ [99600, "js", "JSON.stringify({ panelLog: window.__slog })", "panel"],
+ [100000, "js", "window.pet.panel('close'), 'closed'", "panel"],
+
+ [101000, "update", {"petId": "made_in_mugen/jotaro", "party": []}],
+ [101700, "js", "window.__dropX = 960, 'x'", "pet"],
+ [101720, "js", "@test/live/drop.js", "pet"],
+ [102300, "js", "@test/live/drop.js", "pet"],
+ [104000, "cmd", "stand"],
+ [105500, "cmd", "win"],
+ [110500, "js", "JSON.stringify({ petLog: window.__slog })", "pet"],
+ [110800, "update", {"wander": true, "encounters": true, "idleTaunts": true, "scale": 2, "volume": 0.7, "party": [], "petId": "made_in_mugen/jotaro", "seen": [], "arrowPulls": 0}],
+ [111500, "quit"]
+]

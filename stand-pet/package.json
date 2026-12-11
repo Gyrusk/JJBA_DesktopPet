@@ -1,17 +1,45 @@
 {
   "name": "stand-pet",
-  "version": "0.1.0",
+  "productName": "Stand Pet",
+  "version": "1.0.0",
   "private": true,
   "description": "A Stand user who lives on your desktop.",
+  "author": "Gyrusk",
   "main": "src/main.js",
   "scripts": {
     "start": "electron .",
-    "pets": "python -I ../tools/build_pets.py"
+    "pets": "python -I ../tools/build_pets.py",
+    "runtime-lib": "python -I ../tools/collect_runtime.py",
+    "dist": "python -I ../tools/collect_runtime.py && electron-builder --win nsis"
   },
   "dependencies": {
     "uiohook-napi": "^1.5.4"
   },
   "devDependencies": {
-    "electron": "^33.2.0"
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.gyrusk.standpet",
+    "productName": "Stand Pet",
+    "copyright": "Personal fan project",
+    "directories": { "output": "dist", "buildResources": "build" },
+    "files": ["src/**/*", "pets.json", "stages.json", "package.json"],
+    "asarUnpack": ["src/native/**"],
+    "extraResources": [{ "from": "runtime-lib", "to": "library" }],
+    "npmRebuild": false,
+    "win": { "target": [{ "target": "nsis", "arch": ["x64"] }], "icon": "build/icon.ico" },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Stand Pet",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico"
+    }
   }
 }

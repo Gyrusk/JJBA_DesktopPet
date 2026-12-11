@@ -200,7 +200,7 @@ function bindControls() {
     e.oninput = () => { $(outs[k]).textContent = fmt[k](+e.value) }
     e.onchange = () => window.pet.update({ [k]: +e.value }) // commit on release: no re-layout storm while dragging
   }
-  for (const k of ['muted', 'wander', 'physics', 'windowPlatforms', 'encounters', 'idleTaunts', 'typingRush', 'hideInFullscreen', 'startup']) {
+  for (const k of ['muted', 'wander', 'physics', 'windowPlatforms', 'encounters', 'idleTaunts', 'typingRush', 'hideInFullscreen']) {
     const e = $('#' + k)
     e.checked = !!settings[k]
     e.onchange = () => window.pet.update({ [k]: e.checked })
