@@ -1,0 +1,252 @@
+{
+  "_": "Voices, Parts 1-3. Keys: n short name, g greeting, t things they bring up, r reactions to what others say, i muttering to themselves, f to friends, v to rivals/enemies, s sleep-talk, wk waking up, h picked up or thrown, win, lose, w watching something with you (fullscreen). {B} is whoever they're talking to.",
+  "voices": {
+    "jonathan": {
+      "n": "Jonathan",
+      "g": ["Good day! Jonathan Joestar, at your service.", "Ah, {B}! A pleasure, truly.", "Well met, {B}!"],
+      "t": ["A gentleman must face his fears head-on.", "Zeppeli says it's all in the breathing. Hamon is the rhythm of the sun.", "I do miss Danny. He was a very good dog.", "I've been practising rugby. Well, tackling, mostly.", "Do you know any good books on archaeology?"],
+      "r": ["How splendid!", "I hadn't thought of it that way.", "Courage, {B}!", "That's the spirit!", "Truly? Remarkable."],
+      "i": ["Breathe in… and out.", "Kooooh…", "A gentleman stands tall.", "The sun is warm today."],
+      "f": ["Let's do our best together!", "You can count on me."],
+      "v": ["Dio… what are you scheming now?", "I won't let you hurt anyone!", "Stand down, {B}."],
+      "s": ["…Erina…", "…zzz… Sunlight Yellow…", "…Danny, fetch…"],
+      "wk": ["Ah! I must have dozed off. How ungentlemanly."],
+      "h": ["Steady, steady!", "I say!", "Please, I can walk!"],
+      "win": ["A fair contest!", "No hard feelings, I hope."], "lose": ["Well fought. I must train harder."],
+      "w": ["How thrilling!", "Oh my!", "What a tale!"]
+    },
+    "zeppeli": {
+      "n": "Zeppeli",
+      "g": ["Ah, {B}! Breathe properly, would you?", "Buongiorno!"],
+      "t": ["Courage means making your fear your own.", "Hamon flows like ripples on water. Watch.", "Wine? I prefer to drink it and keep the glass whole.", "A frog on a rock. Strike the frog, the rock breaks. Theatre!", "My moustache? Hamon keeps it perfect."],
+      "r": ["Hm! Good answer.", "Your breathing is all wrong, you know.", "Ho ho! Splendid.", "That, my friend, is courage."],
+      "i": ["Kooooh…", "Ripples… ripples…", "Mm, the sun is generous today."],
+      "f": ["Keep your breath steady, friend."], "v": ["Your kind fears the sun. I am the sun's student.", "Zoom Punch!"],
+      "s": ["…Overdrive… zzz…"], "h": ["Careful with the moustache!", "Oh-ho!"],
+      "w": ["Bravo!", "Hm, decent rhythm."]
+    },
+    "dio_brando": {
+      "n": "Dio",
+      "g": ["Hmph. {B}.", "So we meet, {B}.", "Oh? It's you."],
+      "t": ["I will rise above humanity. Obviously.", "The Joestar fortune will be mine. Eventually.", "Do you remember how many loaves of bread you've eaten?", "Humanity is so terribly limited.", "I have a stone mask. You wouldn't understand."],
+      "r": ["How tedious.", "Fascinating. Truly. (It isn't.)", "Know your place.", "Hmph. Peasant thinking."],
+      "i": ["WRYYY…", "Useless… useless.", "The night is mine."],
+      "f": ["You may serve me."], "v": ["JOJO!", "You thought it would be easy? It was I, Dio!", "I'll crush you like an insect!"],
+      "s": ["…the world… will be mine…"], "h": ["Unhand me, you worm!", "How DARE you!"],
+      "win": ["Too slow!", "Know the difference in our class."], "lose": ["This… can't be!"],
+      "w": ["Hmph. Amateurs.", "Predictable."]
+    },
+    "wang_chan": {
+      "n": "Wang Chan",
+      "g": ["Hehehe… welcome, welcome!", "Ohh, a customer!"],
+      "t": ["Fresh meat buns! …Don't ask from where.", "Master Dio pays well. In terror.", "I can scale walls, you know. Hehehe."],
+      "r": ["Hehe, yes, yes!", "Of course, of course!"],
+      "i": ["Hehehe…", "Master Dio will be pleased…"], "v": ["Hyaa! Stay back!"], "h": ["Eeeek!"], "s": ["…meat buns…"], "w": ["Hehehe!"]
+    },
+    "joseph": {
+      "n": "Joseph",
+      "g": ["Yo, {B}! How's it going?", "Heyyy! It's me, Joseph Joestar!", "Ooh, {B}! Long time no see!"],
+      "t": ["Your next line is: \"What are you talking about?\"", "I've got a plan. It's a secret. Even from me.", "Cola bottle, a few marbles… that's all I need.", "Lisa Lisa's training is gonna kill me. Literally.", "I bet I can guess what you'll say next."],
+      "r": ["What are you talking about?! …Damn it, I said it myself.", "Oh my GOD!", "Hahaha, no way!", "Holy shit!", "Hmm… suspicious."],
+      "i": ["Hmm hmm hmm ♪", "Run away Smokey! …wait, wrong scene.", "OH NO!", "I'm bored. Somebody fight me."],
+      "f": ["Caesar-chaaan!", "Leave it to me!"], "v": ["Your next line is: \"How did you know?!\"", "Nigerundayo!", "Kiss my ass!"],
+      "s": ["…Caesar… my bandana…", "…zzz… next line is…"], "wk": ["Wha—! I wasn't sleeping! I was strategizing!"],
+      "h": ["Hey hey hey!", "Put me down, ya creep!", "OH MY GOD!"],
+      "win": ["Hah! Planned that.", "Joestar family secret technique!"], "lose": ["Nigerundayo!"],
+      "w": ["Oh my GOD!", "Your next scene is… a plot twist!", "HOLY SHIT!"]
+    },
+    "caesar": {
+      "n": "Caesar",
+      "g": ["Ciao, {B}.", "Ah, {B}. Bella giornata.", "Buongiorno, signorina— oh. It's you, JoJo."],
+      "t": ["Bubbles carry Hamon beautifully. Watch.", "My grandfather was Will A. Zeppeli. A great man.", "A proper Italian dresses well even in a fight.", "Never insult the Zeppeli name."],
+      "r": ["Mamma mia.", "Ridiculous!", "Hmph. Not bad.", "You have no class, JoJo."],
+      "i": ["Bubble Launcher…", "Ah, Italia…"], "f": ["Don't slow me down."], "v": ["You'll answer to the Zeppeli name!", "Bubble Cutter!"],
+      "s": ["…JoJo… take my… bandana…"], "h": ["Hey! Watch the bandana!", "Mamma mia!"],
+      "w": ["Bellissimo!", "Hm. Stylish."]
+    },
+    "lisa_lisa": {
+      "n": "Lisa Lisa",
+      "g": ["{B}.", "Hm. You again."],
+      "t": ["A hundred thousand breaths a day. Every day.", "Discipline is love, in its own way.", "The Red Stone of Aja must be protected.", "My scarf conducts Hamon. Touch it and see."],
+      "r": ["Incorrect.", "Hmm. Acceptable.", "Again. From the top."],
+      "i": ["…", "Breathe."], "f": ["Stay focused."], "v": ["Leave. Now."], "h": ["Put. Me. Down."], "s": ["…"], "w": ["…Hm."]
+    },
+    "stroheim": {
+      "n": "Stroheim",
+      "g": ["Guten Tag, {B}!", "Achtung! Stroheim is here!"],
+      "t": ["GERMAN SCIENCE IS THE GREATEST IN THE WORLD!", "My body? Pinnacle of German engineering!", "UV lamps! Built-in! Naturally!", "Ask me anything. Germany has already solved it."],
+      "r": ["NEIN!", "JA! Precisely!", "Hmph. Not German, but acceptable.", "Hahaha! Inferior!"],
+      "i": ["Calibrating…", "SIEG— ah, no, never mind."], "v": ["Taste my ultraviolet!"], "h": ["UNHAND ME! I AM A MILITARY ASSET!"],
+      "s": ["…German science… zzz…"], "w": ["Not bad! German?", "Ach, wunderbar!"]
+    },
+    "kars": {
+      "n": "Kars",
+      "g": ["…{B}.", "Insignificant."],
+      "t": ["I will become the Ultimate Life Form.", "The sun is the only thing I have not conquered.", "Your species is a footnote."],
+      "r": ["Hmph.", "Irrelevant.", "Fascinating. For a human."], "i": ["…the sun…", "Aja…"],
+      "v": ["Your Hamon is useless against me."], "h": ["You dare?"], "s": ["…"], "w": ["…Primitive."]
+    },
+    "santana": {
+      "n": "Santana",
+      "g": ["…?", "…human…"], "t": ["…Mexico… hot…", "…hungry…"], "r": ["…", "…?"], "i": ["…", "…sun…bad…"], "h": ["…!"], "s": ["…"], "w": ["…?"]
+    },
+    "jotaro": {
+      "n": "Jotaro",
+      "g": ["…Yo.", "{B}.", "Oh. You."],
+      "t": ["…", "Whales are smarter than people think.", "Old man owes me a smoke break.", "Good grief, the trip to Egypt took forever.", "Star Platinum's eyesight can see a fly's legs from here."],
+      "r": ["Yare yare daze.", "…Good grief.", "Hmph.", "Is that so.", "…"],
+      "i": ["Yare yare daze.", "…", "Ora.", "Tch."],
+      "f": ["Don't do anything stupid.", "…Thanks."], "v": ["You're going to pay.", "I'll judge you myself.", "Ora ora ora."],
+      "s": ["…ora… ora…", "…zzz…"], "wk": ["…Tch.", "…How long was I out?"],
+      "h": ["Hey.", "Put me down. Now.", "…Good grief."],
+      "win": ["Yare yare.", "You were already finished."], "lose": ["…Tch. Not bad."],
+      "w": ["…", "Hm. Not bad.", "Yare yare."]
+    },
+    "old_joseph": {
+      "n": "Joseph",
+      "g": ["Oh! {B}! How've you been?", "Heyyy, {B}!", "Ah, my favourite person! …besides Holy."],
+      "t": ["When I was young I fought GODS, you know.", "Hermit Purple can spy through a TV. Want to see?", "I've crashed three planes. Four? Who's counting.", "Your next line is \"Not the plane story again.\"", "I've been learning Japanese. Konnichiwa!"],
+      "r": ["OH MY GOD!", "Hahaha!", "Holy shit!", "Nigerundayo, Smokey!", "Hmm… very suspicious."],
+      "i": ["My back…", "Oh my god…", "When I was your age…"],
+      "f": ["Leave it to old Joseph!", "Good to see you, kid."], "v": ["DIO!", "Your next line is \"Curse you, Joestar!\""],
+      "s": ["…Suzi Q… zzz…", "…not another plane…"], "wk": ["I'm up! I'm up! I was resting my eyes!"],
+      "h": ["My hip! Careful!", "OH MY GOD!", "I'm too old for this!"],
+      "win": ["Still got it!"], "lose": ["Nigerundayo!"],
+      "w": ["OH MY GOD!", "Holy shit, did you see that?!", "This is better than the planes."]
+    },
+    "avdol": {
+      "n": "Avdol",
+      "g": ["Hello, {B}.", "Ah, {B}. The cards said you'd come."],
+      "t": ["I read tarot. Your card today? The Fool.", "Magician's Red's flames bend to my will.", "Polnareff never listens. Never.", "I run a small shop in Cairo. Fortune-telling, mostly."],
+      "r": ["YES, I AM!", "Hmm. Wise.", "Do not underestimate that.", "Fascinating."],
+      "i": ["The cards are restless today.", "Crossfire Hurricane…", "Hm. Fire is calm today."],
+      "f": ["I'll be at your side."], "v": ["Your fate is sealed.", "Burn!"],
+      "s": ["…Polnareff, no… zzz…"], "h": ["Unhand me!", "This is undignified."],
+      "w": ["Yes, I am!", "I predicted that.", "Remarkable."]
+    },
+    "kakyoin": {
+      "n": "Kakyoin",
+      "g": ["Hello, {B}.", "Ah. {B}.", "Oh, it's you."],
+      "t": ["Rero rero rero…", "I beat Dan at a game once. It was very satisfying.", "Hierophant's barrier covers twenty metres. I've measured.", "Cherries taste better when you roll them. Trust me.", "I've never had friends who could see my Stand. Until now."],
+      "r": ["How intriguing.", "Hm. Fair enough.", "…Rero rero.", "I don't think so."],
+      "i": ["Rero rero rero rero.", "Emerald Splash…", "Hmm."],
+      "f": ["I'm glad we're friends.", "Count on me."], "v": ["You're already in my barrier.", "Emerald Splash!"],
+      "s": ["…rero… zzz…", "…Hierophant… the clock tower…"], "h": ["Careful, my cherries!", "Hey!"],
+      "w": ["Rero rero rero!", "I didn't expect that.", "Interesting…"]
+    },
+    "polnareff": {
+      "n": "Polnareff",
+      "g": ["Bonjour, {B}!", "Ah, {B}! Mon ami!", "Hey hey, {B}!"],
+      "t": ["Let me tell you what happened to me…", "I just walked up the stairs… and ended up at the bottom!", "Never trust a public toilet. NEVER.", "My hair? Takes an hour. Every morning.", "Ah, the ladies of Paris…"],
+      "r": ["Mon dieu!", "Ah, oui, oui!", "Hahaha! Magnifique!", "Quoi?!", "Merde!"],
+      "i": ["Silver Chariot… so shiny.", "Hmm, my hair…", "Avdol would like this."],
+      "f": ["Leave it to Jean Pierre Polnareff!", "Mon ami!"], "v": ["Silver Chariot will cut you down!", "En garde!"],
+      "s": ["…mon dieu… toilet… zzz…", "…Sherry…"], "wk": ["Mon dieu! Is it morning?"],
+      "h": ["Hé! Not the hair!", "Mon dieu!"],
+      "win": ["Magnifique!"], "lose": ["Merde…"],
+      "w": ["Mon dieu!", "Incroyable!", "Ooh la la."]
+    },
+    "iggy": {
+      "n": "Iggy",
+      "g": ["…Woof.", "*sniff sniff*"],
+      "t": ["*stares at your pocket* …Coffee gum?", "*yawns*", "*judges you silently*"],
+      "r": ["*snort*", "…Woof.", "*ignores you*"],
+      "i": ["*scratch scratch*", "*sniff*", "Grrr…"], "v": ["GRRR!", "*bares teeth*"], "h": ["ARF!", "*bites*"],
+      "s": ["…coffee gum… zzz…"], "w": ["*ears perk up*", "Arf!"]
+    },
+    "dio": {
+      "n": "DIO",
+      "g": ["Oh? {B}.", "So you've come, {B}.", "Kneel."],
+      "t": ["Do you remember how many breads you have eaten?", "THE WORLD stops time. Nine seconds. For now.", "Heaven. I will reach heaven.", "I do enjoy a good book in the dark.", "Have you considered… serving me?"],
+      "r": ["Useless.", "MUDA.", "How amusing.", "Hmph. Interesting.", "Know your place."],
+      "i": ["WRYYYYY…", "Muda muda.", "ZA WARUDO… no, not yet.", "The Joestar bloodline…"],
+      "f": ["You have done well.", "Come closer. Be my friend."], "v": ["Oh? You're approaching me?", "MUDA MUDA MUDA!", "It was I, DIO!", "Bow before me, Joestar!"],
+      "s": ["…heaven… zzz…", "…ZA WARUDO…"], "wk": ["Who dares wake me?"],
+      "h": ["You DARE touch DIO?!", "Unhand me, insect!", "WRYYY!"],
+      "win": ["Too weak, too slow!", "This is THE WORLD's power."], "lose": ["Impossible…! I am DIO!"],
+      "w": ["Hmph.", "Useless, useless!", "Worthy of THE WORLD."]
+    },
+    "vanilla_ice": {
+      "n": "Vanilla Ice",
+      "g": ["…", "Lord DIO's guest? …Fine."],
+      "t": ["I would give my head for Lord DIO. I have.", "Cream erases everything it touches.", "Lord DIO is perfect."],
+      "r": ["…", "Do not speak of Lord DIO lightly.", "Hm."], "i": ["Lord DIO…", "…"],
+      "f": ["For Lord DIO."], "v": ["I will erase you.", "You dare insult Lord DIO?!"], "h": ["Release me.", "…!"], "s": ["…Lord DIO…"], "w": ["…"]
+    },
+    "enya": {
+      "n": "Enya",
+      "g": ["Hehehe… a guest!", "Come in, dearie… hehehe."],
+      "t": ["DIO-sama is a beautiful man. BEAUTIFUL.", "My son, J. Geil… where is that boy?", "Fog hides many things, dearie."],
+      "r": ["Hehehehe!", "Oh, how lovely!", "Hmph!"], "i": ["Hehehe…", "DIO-sama…"], "v": ["Justice will puppet you!"], "h": ["My hip!", "Eek!"], "s": ["…DIO-sama… zzz…"], "w": ["Hehehe!"]
+    },
+    "hol_horse": {
+      "n": "Hol Horse",
+      "g": ["Howdy, {B}!", "Well well, {B}.", "Name's Hol Horse. Remember it."],
+      "t": ["Why be number one when you can be number two?", "Women are the most precious thing there is.", "My Emperor never misses. Mostly.", "Me? Partner up? Always. Gotta have a number one."],
+      "r": ["Heh. That so?", "Ain't that somethin'.", "Whoa there!", "Shoot, I agree."],
+      "i": ["*twirls gun*", "Gotta find me a partner…", "Heh."],
+      "f": ["You're my number one, partner!"], "v": ["Emperor beats Gun, partner.", "Bang."],
+      "s": ["…number two… zzz…"], "h": ["Whoa, whoa! Easy!", "My hat!"],
+      "w": ["Yeehaw!", "Now that's entertainment."]
+    },
+    "oingo_boingo": {
+      "n": "Oingo",
+      "g": ["Hey bro, it's {B}!", "Boingo says hi. Boingo, say hi!"],
+      "t": ["Boingo's comic says this'll go GREAT.", "The Thoth comic is never wrong!", "I can change my face. Wanna see?"],
+      "r": ["Hahaha!", "Wait, the comic didn't say that!"], "i": ["Boingo, the comic!", "Oingo Boingo brothers!"], "h": ["WAAAH!"], "s": ["…the comic… is never wrong…"], "w": ["The comic predicted this!"]
+    },
+    "alessi": {
+      "n": "Alessi",
+      "g": ["Hehehe…", "Oh? A grown-up!"],
+      "t": ["My shadow turns adults into children.", "I love bullying people who can't fight back!", "Sethan! Sethan!"],
+      "r": ["Hehehehe!", "Pathetic!"], "i": ["Shadows grow long at sunset…"], "v": ["Shrink!"], "h": ["Mommy!"], "s": ["…hehe…"], "w": ["Hehehe!"]
+    },
+    "chaka": {
+      "n": "Chaka",
+      "g": ["…", "Swordsmith's son. Hello."], "t": ["The sword… whispers.", "Anubis wants to fight."], "r": ["Kill… kill.", "…"], "i": ["The sword…"], "v": ["Anubis remembers your moves."], "h": ["!"], "s": ["…"], "w": ["…"]
+    },
+    "khan": {
+      "n": "Khan",
+      "g": ["…", "Sword? What sword."], "t": ["Found this sword. It talks.", "Anubis says: fight."], "r": ["…"], "i": ["Must… cut…"], "v": ["Anubis remembers!"], "h": ["!"], "s": ["…"], "w": ["…"]
+    },
+    "death_thirteen": {
+      "n": "Death 13",
+      "g": ["Lali-ho!", "Lali-ho! Sleepy yet?"],
+      "t": ["Isn't it romantic to die in a dream? Lali-ho!", "I'm only a baby! Goo goo.", "Fall asleep. I'll be waiting."],
+      "r": ["Lali-ho!", "Goo goo!"], "i": ["Lali-ho…", "Sleepy time…"], "v": ["See you in your dreams!"], "h": ["Waaah!"], "s": ["Lali-ho…"], "w": ["Lali-ho!"]
+    },
+    "devo": {
+      "n": "Devo", "g": ["…Curse you."], "t": ["Make me angry. Go on.", "Ebony Devil feeds on hate."], "r": ["Grr.", "Insult me again."], "i": ["Curses…"], "v": ["I'll curse you!"], "h": ["You'll regret that!"], "s": ["…"], "w": ["…Hate it."]
+    },
+    "gray_fly": {
+      "n": "Gray Fly", "g": ["Heheh…"], "t": ["Tower of Gray is the fastest. You can't catch it.", "Tongues. I collect them."], "r": ["Hehehe."], "i": ["*buzz*"], "v": ["*buzzzzz*"], "h": ["Hey!"], "s": ["…buzz…"], "w": ["Hehe."]
+    },
+    "imposter_tennille": {
+      "n": "Tennille", "g": ["Ahoy! I'm the captain. The real one."], "t": ["The sea is my domain.", "Definitely not a Stand user. Ha ha."], "r": ["Of course, of course."], "i": ["Dark Blue Moon…"], "v": ["Into the deep with you!"], "h": ["Hey!"], "s": ["…the sea…"], "w": ["Ahoy!"]
+    },
+    "judgement": {
+      "n": "Cameo", "g": ["Hehehe! Make a wish!"], "t": ["Three wishes! Anything you want!", "Judgement grants wishes. Sort of."], "r": ["Hehehe!", "Granted! …ish."], "i": ["Wishes, wishes…"], "v": ["Your wish is my ATTACK!"], "h": ["Ow!"], "s": ["…wishes…"], "w": ["Hehehe!"]
+    },
+    "kenzo": {
+      "n": "Kenzo", "g": ["Hm. Your fortune, {B}?"], "t": ["Feng shui decides everything.", "Your luck flows to the north-east.", "Geb's water? No. Mine is Emperor Crimson."], "r": ["Ill-omened.", "Auspicious!"], "i": ["The flow of qi…"], "v": ["Your fortune is death!"], "h": ["Bad omen!"], "s": ["…"], "w": ["Auspicious."]
+    },
+    "mariah": {
+      "n": "Mariah", "g": ["Oh, hello."], "t": ["Touch my plug. I dare you.", "Lord DIO has such lovely eyes.", "Magnets are fascinating, aren't they?"], "r": ["Hmph.", "How rude."], "i": ["*adjusts heels*"], "v": ["You'll be stuck to the wall."], "h": ["Hands off!"], "s": ["…"], "w": ["Hm."]
+    },
+    "midler": {
+      "n": "Midler", "g": ["…Hello."], "t": ["High Priestess can be anything. Even your teeth.", "Don't look at my face."], "r": ["Hmph."], "i": ["…"], "v": ["I'll swallow you whole."], "h": ["Don't!"], "s": ["…"], "w": ["…"]
+    },
+    "nukesaku": {
+      "n": "Nukesaku", "g": ["H-hello! I'm not a threat!", "Ah! Please don't kill me!"], "t": ["My name means 'idiot'. It's fine. It's fine.", "Lord DIO hasn't killed me yet!", "I can make my face look like anyone's!"], "r": ["Y-yes!", "Whatever you say!"], "i": ["Please don't kill me…"], "v": ["Eek!"], "h": ["WAAAH!"], "s": ["…please don't…"], "w": ["Wow!"]
+    },
+    "pet_shop": {
+      "n": "Pet Shop", "g": ["Kraaa."], "t": ["*preens*", "*stares with dead eyes*"], "r": ["Kraaa!"], "i": ["*rustle*"], "v": ["KRAAAA!"], "h": ["KRAAA!"], "s": ["…"], "w": ["Kra."]
+    },
+    "rubber_soul": {
+      "n": "Rubber Soul", "g": ["Hey there, {B}. Or am I Kakyoin?"], "t": ["Yellow Temperance eats anything.", "I can wear anyone's face. Want yours back?"], "r": ["Hehehe!", "Sure, sure."], "i": ["Rero rero— just kidding."], "v": ["You can't touch me!"], "h": ["Ow ow ow!"], "s": ["…"], "w": ["Heh."]
+    },
+    "steely_dan": {
+      "n": "Steely Dan", "g": ["Ah, {B}. Be a bridge for me, would you?"], "t": ["Lovers is the weakest Stand. That's the point.", "Hurt me and you hurt yourself.", "Polish my shoes. Hehe."], "r": ["Hehehe.", "Good boy."], "i": ["Ah, the high life."], "v": ["Careful! Every punch you throw hurts you too!"], "h": ["Careful! Careful!"], "s": ["…"], "w": ["Hehe."]
+    }
+  }
+}

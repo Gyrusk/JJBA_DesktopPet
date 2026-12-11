@@ -1,0 +1,12 @@
+{
+  "_": "The sprite packs are drawn at different resolutions (some Steel Ball Run packs at about half size), so each character is scaled to a common standing height: ref px of idle sprite at scale 1, times rel. rel is how tall they are next to an ordinary adult in the story; anyone not listed is 1. min/max bound the correction.",
+  "ref": 112,
+  "min": 0.55,
+  "max": 2.3,
+  "rel": {
+    "iggy": 0.42, "pet_shop": 0.5, "notorious_big": 0.6, "bug_eaten": 0.5, "secco": 0.75,
+    "shigechi": 0.8, "emporio": 0.74, "koichi": 0.86, "enya": 0.8, "wang_chan": 0.82, "oingo_boingo": 0.9,
+    "yukako": 0.95, "trish": 0.95, "jolyne": 0.97, "lisa_lisa": 0.97, "mariah": 0.95, "midler": 0.95, "imposter_tennille": 0.95,
+    "kars": 1.12, "santana": 1.12, "death_thirteen": 1.25, "judgement": 1.2, "pucci": 1.04, "valentine": 1.02
+  }
+}

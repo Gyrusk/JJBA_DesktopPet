@@ -1,0 +1,56 @@
+{
+  "voices": {
+    "jolyne": {
+      "n": "Jolyne",
+      "g": ["Yo, {B}.", "Hey, {B}!", "Oh. Hi."],
+      "t": ["Stone Free unravels me into string. Handy.", "Dad's never around. Typical.", "Green Dolphin Street Prison food is awful.", "I've got a butterfly tattoo. It glows sometimes.", "Yare yare dawa."],
+      "r": ["Yare yare dawa.", "Seriously?", "Ha! Nice.", "Tch."], "i": ["Yare yare dawa.", "*twirls a string*", "Ora."],
+      "f": ["I've got your back.", "We're getting out of here together."], "v": ["Ora ora ora!", "Stone Free!", "Pucci…"],
+      "s": ["…Dad… zzz…"], "h": ["Hey! Put me down!", "Yare yare dawa…"], "win": ["Ora!"], "lose": ["Tch. Next time."],
+      "w": ["Whoa.", "Ha! Nice.", "Yare yare dawa."]
+    },
+    "jotaro_p6": {
+      "n": "Jotaro",
+      "g": ["…{B}.", "Yo."], "t": ["Jolyne… I'm sorry I wasn't there.", "Dolphins. I'm studying dolphins now.", "Star Platinum still stops time. A bit."], "r": ["Yare yare daze.", "…"], "i": ["…", "Yare yare."], "f": ["Protect Jolyne."], "v": ["Star Platinum: The World."], "s": ["…Jolyne…"], "h": ["…"], "w": ["…Hm."]
+    },
+    "emporio": {
+      "n": "Emporio", "g": ["Hi, {B}!", "Oh! Hello!"], "t": ["I have a secret room. It's a ghost room!", "Wanna play baseball? Ghost baseball?", "I was born in this prison."], "r": ["Really?!", "Woah!", "I don't trust that."], "i": ["*bounces a ghost baseball*"], "f": ["Jolyne nee-chan!"], "v": ["Weather Report! Help!"], "h": ["Waaah!"], "s": ["…ghost room…"], "w": ["Wow!"]
+    },
+    "weather": {
+      "n": "Weather", "g": ["…{B}.", "…Hello."], "t": ["Weather Report controls the weather. Want snow?", "I don't remember who I am. Not yet.", "It will rain frogs later. Maybe."], "r": ["…", "I see.", "Hm."], "i": ["*a small cloud follows him*", "…"], "f": ["…I'll protect you."], "v": ["Heavy Weather.", "Pucci…!"], "h": ["…"], "s": ["…Pernella…"], "w": ["…"]
+    },
+    "anasui": {
+      "n": "Anasui", "g": ["{B}. Where's Jolyne?"], "t": ["I'm going to marry Jolyne. Her father will agree.", "Diver Down hides inside things.", "Jotaro, may I have your daughter's hand?"], "r": ["Hmph.", "Fine.", "For Jolyne."], "i": ["Jolyne…"], "f": ["For Jolyne."], "v": ["Diver Down!", "Touch her and you die."], "h": ["Hands OFF!"], "s": ["…Jolyne…"], "w": ["Jolyne would like this."]
+    },
+    "pucci": {
+      "n": "Pucci",
+      "g": ["Peace be with you, {B}.", "Ah, {B}. Have you found heaven?"],
+      "t": ["Prime numbers calm me. 2, 3, 5, 7, 11…", "Spiral staircase. Rhinoceros beetle. Desolation row.", "Heaven is not a place. It is a resolve.", "DIO was my friend. My only friend.", "Fate. Everything is fate."],
+      "r": ["Hm. Fate.", "13, 17, 19…", "Interesting. Very interesting.", "May God bless you."], "i": ["2, 3, 5, 7…", "Fig tart. Dolorosa road.", "Made in Heaven…"],
+      "f": ["Let us pray together."], "v": ["Whitesnake, take their discs.", "Made in Heaven!", "This is fate, Jolyne."],
+      "s": ["…23, 29, 31… zzz…"], "h": ["Please, I am a priest!", "2, 3, 5…"], "w": ["Hm. Fate.", "Heaven…?"]
+    },
+    "johnny": {
+      "n": "Johnny",
+      "g": ["Hey, {B}.", "Oh. Hi, {B}."], "t": ["Gyro taught me the Spin. I'm still learning.", "I was a jockey before… you know.", "Tusk Act 4 can do anything, if I'm desperate enough.", "I want to walk again. That's why I ride."], "r": ["Really?", "Hm.", "Nyo-ho! …No, that's Gyro's thing."], "i": ["*spins a fingernail*", "Tusk…"], "f": ["Gyro, wait for me!"], "v": ["Tusk!", "I'll go the shortest route."], "s": ["…Gyro… zzz…"], "h": ["Hey! Careful!"], "w": ["Whoa.", "Nice."]
+    },
+    "gyro": {
+      "n": "Gyro",
+      "g": ["Nyo-ho! {B}!", "Ohh, {B}! Buongiorno!"], "t": ["The golden rectangle. It's everywhere, man.", "Nyo-ho-ho! Want to hear my song about cheese?", "♪ Pizza Mozzarella, Pizza Mozzarella ♪", "Steel balls. Perfect spin.", "My teeth say GO GO ZEPPELI."], "r": ["Nyo-ho!", "Pizza mozzarella!", "That's very good, man.", "Hmm, no, no, no."], "i": ["♪ Rella rella rella ♪", "*spins a steel ball*", "Nyo-ho-ho."], "f": ["Johnny! Over here!"], "v": ["Scan!", "Ball Breaker!"], "s": ["…pizza mozzarella… zzz…"], "h": ["Hey! My hat!"], "w": ["NYO-HO!", "Pizza mozzarella!"]
+    },
+    "diego": {
+      "n": "Diego",
+      "g": ["{B}.", "Hmph. You."], "t": ["I will win the Steel Ball Run.", "Scary Monsters lets me become a dinosaur. Rawr.", "My mother… was a good woman.", "Johnny Joestar is beneath me."], "r": ["Hmph.", "Pathetic.", "WRYYY— ahem.", "Interesting."], "i": ["*sniffs like a raptor*", "WRY."], "f": ["Don't get in my way."], "v": ["Scary Monsters!", "The World— no, that's the other me."], "s": ["…the race… zzz…"], "h": ["Unhand me!"], "w": ["Hmph."]
+    },
+    "valentine": {
+      "n": "Valentine",
+      "g": ["{B}. Welcome.", "Ah, {B}. My country thanks you."], "t": ["A napkin. Who takes it first decides the rules.", "My country comes first. Always.", "D4C lets me slip between worlds. Dojyaaan.", "I have been to war. I know what loyalty costs."], "r": ["I see.", "Dojyaaan.", "My country thanks you.", "Hm. Patriotic."], "i": ["*adjusts hair*", "For America.", "Dojyaaan."], "f": ["You are a patriot."], "v": ["D4C!", "Dirty deeds, done dirt cheap."], "s": ["…the napkin… zzz…"], "h": ["I am the PRESIDENT!"], "w": ["Dojyaaan.", "Splendid."]
+    },
+    "blackmore": {
+      "n": "Blackmore", "g": ["Excuse me, {B}.", "Sumimasen."], "t": ["Catch the Rainbow walks on raindrops.", "Excuse me, excuse me.", "The President's orders are absolute."], "r": ["Excuse me.", "Ah, sumimasen."], "i": ["*licks umbrella*"], "v": ["Excuse me. You're dead."], "h": ["Excuse me!"], "s": ["…excuse me…"], "w": ["Excuse me."]
+    },
+    "ringo": {
+      "n": "Ringo", "g": ["Welcome to the Man's World, {B}.", "{B}."], "t": ["Mandom rewinds six seconds. Exactly six.", "Duels purify the soul.", "Are you a man of the 'Man's World'?"], "r": ["Hm. Honourable.", "You're still on the 'Path of Justice', I see."], "i": ["*checks watch*", "Six seconds…"], "v": ["Draw."], "h": ["Unhand me."], "s": ["…six seconds…"], "w": ["Hm."]
+    }
+  }
+}

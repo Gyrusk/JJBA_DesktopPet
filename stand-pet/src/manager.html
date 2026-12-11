@@ -108,7 +108,8 @@
         <legend>Performance</legend>
         <label>Frame rate <select data-k="fpsCap"><option value="auto">Automatic</option><option value="60">60 fps at most</option><option value="30">30 fps at most</option></select></label>
         <label>Battery saver <select data-k="batterySaver"><option value="auto">When on battery</option><option value="on">Always</option><option value="off">Never</option></select></label>
-        <label class="check"><input type="checkbox" data-k="hideInFullscreen"> Hide while a fullscreen app or game is in front</label>
+        <label>Fullscreen apps <select data-k="fullscreenMode"><option value="audience">They sit in the corner and watch</option><option value="hide">Hide them</option><option value="normal">Carry on as usual</option></select></label>
+        <div class="hint">Games always hide them, so nothing gets in your way.</div>
         <label class="check"><input type="checkbox" data-k="typingReactions"> React to fast typing <small>(uses a keyboard hook, off by default)</small></label>
         <div id="perf" class="perf"></div>
       </fieldset>

@@ -6,6 +6,7 @@ import { bond, lineOf } from './social.js'
 import { spark, ring, particles, explosion, streak, lines, addFx, say } from './fx.js'
 import { setTask, interrupt, notify } from './brain.js'
 import { cinematicCutin } from './cinematic.js'
+import { reactToAbility } from './talk.js'
 
 let RULES = []
 export function initAbilities(data) {
@@ -69,6 +70,11 @@ export function useAbility(a, { rule = abilityFor(a.entry), target = null, quiet
   a.say(rule.kind === 'timestop' ? 'timestop' : 'super', 0.7) || a.say('special', 0.7)
   task.ms = fn(a, target) || 1500
   notify({ x: a.x, y: a.y - 40, by: a, loud: ['explode', 'timestop', 'erase'].includes(rule.kind), kind: 'ability' })
+  // when it's over, one or two of the others say what they make of it
+  if (world.settings.bubbles !== false) after(task.ms + 250, () => {
+    const near = world.actors.filter((o) => o !== a && !o.removed && Math.abs(o.x - a.x) < 900).sort(() => Math.random() - 0.5).slice(0, 2)
+    near.forEach((o, k) => after(k * 1500, () => reactToAbility(o, rule.kind, a)))
+  })
   return true
 }
 function pickTarget(a, kind) {

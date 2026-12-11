@@ -1,0 +1,187 @@
+{
+  "voices": {
+    "jotaro_p4": {
+      "n": "Jotaro",
+      "g": ["{B}.", "…Yo."],
+      "t": ["I'm writing a paper on starfish.", "Morioh's a strange town. Too many Stand users.", "Josuke's technically my uncle. Don't ask.", "There's a killer hiding in this town."],
+      "r": ["Yare yare daze.", "…Is that so.", "Good grief."], "i": ["…", "Yare yare."],
+      "f": ["Stay sharp."], "v": ["You've got guts. Not enough, though."], "s": ["…starfish… zzz…"], "h": ["…Put me down."], "w": ["…Hm."]
+    },
+    "josuke": {
+      "n": "Josuke",
+      "g": ["Yo, {B}!", "Ohh, {B}! What's up?", "Hey hey!"],
+      "t": ["Crazy Diamond can fix anything. Except, like, dying.", "Wanna grab some food at Trattoria Trussardi?", "Okuyasu owes me 500 yen.", "Rohan's a jerk. Just saying.", "My mom's the scariest Stand user in Morioh. No Stand needed."],
+      "r": ["Gureto daze!", "Seriously?!", "Ha! Nice one!", "Hmm, sounds sketchy."],
+      "i": ["*checks hair*", "Doraaa…", "Morioh's nice today."],
+      "f": ["I got your back!", "Let me fix that for you."], "v": ["What did you say about my HAIR?!", "Dorararara!", "You're gonna regret that."],
+      "s": ["…my hair… don't… zzz…"], "wk": ["Huh? Did someone say something about my hair?"],
+      "h": ["Whoa! Careful with the hair!", "Hey, hey, hey!"],
+      "win": ["Gureto daze!"], "lose": ["Ugh… my hair's messed up."],
+      "w": ["Gureto daze!", "Whoa!", "Seriously?!"]
+    },
+    "okuyasu": {
+      "n": "Okuyasu",
+      "g": ["Yo, {B}!", "Ohhh! {B}!"],
+      "t": ["The Hand can erase space! …I think? Josuke explained it once.", "I'm not smart, so I don't think. I just do.", "The food at Tonio's made my shoulders stop hurting!", "My big bro Keicho… I miss him, kinda.", "What's a 'metaphor'?"],
+      "r": ["Huh?", "Ohhh! …wait, what?", "That's SO cool!", "I don't get it, but okay!"],
+      "i": ["…", "*picks nose thoughtfully*", "Hungry…"],
+      "f": ["Josuke's my best friend!", "Let's get food!"], "v": ["The Hand's gonna erase ya!", "Ora! …that's Jotaro's thing, huh."],
+      "s": ["…pudding… zzz…"], "h": ["Whoaaa!", "Hey! I'm flying!"],
+      "w": ["WHOA!", "I don't get it but that was awesome!"]
+    },
+    "keicho": {
+      "n": "Keicho", "g": ["Hmph. {B}."], "t": ["The Bow and Arrow makes Stand users. Or corpses.", "Okuyasu is a fool. My fool."], "r": ["Hmph.", "Idiot."], "i": ["Bad Company, fall in."], "v": ["Bad Company, fire!"], "h": ["Hands off!"], "s": ["…Father…"], "w": ["Tch."]
+    },
+    "koichi": {
+      "n": "Koichi",
+      "g": ["Oh! Hi, {B}!", "H-hello!", "Ah, {B}-san!"],
+      "t": ["Echoes evolved again! Act 3!", "Jotaro-san called me reliable. I'm still happy about it.", "Yukako is… a lot.", "Rohan-sensei read me like a book. Literally."],
+      "r": ["Wow!", "R-really?", "That's amazing!", "Um… I don't think that's a good idea."],
+      "i": ["Echoes, Act 3…", "I should do my homework."], "f": ["I'll do my best!"], "v": ["S-H-I-T, Echoes!", "Freeze!"],
+      "s": ["…Yukako… no… zzz…"], "h": ["Waaah!", "P-please put me down!"],
+      "w": ["Wow!", "Amazing!", "Echoes would love this."]
+    },
+    "rohan": {
+      "n": "Rohan",
+      "g": ["{B}. You're interesting. Hold still.", "Oh. It's you.", "Hmph."],
+      "t": ["I refuse!", "Reality is the best material for manga.", "Heaven's Door could read your whole life. Want to see?", "I licked a spider once. For research.", "I've never missed a deadline. Not once."],
+      "r": ["I refuse.", "Boring.", "Now THAT is good material!", "Hmph. Cliché."],
+      "i": ["*sketches furiously*", "Pink Dark Boy, chapter 400…", "Material… I need material."],
+      "f": ["You're good reference."], "v": ["Heaven's Door!", "Josuke. Ugh.", "Let me read you."],
+      "s": ["…deadline… zzz…"], "h": ["Unhand me! My drawing hand!", "How dare you!"],
+      "w": ["Good material.", "Hm. The paneling's decent.", "I've seen better. I've drawn better."]
+    },
+    "yukako": {
+      "n": "Yukako",
+      "g": ["{B}.", "Hmph."], "t": ["Koichi-kun is MINE.", "Love Deluxe. My hair does what I say.", "I'm learning to cook. For Koichi."], "r": ["Hmph!", "Don't be ridiculous."], "i": ["Koichi-kun…"], "f": ["Fine. I'll help."], "v": ["Stay away from Koichi!"], "h": ["Don't touch my hair!"], "s": ["…Koichi-kun…"], "w": ["Koichi-kun would like this."]
+    },
+    "shigechi": {
+      "n": "Shigechi", "g": ["Shigechi! I mean, hi! I'm Shigechi."], "t": ["Harvest found 300 yen today!", "Coins, coins everywhere! Lottery tickets too!", "Sandwiches are my favourite."], "r": ["Ehehe!", "No way!"], "i": ["Harvest, go find coins!"], "f": ["We can split it! …60/40."], "v": ["Harvest, swarm!"], "h": ["Waah!"], "s": ["…coins… zzz…"], "w": ["Ehehe!"]
+    },
+    "mikitaka": {
+      "n": "Mikitaka", "g": ["Greetings, Earthling {B}.", "Hello. I am 216 years old."], "t": ["I am an alien from the Magellanic Clouds.", "I can turn into anything. Except something too complex.", "Sirens make me itchy.", "Earth food is confusing."], "r": ["Fascinating.", "I do not understand.", "Hm. Earthlings."], "i": ["*beep*", "Earth Wind and Fire…"], "f": ["We are friends now. Correct?"], "v": ["I will become… a rock."], "h": ["Please return me to the ground."], "s": ["…"], "w": ["Earthling entertainment is strange."]
+    },
+    "yuya": {
+      "n": "Yuya", "g": ["Hey there, babe— oh. {B}."], "t": ["My girls are my everything.", "Highway Star can smell you from miles away.", "I crashed my bike. Long story."], "r": ["Cool, cool.", "Tch."], "i": ["*fixes hair*"], "v": ["Highway Star's on your scent!"], "h": ["Watch it!"], "s": ["…"], "w": ["Cool."]
+    },
+    "kira": {
+      "n": "Kira",
+      "g": ["Good evening. My name is Yoshikage Kira.", "Ah. {B}. Hello.", "…Hello."],
+      "t": ["I'm in bed by eleven. Eight hours of sleep. Without fail.", "I just want to live a quiet life.", "A glass of warm milk before bed. Twenty minutes of stretching.", "I work at the Kame Yu department store. Nothing special.", "You have… lovely hands."],
+      "r": ["How unpleasant.", "I see.", "Mm.", "That disturbs my peace."],
+      "i": ["A quiet life…", "Killer Queen… no. Not now.", "*checks watch*"],
+      "f": ["Let's keep things quiet."], "v": ["Killer Queen has already touched you.", "You've disturbed my peace.", "Bites the Dust."],
+      "s": ["…eight hours… zzz…", "…hands…"], "wk": ["Is it morning? Good. Exactly on schedule."],
+      "h": ["Put me down. Quietly.", "This is NOT part of my routine."],
+      "win": ["Peace restored."], "lose": ["My quiet life…"],
+      "w": ["…Pleasant.", "Hm. Calming."]
+    },
+    "terunosuke": {
+      "n": "Terunosuke", "g": ["Heh. Nervous, {B}?"], "t": ["Everyone has a tell when they're scared.", "Enigma folds people into paper."], "r": ["You just touched your ear. Scared?"], "i": ["Watch the tell…"], "v": ["Got you. On paper."], "h": ["Hey!"], "s": ["…"], "w": ["Heh."]
+    },
+    "bug_eaten": {
+      "n": "Bug-Eaten", "g": ["Hehehe…"], "t": ["Bugs. Delicious bugs."], "r": ["Hehe."], "i": ["*munch*"], "v": ["Hehehe!"], "h": ["Hey!"], "s": ["…bugs…"], "w": ["Hehe."]
+    },
+    "giorno": {
+      "n": "Giorno",
+      "g": ["Buongiorno, {B}.", "{B}. Good to see you.", "Ah. Hello."],
+      "t": ["I, Giorno Giovanna, have a dream.", "Gold Experience gives life. Want a flower?", "Ladybugs are good luck. I keep one on my chest.", "A gang star. That's what I'll become.", "Even a small dream deserves protecting."],
+      "r": ["I see.", "That is admirable.", "Mm. Wise.", "Useless."],
+      "i": ["*a flower blooms nearby*", "Muda.", "Hm."],
+      "f": ["Arrivederci… for now.", "I trust you."], "v": ["MUDA MUDA MUDA!", "You will never reach the truth.", "This is Requiem."],
+      "s": ["…a dream… zzz…"], "wk": ["Buongiorno."], "h": ["…Please put me down.", "Hm."],
+      "win": ["Arrivederci."], "lose": ["Hm. I'll remember this."],
+      "w": ["Bellissimo.", "Hm. Good.", "Muda— no. That was good."]
+    },
+    "bruno": {
+      "n": "Bucciarati",
+      "g": ["{B}. Ciao.", "Ah, {B}. Good to see you.", "Hello."],
+      "t": ["I take care of my neighbourhood.", "Sticky Fingers can zip open anything. Even walls.", "Some things are worth defying the boss for.", "I can tell a liar by the taste of their sweat."],
+      "r": ["Hm. I believe you.", "This is the taste of a liar!", "Good.", "Understood."],
+      "i": ["*zips and unzips a wall*", "Arrivederci.", "Hm."],
+      "f": ["I'll follow you, Giorno.", "We're a team."], "v": ["Arrivederci.", "Sticky Fingers!", "You'll regret lying to me."],
+      "s": ["…Narancia… Abbacchio… zzz…"], "h": ["Put me down.", "Hey."],
+      "win": ["Arrivederci."], "lose": ["I still have work to do."],
+      "w": ["Bravo.", "Hm. Well done.", "Interesting."]
+    },
+    "abbacchio": {
+      "n": "Abbacchio",
+      "g": ["Tch. {B}.", "What do you want?"],
+      "t": ["Moody Blues can replay anything that happened here.", "I was a cop. Once.", "Want some tea? …Heh.", "I don't trust newcomers."],
+      "r": ["Tch.", "Whatever.", "Hmph.", "Don't push it."], "i": ["*drinks tea*", "…", "Tch."],
+      "f": ["Bucciarati, I'm with you."], "v": ["I don't trust you, Giorno.", "Moody Blues, rewind."],
+      "s": ["…badge… zzz…"], "h": ["Hands off.", "Tch!"], "w": ["Hmph.", "…Not bad."]
+    },
+    "mista": {
+      "n": "Mista",
+      "g": ["Yo, {B}!", "Heyyy, {B}!", "Ciao ciao!"],
+      "t": ["Never trust the number four. Never.", "My Sex Pistols are numbered one to seven. No number four.", "I'll take the last bullet. Lucky number five.", "Pistols, share this cheese! Equal parts!", "Four slices of cake? Eat one. NOW."],
+      "r": ["Ha! Nice!", "Bad luck, man.", "I like that!", "Is that… four? Don't say four."],
+      "i": ["Number Five's crying again…", "1, 2, 3… 5. Perfect.", "*spins revolver*"],
+      "f": ["I've got six bullets with your name on them— in a good way!"], "v": ["Sex Pistols, go!", "Bang!"],
+      "s": ["…not four… zzz…"], "h": ["Whoa! Easy!", "Hey, my hat!"],
+      "win": ["Heh. Lucky!"], "lose": ["Was it… four?"],
+      "w": ["Whoa!", "Number Six, are you seeing this?!", "Fantastico!"]
+    },
+    "narancia": {
+      "n": "Narancia",
+      "g": ["Hey, {B}!", "Yo! {B}!"],
+      "t": ["Fugo's teaching me maths. It's going great!", "Aerosmith can find you by breathing. Neat, right?", "I wanna go back to school someday.", "Bucciarati saved my life. I'd do anything for him."],
+      "r": ["Huh?", "Woah!", "Uh… what's 16 times 55?", "Cool!"], "i": ["Volare via…", "*doodles a plane*", "Hmm hmm ♪"],
+      "f": ["We're friends now, right?!"], "v": ["Volare via!", "Aerosmith, fire!"], "s": ["…16 times 55 is… zzz…"], "h": ["Hey! Hey! Put me down!"],
+      "w": ["WOAH!", "That was SO cool!"]
+    },
+    "fugo": {
+      "n": "Fugo",
+      "g": ["Hello, {B}.", "Oh. Hi."],
+      "t": ["I went to university at thirteen.", "Purple Haze is… not for indoor use.", "Narancia, it's 880. It's always been 880.", "I'm calm. I'm perfectly calm."],
+      "r": ["Indeed.", "Hm. Reasonable.", "That is INCORRECT!", "…I'm calm."], "i": ["Breathe, Fugo.", "*cleans glasses*"],
+      "f": ["I'll help, of course."], "v": ["Purple Haze…", "Don't make me angry."], "s": ["…880… zzz…"], "h": ["Put me DOWN!"], "w": ["Hm. Clever."]
+    },
+    "trish": {
+      "n": "Trish",
+      "g": ["Hi, {B}.", "Oh. Hello."], "t": ["Spice Girl makes things soft.", "Soft things are strong. Spice Girl taught me that.", "I want to be a singer, you know."], "r": ["Hm.", "That's sweet.", "Ugh. Boys."], "i": ["*hums*", "Spice Girl…"], "f": ["Thanks for protecting me."], "v": ["Wannabe!"], "h": ["Hey! Put me down!"], "s": ["…a song… zzz…"], "w": ["Wow.", "That's beautiful."]
+    },
+    "polnareff_p5": {
+      "n": "Polnareff", "g": ["Bonjour, {B}. From inside a turtle."], "t": ["I live in a turtle now. It's cozy.", "I fought DIO, you know. Long ago.", "Chariot Requiem must be stopped."], "r": ["Mon dieu.", "Ah, oui."], "i": ["*sips tea inside the turtle*"], "f": ["Mon ami."], "v": ["Silver Chariot!"], "h": ["Careful with the turtle!"], "s": ["…Avdol… zzz…"], "w": ["Mon dieu!"]
+    },
+    "black_polnareff": {
+      "n": "Chariot Requiem", "g": ["…"], "t": ["…", "*the arrow glints*"], "r": ["…"], "i": ["*wanders*", "…"], "v": ["…"], "h": ["…"], "s": ["…"], "w": ["…"]
+    },
+    "risotto": {
+      "n": "Risotto", "g": ["{B}."], "t": ["Metallica uses the iron in your blood.", "The team gets paid what it's owed. Eventually."], "r": ["…", "Understood."], "i": ["…"], "f": ["Stay sharp, team."], "v": ["Metallica."], "h": ["…"], "s": ["…"], "w": ["…"]
+    },
+    "prosciutto": {
+      "n": "Prosciutto",
+      "g": ["{B}.", "Hm."], "t": ["When we say we'll do it, it's already done.", "Pesci, stop being a mammone.", "The Grateful Dead ages everyone. Stay cold, stay young."], "r": ["Don't just say it. Do it.", "Hm. Good.", "Pesci! Listen to that."], "i": ["*straightens suit*"], "f": ["Grow up, Pesci."], "v": ["It's already done."], "h": ["Hands off the suit."], "s": ["…"], "w": ["Hm."]
+    },
+    "pesci": {
+      "n": "Pesci", "g": ["H-hi, {B}!"], "t": ["Brother Prosciutto says I'm a mammone…", "Beach Boy catches anything. Even through walls.", "I-I'm gonna do it! Really!"], "r": ["Y-yeah!", "Whoa!"], "i": ["Aniki…"], "f": ["Aniki!"], "v": ["I've got you on the line!"], "h": ["Aniki! Help!"], "s": ["…Aniki…"], "w": ["Whoa!"]
+    },
+    "ghiaccio": {
+      "n": "Ghiaccio",
+      "g": ["What.", "Tch. {B}."], "t": ["Why do foreigners call it 'Venice'?! It's VENEZIA!", "Why is it 'get to the root'? ROOTS ARE IN THE GROUND!", "White Album keeps me cool. Mostly.", "Don't. Say. That. Expression."], "r": ["WHAT DOES THAT EVEN MEAN?!", "Tch.", "That's not how words WORK!"], "i": ["*grumbles*", "Stupid idioms…"], "v": ["Freeze!", "Gently Weeps."], "h": ["DON'T TOUCH ME!"], "s": ["…Venezia…"], "w": ["…Why is it called THAT?"]
+    },
+    "diavolo": {
+      "n": "Diavolo",
+      "g": ["…Who are you?", "…{B}."],
+      "t": ["Nobody may know my face.", "King Crimson erases time. You won't even notice.", "Epitaph has shown me your future. It's bad.", "Doppio! Answer the phone!"],
+      "r": ["…", "Don't ask questions.", "Irrelevant.", "Are you spying on me?"], "i": ["*looks over shoulder*", "Who's there?!", "King Crimson…"],
+      "f": ["You may live. For now."], "v": ["King Crimson!", "The result is all that remains.", "I'll erase you."],
+      "s": ["…not again… not again… zzz…", "…Requiem…"], "wk": ["Is this… real? Am I dead again?"],
+      "h": ["Don't look at my face!", "Put me DOWN!"], "w": ["…", "Epitaph saw that coming."]
+    },
+    "cioccolata": {
+      "n": "Cioccolata", "g": ["Ahh, {B}. Let me record you."], "t": ["Green Day's mould spreads downward.", "I love watching despair. On video."], "r": ["Hehehe!", "Wonderful!"], "i": ["Secco, film this!"], "v": ["Go lower. I dare you."], "h": ["Hey!"], "s": ["…"], "w": ["Hehe! Record it!"]
+    },
+    "secco": {
+      "n": "Secco", "g": ["Uuu! Uuu!"], "t": ["Sugar cube?", "Oasis lets me swim through the ground!"], "r": ["Uuu!"], "i": ["*gnaws*"], "v": ["Uuuu!"], "h": ["UUU!"], "s": ["…uu…"], "w": ["Uuu!"]
+    },
+    "black_sabbath": {
+      "n": "Polpo", "g": ["Welcome, {B}. Have a seat."], "t": ["Keep this lighter lit for 24 hours.", "Black Sabbath lives in shadows.", "Some cake? I insist."], "r": ["Hohoho!", "Very good."], "i": ["*eats cake*"], "v": ["Are you worthy of the arrow?"], "h": ["Careful! I'm delicate!"], "s": ["…cake…"], "w": ["Hohoho."]
+    },
+    "notorious_big": {
+      "n": "Notorious B.I.G", "g": ["…"], "t": ["…moving things…", "…eat…"], "r": ["…"], "i": ["*gurgle*"], "v": ["*lunges at anything moving*"], "h": ["*gurgle*"], "s": ["…"], "w": ["…"]
+    }
+  }
+}

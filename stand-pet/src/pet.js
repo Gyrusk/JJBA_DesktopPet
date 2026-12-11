@@ -9,6 +9,9 @@ import { initLore, bond, BOND_LABEL, lineOf } from './engine/social.js'
 import { think, interrupt, setTask, notify, welcomeBack, groupTick, sitTask, sleepTask, poseTask, standOutTask, walkTask, wake, visitTask, available } from './engine/brain.js'
 import { startSpar, stopAllFights, fights, combatStats } from './engine/combat.js'
 import { initAbilities, abilityFor, useAbility } from './engine/abilities.js'
+import { initTalk, voiceForLore, sceneById, sceneFor, groupSceneFor, standMeeting, playScene, sceneText, soloLine, voice } from './engine/talk.js'
+import { setAudience, audiencePlatforms, inAudience } from './engine/audience.js'
+import { setVoiceHook } from './engine/social.js'
 import { stepFx, renderFx, fxCount, renderBubbles, nextBubbleEnd, say, hush, ring, clearFx } from './engine/fx.js'
 import { cinematicOn } from './engine/cinematic.js'
 import { createLoop } from './engine/loop.js'
@@ -21,8 +24,11 @@ world.byId = new Map(init.pets.map((p) => [p.id, p]))
 world.geometry = init.geometry
 world.platforms = init.platforms || []
 world.battery = init.battery
+world.sizes = init.sizes || {}
 initLore(init.lore)
 initAbilities(init.abilities)
+initTalk(init.talk || {})
+setVoiceHook(voiceForLore)
 const saving = () => { const s = world.settings.batterySaver; world.batterySaving = s === 'on' || (s === 'auto' && world.battery) }
 saving()
 
@@ -193,7 +199,8 @@ window.addEventListener('mouseup', (e) => {
     const fling = world.settings.physics && world.settings.throwing && sp > 700
     if (fling) { a.vx = vx; a.vy = vy; a.tumble = sp > 1500; a.remember(a.tumble ? 'thrown' : 'tossed') }
     else { a.vx = 0; a.vy = 0; a.tumble = false }
-    if (!a.tumble) a.play('fall') || a.play('jumpUp')
+    if (!a.tumble) a.airPose()
+    else a.play('fall') || a.play('airHit')
     if (a.tumble) a.onLand = () => { if (chance(0.5)) after(1500, () => say(a, lineOf(a.lore, 'thrown'), 1600)) }
     world.kick()
     return
@@ -296,7 +303,9 @@ window.pet.on('settings', (s) => {
   if (s.paused !== old.paused) { if (s.paused) loop.stop(); else loop.start() }
   syncRoster()
 })
-window.pet.on('platforms', (p) => { world.platforms = p; invalidateSurfaces(); world.kick() })
+window.pet.on('platforms', (p) => { if (audiencePlatforms(p)) return; world.platforms = p; invalidateSurfaces(); world.kick() })
+window.pet.on('app', (k) => { world.app = k || '' })
+window.pet.on('fullscreen', (info) => { setAudience(info); world.kick() })
 window.pet.on('geometry', (g) => { world.geometry = g; invalidateSurfaces(); for (const a of world.actors) if (a.state !== 'held') { a.state = 'air'; a.surf = null }; world.kick() })
 window.pet.on('battery', (b) => { world.battery = b; saving() })
 window.pet.on('paused', (p) => { world.paused = p; if (p || world.settings.paused) loop.stop(); else loop.start() })
@@ -330,6 +339,7 @@ if (!world.settings.paused) loop.start()
 window.__perf = loop.perf
 window.__pet = {
   world, loop, get actors() { return world.actors }, byUid, interact, menuInfo, toggleStand, perform, withOther, groupPhoto, useAbility, startSpar, notify, fights, combatStats,
+  talk: { sceneById, sceneFor, groupSceneFor, standMeeting, playScene, sceneText, soloLine, voice, setAudience, inAudience },
   simulate: (s) => loop.simulate(s),
   take: () => loop.take(),
   state: () => world.actors.map((a) => ({ uid: a.uid, id: a.entry.id, x: Math.round(a.x), y: Math.round(a.y), state: a.state, task: a.task && a.task.name, energy: +a.energy.toFixed(2), stand: !!a.stand, anim: a.body.action })),

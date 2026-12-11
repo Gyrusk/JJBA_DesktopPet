@@ -3,7 +3,7 @@ import { Player, lib } from '../sprites.js'
 import { world, G, WALK, rnd, pick, clamp, surfaces, surfaceAt, floorUnder, groundBelow, worldLeft, worldRight, play, hitSound } from './core.js'
 import { resolveAnims, capabilities } from './anims.js'
 import { loreOf } from './social.js'
-import { spark, ring, hush } from './fx.js'
+import { spark, ring, hush, particles, say } from './fx.js'
 
 const HARD = 950          // px/s: landing faster than this while tumbling is a knockdown
 const HIST = 48           // position history for rewinds (16 Hz, 3 s)
@@ -30,13 +30,17 @@ export class Actor {
     this.hist = new Float64Array(HIST * 3); this.histN = 0; this.histK = 0; this.histT = 0
     this.rect = null; this.standRect = null
     this.voice = null
-    this.height = Math.max(50, char.height(this.A.ids.idle))
+    const raw = char.height(this.A.ids.idle) || 112
+    // packs are drawn at different resolutions: scale everyone to one standing height (data/sizes.json)
+    const S = world.sizes || {}, rel = (S.rel && S.rel[this.lore.key]) || 1
+    this.norm = S.ref ? clamp((S.ref * rel) / Math.max(20, raw), S.min || 0.5, S.max || 2.5) : 1
+    this.height = Math.max(50 / this.norm, raw)
     this.paintKey = new Float64Array(14).fill(NaN)
     for (const id of Object.values(this.A.ids)) if (id != null) char.preload(id)
     const st = entry.stand
     if (st) for (const k of [st.summon, st.idle, st.rush]) if (k != null) char.preload(k)
   }
-  get sc() { return this.cfg.scale ?? world.settings.scale }
+  get sc() { return (this.cfg.scale ?? world.settings.scale) * this.norm }
   get headY() { return this.height * this.sc }
   get grounded() { return this.state !== 'air' && this.state !== 'held' }
   get busy() { return this.task && this.task.locked }
@@ -125,7 +129,22 @@ export class Actor {
 
   // ------------------------------------------------------------ placement & forces
   teleport(x, y) { this.x = this.px = x; this.y = this.py = y }
-  drop(x, y) { this.teleport(x, y); this.vx = 0; this.vy = 120; this.state = 'air'; this.surf = null; this.tumble = false; this.play('fall') || this.play('jumpUp') || this.play('idle') }
+  drop(x, y) { this.teleport(x, y); this.vx = 0; this.vy = 120; this.state = 'air'; this.surf = null; this.tumble = false; this.airPose() }
+  /** In the air under their own control: rising or coming down, straight up or moving. */
+  airPose() {
+    if (this.tumble || this.state !== 'air') return
+    const fwd = Math.abs(this.vx) > 70
+    if (fwd) this.facing = Math.sign(this.vx)
+    const want = this.vy < -60 ? (fwd ? 'jumpFwd' : 'jumpUp') : (fwd ? 'jumpFwdDown' : 'jumpDown')
+    if (this.animName !== want) this.play(want)
+  }
+  /** Quick squash-and-stretch at the feet (landings, take-offs). */
+  squash(a) { this.sqA = a; this.sqT = world.t }
+  squashNow() { const t = (world.t - (this.sqT || -1e9)) / 200; return t >= 0 && t < 1 ? this.sqA * (1 - t) * (1 - t) : 0 }
+  dust(v) {
+    const n = Math.round(clamp(v / 220, 3, 12))
+    particles(this.x, this.y - 2, { n, life: 520, spread: 26 * this.sc, up: 40 + v / 30, colors: ['#e6e0d4', '#cfc7b8', '#bdb4a4'], size: Math.max(2, Math.round(this.sc * 1.5)), gravity: 140, r: 60 + this.sc * 20 })
+  }
   knock(vx, vy) {
     this.dismiss(true)
     this.state = 'air'; this.surf = null; this.vx = vx; this.vy = vy; this.tumble = true
@@ -137,10 +156,19 @@ export class Actor {
     tx = tx ?? rnd(s.x1 + 30, s.x2 - 30)
     const rise = Math.max(60, this.y - s.y + 70)
     const vy = -Math.sqrt(2 * G * rise), tUp = -vy / G, tDown = Math.sqrt(2 * Math.max(10, rise - (this.y - s.y)) / G)
-    this.vx = (tx - this.x) / (tUp + tDown); this.vy = vy
-    this.facing = Math.sign(this.vx) || this.facing
-    this.state = 'air'; this.surf = null; this.tumble = false
-    this.play('jumpUp')
+    const vx = (tx - this.x) / (tUp + tDown)
+    this.facing = Math.sign(vx) || this.facing
+    const go = () => {
+      if (this.removed || this.state === 'held' || this.state === 'air') return
+      this.state = 'air'; this.surf = null; this.tumble = false; this.vx = vx; this.vy = vy
+      this.squash(-0.1); if (rise > 160) this.dust(500)
+      this.airPose()
+    }
+    // a short crouch before take-off, if the character has one
+    if (this.grounded && this.state !== 'down' && this.A.ids.jumpStart != null) {
+      this.state = 'act'; this.actThen = go; this.play('jumpStart', { loop: false }); this.actUntil = world.t + 260
+      this.jumping = true
+    } else go()
   }
 
   // ------------------------------------------------------------ Stand
@@ -207,14 +235,26 @@ export class Actor {
     }
     // riding a window top: follow it while it moves, fall when it goes away
     if (this.surf && this.state !== 'air') {
-      const s = surfaceAt(this.surf.id, this.x)
+      // find the same window's top, wherever the window has moved to since the last step
+      let s = null, shift = 0
+      for (const p of surfaces()) {
+        if (p.id !== this.surf.id) continue
+        const sh = !p.floor && p.wx != null && this.surf.wx != null ? p.wx - this.surf.wx : 0
+        if (this.x + sh >= p.x1 - 6 && this.x + sh <= p.x2 + 6) { s = p; shift = sh; break }
+      }
       if (!s) {
-        this.vx = this.state === 'walk' ? this.facing * WALK * this.sc * this.walkSpeed : 0
-        this.state = 'air'; this.vy = 0; this.surf = null; this.tumble = false
-        this.play('fall') || this.play('jumpUp')
+        const walking = this.state === 'walk', wasAsleep = this.state === 'sleep'
+        this.state = 'air'; this.surf = null; this.tumble = false; this.target = null
+        if (walking) { this.vx = this.facing * (WALK * this.sc * this.walkSpeed * 1.5 + 50); this.vy = -230 * Math.sqrt(this.sc / 2) } // hop off the edge
+        else {
+          // the window went away under them
+          this.vx = 0; this.vy = 0
+          if (!wasAsleep && Math.random() < 0.5) say(this, Math.random() < 0.5 ? '!?' : 'Whoa—', 900)
+        }
+        this.airPose()
       } else {
-        if (!s.floor && this.surf.x1 != null) this.x += s.x1 - this.surf.x1
-        this.surf.x1 = s.x1; this.y = s.y
+        if (shift) { this.x += shift; this.px += shift; if (this.target != null) this.target += shift }
+        this.surf.wx = s.wx; this.y = s.y
       }
     }
     if (this.state === 'air') this.stepAir(dt)
@@ -237,10 +277,11 @@ export class Actor {
       this.vx = -this.vx * 0.45
     }
     if (ny < top && this.vy < 0) this.vy = -this.vy * 0.35
+    if (!this.tumble) this.airPose()
     let landed = null
     if (this.vy > 0) for (const s of surfaces()) if (nx >= s.x1 && nx <= s.x2 && this.y <= s.y + 0.5 && ny >= s.y && (!landed || s.y < landed.y)) landed = s
     this.x = nx
-    if (landed) { this.y = landed.y; this.surf = { id: landed.id, x1: landed.x1 }; this.land(this.vy) }
+    if (landed) { this.y = landed.y; this.surf = { id: landed.id, wx: landed.wx }; this.land(this.vy) }
     else this.y = ny
     if (this.y > world.H + 300) { const f = floorUnder(this.x); this.teleport(clamp(this.x, f.x1 + 40, f.x2 - 40), f.y); this.surf = { id: 'floor' + world.geometry.floors.indexOf(f) }; this.vy = 0; this.idle() }
   }
@@ -249,14 +290,37 @@ export class Actor {
     if (this.tumble) {
       if (v > HARD) { spark(this.x, this.y - 8, v > 2000 ? 3 : 2, this.sc / 2); hitSound(clamp(v / 3000, 0.15, 0.6)) }
       if (v > HARD * 1.6 && !this.bounced) { this.bounced = true; this.vy = -v * 0.28; this.vx *= 0.6; this.y -= 1; this.surf = null; this.play('bounce', { loop: false }) || this.play('fall'); return }
-      this.tumble = false; this.bounced = false; this.vx *= 0.5
-      this.state = 'down'; this.downUntil = world.t + rnd(900, 1600); this.play('lie')
+      const wasBounced = this.bounced
+      this.tumble = false; this.bounced = false
+      if (v > 700 || wasBounced) {
+        this.vx *= 0.5; this.dust(v)
+        this.state = 'down'; this.downUntil = world.t + rnd(900, 1600); this.play('lie')
+      } else {
+        // a gentle toss: they get their feet under them and stagger
+        this.vx = 0; this.squash(0.14); this.dust(v)
+        this.state = 'act'; this.actThen = null; this.play('hit', { loop: false }); this.actUntil = world.t + 450
+      }
       if (this.onLand) { const f = this.onLand; this.onLand = null; f() }
       return
     }
+    // on their feet: squash, a puff of dust, and a landing that matches the height
+    //   v = sqrt(2 G h): 450 ≈ 4 cm hop, 1100 ≈ 230 px, 1700 ≈ 560 px (a tall window), 2400 ≈ a whole screen
     this.vx = 0
     this.idle()
-    if (v > 500 && this.A.ids.land != null) { this.state = 'act'; this.actThen = null; this.play('land', { loop: false }); this.actUntil = world.t + 1500 }
+    this.squash(clamp(v / 2600, 0.03, 0.2))
+    if (v > 450) this.dust(v)
+    if (v > 1700) hitSound(0.1)
+    const hold = v < 320 ? 0 : v < 1100 ? 150 : v < 1700 ? 280 : 560
+    if (hold) {
+      const useLand = this.A.ids.land != null && v < 1700
+      const pose = useLand ? 'land' : this.A.ids.crouch != null ? 'crouch' : null
+      if (pose) {
+        this.state = 'act'; this.play(pose, { loop: !useLand }); this.actUntil = world.t + (useLand ? Math.min(this.body.length, 600) : hold)
+        // after a big drop: crouch a moment, then stand up properly
+        this.actThen = !useLand && v >= 1700 && this.A.ids.standUp != null && this.A.ids.standUp !== this.A.ids.crouch ? () => this.act('standUp') : null
+        if (v >= 2400 && Math.random() < 0.4) say(this, pick(['Ow…', 'Ngh.', '…I meant to do that.']), 1400)
+      }
+    }
     if (this.onLand) { const f = this.onLand; this.onLand = null; f() }
   }
   /** Where it was `ms` ago (from the position history). */
@@ -270,7 +334,7 @@ export class Actor {
   /** Does anything about this character change on screen right now? (drives the frame pacing) */
   moving() {
     if (this.frozenUntil > world.t) return false
-    if (this.state === 'walk' || this.state === 'air' || this.state === 'held' || this.fade) return true
+    if (this.state === 'walk' || this.state === 'air' || this.state === 'held' || this.fade || this.squashNow()) return true
     if (this.state === 'down' && Math.abs(this.vx) > 2) return true
     const st = this.stand
     if (st && (st.phase !== 'idle' || st.alpha < 1 || Math.abs(st.x - this.x - (this.entry.stand.offsetX || 0) * this.sc * this.facing) > 1)) return true
@@ -334,13 +398,14 @@ export class Actor {
     const v0 = this.body.action, v1 = this.body.i, v2 = this.facing, v3 = Math.round(this.alpha * 32), v4 = shadow
     const v5 = st ? st.player.action : -1, v6 = st ? st.player.i : -1, v7 = st ? Math.round(st.x - x) : 0, v8 = st ? Math.round(st.y - y) : 0, v9 = bob, v10 = st ? Math.round(st.alpha * 24) : 0
     const v11 = this.pinned > world.t ? 1 : 0
-    if (k[0] === v0 && k[1] === v1 && k[2] === v2 && k[3] === v3 && k[4] === v4 && k[5] === v5 && k[6] === v6 && k[7] === v7 && k[8] === v8 && k[9] === v9 && k[10] === v10 && k[11] === v11) {
+    const sq = this.squashNow(), v12 = Math.round(sq * 200)
+    if (k[0] === v0 && k[1] === v1 && k[2] === v2 && k[3] === v3 && k[4] === v4 && k[5] === v5 && k[6] === v6 && k[7] === v7 && k[8] === v8 && k[9] === v9 && k[10] === v10 && k[11] === v11 && k[12] === v12) {
       if (this.rect) { this.rect.x += x - this.lx; this.rect.y += y - this.ly }
       if (this.standRect) { this.standRect.x += x - this.lx; this.standRect.y += y - this.ly }
       this.lx = x; this.ly = y
       return false
     }
-    k[0] = v0; k[1] = v1; k[2] = v2; k[3] = v3; k[4] = v4; k[5] = v5; k[6] = v6; k[7] = v7; k[8] = v8; k[9] = v9; k[10] = v10; k[11] = v11
+    k[0] = v0; k[1] = v1; k[2] = v2; k[3] = v3; k[4] = v4; k[5] = v5; k[6] = v6; k[7] = v7; k[8] = v8; k[9] = v9; k[10] = v10; k[11] = v11; k[12] = v12
     this.lx = x; this.ly = y
     const g = this.g
     g.setTransform(DPR, 0, 0, DPR, -ox * DPR, -oy * DPR)
@@ -355,7 +420,9 @@ export class Actor {
     const drawStand = () => { this.standRect = st.player.draw(g, snap(st.x), snap(st.y + (e.offsetY || 0) * sc + (rushing ? 0 : bob - 3 * sc)), this.facing, sc, clamp(st.alpha, 0, 1) * this.alpha * (rushing ? 1 : 0.92)) }
     this.standRect = null
     if (st && e && !rushing) drawStand()
+    if (sq) { g.save(); g.translate(x, y); g.scale(1 + sq * 0.6, 1 - sq); g.translate(-x, -y) }
     this.rect = this.body.draw(g, x, y + sink, this.facing, sc, this.alpha)
+    if (sq) g.restore()
     if (st && e && rushing) drawStand()
     return true
   }

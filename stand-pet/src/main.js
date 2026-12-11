@@ -19,6 +19,19 @@ const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8'))
 const BASE_PETS = readJson(path.join(ROOT, 'pets.json'), [])
 const BASE_LORE = readJson(path.join(ROOT, 'data', 'lore.json'), { characters: {}, relations: [], groups: {}, bonds: {} })
 const ABILITIES = readJson(path.join(ROOT, 'data', 'abilities.json'), { rules: [] })
+const SIZES = readJson(path.join(ROOT, 'data', 'sizes.json'), {})
+// dialogue: every data/talk/*.json merged (voices, scenes, stand scenes, world remarks)
+const TALK = (() => {
+  const t = { voices: {}, scenes: [], generic: [], stand: [], solo: [], fallback: {}, abilityReact: {} }
+  let dir = []; try { dir = fs.readdirSync(path.join(ROOT, 'data', 'talk')).filter((f) => f.endsWith('.json')).sort() } catch {}
+  for (const f of dir) {
+    const d = readJson(path.join(ROOT, 'data', 'talk', f), {})
+    Object.assign(t.voices, d.voices || {}); Object.assign(t.fallback, d.fallback || {}); t.stands = { ...(t.stands || {}), ...(d.stands || {}) }
+    for (const k of ['scenes', 'generic', 'stand', 'solo']) if (Array.isArray(d[k])) t[k].push(...d[k])
+    for (const [k, v] of Object.entries(d.abilityReact || {})) t.abilityReact[k] = { ...(t.abilityReact[k] || {}), ...v }
+  }
+  return t
+})()
 const packs = loadPacks(PACKS, BASE_LORE)
 const LORE = packs.lore
 // a few alternate builds carry their file name as their name ("jonathan_asb"): show the real name instead
@@ -53,7 +66,7 @@ function geometry() {
   const o = layer.bounds
   return {
     bounds: o,
-    floors: use.map((d) => ({ x1: d.workArea.x - o.x, x2: d.workArea.x + d.workArea.width - o.x, y: d.workArea.y + d.workArea.height - o.y, top: d.workArea.y - o.y })),
+    floors: use.map((d) => ({ x1: d.workArea.x - o.x, x2: d.workArea.x + d.workArea.width - o.x, y: d.workArea.y + d.workArea.height - o.y, top: d.workArea.y - o.y, bottom: d.bounds.y + d.bounds.height - o.y })),
     hz: Math.max(...use.map((d) => d.displayFrequency || 60)),
     mixedDpi: !same,
   }
@@ -75,16 +88,44 @@ function createLayer() {
 }
 function showLayer() {
   if (!pet || pet.isDestroyed()) return
-  const visible = !settings.hidden && !(settings.hideInFullscreen && fullscreen)
+  const m = settings.fullscreenMode
+  const hideFs = fullscreen && (m === 'hide' || (m === 'audience' && appKind === 'game'))
+  const visible = !settings.hidden && !hideFs
   if (visible && !pet.isVisible()) pet.showInactive()
   if (!visible && pet.isVisible()) pet.hide()
   send('paused', !visible)
 }
 
 // ---------------------------------------------------------------- other windows: platforms + fullscreen
-function onWindows({ w, fs: fsNow }) {
+// The kind of app in front, from its process name only (window titles are never read).
+const APP_KINDS = [
+  ['game', /^(steam|steamwebhelper|epicgameslauncher|riotclientservices|leagueclient|league of legends|valorant.*|r5apex.*|fortnite.*|cs2|csgo|dota2|gta5|gtav|eldenring|minecraft.*|javaw|robloxplayerbeta|overwatch|rocketleague|genshinimpact|starrail|zenlesszonezero|wutheringwaves.*|cyberpunk2077|witcher3|bg3.*|helldivers2|eurotrucks2|forzahorizon.*|eafc.*|fifa.*|cod|modernwarfare|blackops.*|destiny2|warframe.*|pathofexile.*|diablo iv|hearthstone|wow|battle\.net|ubisoftconnect|upc|eadesktop|origin|goggalaxy|xboxpcapp|gamebar|osu!|osu)$/],
+  ['code', /^(code|code - insiders|cursor|windsurf|devenv|idea64|pycharm64|webstorm64|rider64|clion64|goland64|studio64|sublime_text|notepad\+\+|atom|zed|nvim-qt|neovide|android studio)$/],
+  ['terminal', /^(windowsterminal|wt|cmd|powershell|pwsh|conhost|wezterm-gui|alacritty|mintty|putty)$/],
+  ['browser', /^(chrome|msedge|firefox|brave|opera|opera_gx|vivaldi|arc|zen|librewolf|waterfox|iexplore)$/],
+  ['music', /^(spotify|itunes|applemusic|foobar2000|musicbee|aimp|winamp|tidal|deezer|groove|zunemusic|vlc-music)$/],
+  ['video', /^(ffplay|microsoft\.media\.player|vlc|mpc-hc64|mpc-hc|mpc-be64|potplayermini64|potplayer|mpv|netflix|disney\+|primevideo|zunevideo|video\.ui|plex|kodi|obs64|obs)$/],
+  ['chat', /^(discord|slack|teams|ms-teams|telegram|whatsapp|signal|zoom|skype|messenger|element)$/],
+  ['office', /^(winword|excel|powerpnt|onenote|outlook|olk|soffice.*|wps|et|wpp|acrord32|acrobat|notion|obsidian)$/],
+  ['text', /^(notepad|wordpad|typora|marktext)$/],
+  ['calc', /^(calculatorapp|calc|calculator)$/],
+  ['art', /^(photoshop|illustrator|krita|clipstudiopaint|mspaint|paint|gimp.*|aseprite|blender|figma|procreate|paintdotnet|sai2?)$/],
+  ['files', /^(explorer)$/],
+]
+let appKind = '', appName = ''
+function kindOf(proc) { for (const [k, re] of APP_KINDS) if (re.test(proc)) return k; return '' }
+function onWindows({ w, fs: fsNow, app = '' }) {
   if (!pet || pet.isDestroyed() || !layer) return
-  if (fsNow !== fullscreen) { fullscreen = fsNow; showLayer() }
+  if (app !== appName) {
+    appName = app
+    const k = kindOf(app)
+    if (k !== appKind) { appKind = k; send('app', k); if (fullscreen) showLayer() }
+  }
+  if (fsNow !== fullscreen) {
+    fullscreen = fsNow; showLayer()
+    // fullscreen covers the taskbar, so the floor drops to the very bottom of the screen while it lasts
+    send('fullscreen', fullscreen && settings.fullscreenMode === 'audience' ? { kind: appKind } : null)
+  }
   const o = layer.bounds
   const rects = w.map(([id, l, t, r, b]) => {
     const d = screen.screenToDipRect(null, { x: l, y: t, width: r - l, height: b - t })
@@ -99,7 +140,7 @@ function onWindows({ w, fs: fsNow }) {
       const a = rects[j]
       if (a.t - 2 <= win.t && a.b >= win.t) segs = segs.flatMap(([x1, x2]) => (a.r <= x1 || a.l >= x2) ? [[x1, x2]] : [[x1, a.l], [a.r, x2]].filter(([p, q]) => q - p > 0))
     }
-    for (const [x1, x2] of segs) if (x2 - x1 >= 70) plats.push({ id: win.id, x1, x2, y: win.t })
+    for (const [x1, x2] of segs) if (x2 - x1 >= 70) plats.push({ id: win.id, x1, x2, y: win.t, wx: win.l })
   })
   lastPlatforms = plats
   send('platforms', plats)
@@ -112,7 +153,10 @@ function update(patch) {
   const before = settings
   settings = store.update(patch)
   send('settings', settings)
-  if (before.hidden !== settings.hidden || before.hideInFullscreen !== settings.hideInFullscreen) showLayer()
+  if (before.hidden !== settings.hidden || before.fullscreenMode !== settings.fullscreenMode) {
+    showLayer()
+    send('fullscreen', fullscreen && settings.fullscreenMode === 'audience' ? { kind: appKind } : null)
+  }
   if (before.typingReactions !== settings.typingReactions) typingHook(settings.typingReactions)
   buildTray()
 }
@@ -271,7 +315,7 @@ function typingHook(on) {
 }
 
 // ---------------------------------------------------------------- IPC
-ipcMain.handle('init', () => ({ settings, pets: PETS, lore: LORE, abilities: ABILITIES, geometry: geometry(), platforms: lastPlatforms, battery: powerMonitor.isOnBatteryPower(), presets: PRESETS, max: MAX_CHARACTERS, packs: packs.list }))
+ipcMain.handle('init', () => ({ settings, pets: PETS, lore: LORE, abilities: ABILITIES, talk: TALK, sizes: SIZES, geometry: geometry(), platforms: lastPlatforms, battery: powerMonitor.isOnBatteryPower(), presets: PRESETS, max: MAX_CHARACTERS, packs: packs.list }))
 ipcMain.on('update', (_, patch) => update(patch))
 ipcMain.on('mouse-over-pet', (_, over) => pet && !pet.isDestroyed() && pet.setIgnoreMouseEvents(!over, { forward: true }))
 ipcMain.on('menu', (_, info) => showCharacterMenu(info))

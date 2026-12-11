@@ -69,7 +69,11 @@ export const BOND_LABEL = {
 }
 
 /** A short line this character might say (for the optional speech bubbles). */
+let voiceHook = null
+/** talk.js plugs each character's own voice in here. */
+export function setVoiceHook(fn) { voiceHook = fn }
 export function lineOf(lore, mood = 'idle') {
+  if (voiceHook) { const v = voiceHook(lore, mood); if (v) return v }
   const own = lore.lines || []
   const generic = {
     idle: ['…', 'Hm.', 'Hmm…'],

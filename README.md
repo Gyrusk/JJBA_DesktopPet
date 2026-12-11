@@ -16,8 +16,13 @@ and every now and then someone stops time. *Yare yare daze.*
 ## What they get up to
 
 - 🚶 **Wander, sit, stretch, nap.** Windows are ledges: drag one and whoever's standing on it rides along.
-- 💬 **They know each other.** Friends drop by to chat, DIO's crew gathers around DIO, Joseph and Caesar
-  bicker, and arch-rivals glare… and *occasionally* throw a few punches (or never, in Peaceful mode).
+- 💬 **They know each other.** All 79 characters, Parts 1–7, have their own voice and nearly 140 hand-written scenes:
+  Joseph predicts your next line, Kira leaves for bed at eleven, Mista panics when exactly four of them
+  are on screen, Ghiaccio loses it over idioms, Rohan refuses. Arch-rivals glare… and *occasionally*
+  throw a few punches (or never, in Peaceful mode).
+- 👀 **They notice what you're doing** (from the app's name only, never window titles): Rohan critiques
+  your code, Gyro requests the cheese song. Go fullscreen on a video and a few of them sit in the
+  corner to watch with you. Games hide them completely.
 - ⏱️ **Stand abilities, pet-sized.** Time stop freezes the *other characters*, King Crimson skips a
   moment, Crazy Diamond fixes whoever got knocked over. Your actual desktop is never touched.
 - 🖱️ **Pick them up, toss them around.** They remember it.
@@ -37,7 +42,7 @@ at once, or drop a whole crew in (Stardust Crusaders, Team Bucciarati, DIO's man
 
 ### 🎁 The easy way: installer
 
-Grab **`Stand Pet Setup 2.0.0.exe`** from [Releases](../../releases), run it, done.
+Grab **`Stand Pet Setup 2.1.0.exe`** from [Releases](../../releases), run it, done.
 It's not code-signed, so Windows SmartScreen may ask: **More info → Run anyway**.
 
 ### 🛠️ From source + the asset pack

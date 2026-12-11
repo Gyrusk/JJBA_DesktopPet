@@ -78,8 +78,37 @@ public static class WinWatch {
       sb.Append('[').Append(h.ToInt64()).Append(',').Append(r.L).Append(',').Append(r.T).Append(',').Append(r.R).Append(',').Append(r.B).Append(']');
       return true;
     }, IntPtr.Zero);
-    sb.Append("],\"fs\":").Append(Fullscreen() ? "true" : "false").Append('}');
+    sb.Append("],\"fs\":").Append(Fullscreen() ? "true" : "false");
+    sb.Append(",\"app\":\"").Append(ForegroundProcess()).Append("\"}");
     return sb.ToString();
+  }
+  // Only the executable's name (e.g. "code", "chrome"), never the window title: Stand Pet must not read
+  // what you are looking at, only roughly what kind of app it is.
+  [DllImport("kernel32.dll")] static extern IntPtr OpenProcess(uint access, bool inherit, uint pid);
+  [DllImport("kernel32.dll")] static extern bool CloseHandle(IntPtr h);
+  [DllImport("kernel32.dll", CharSet = CharSet.Unicode)] static extern bool QueryFullProcessImageName(IntPtr h, uint flags, StringBuilder s, ref uint n);
+  static uint lastPid = 0; static string lastName = "";
+  static string ForegroundProcess() {
+    var h = GetForegroundWindow();
+    if (h == IntPtr.Zero) return "";
+    uint pid; GetWindowThreadProcessId(h, out pid);
+    if (pid == 0 || pid == Self) return "";
+    if (pid == lastPid) return lastName;
+    string name = "";
+    var p = OpenProcess(0x1000, false, pid); // PROCESS_QUERY_LIMITED_INFORMATION
+    if (p != IntPtr.Zero) {
+      var sb = new StringBuilder(520); uint n = 520;
+      if (QueryFullProcessImageName(p, 0, sb, ref n)) {
+        string s = sb.ToString(); int k = s.LastIndexOf('\\'); s = k >= 0 ? s.Substring(k + 1) : s;
+        if (s.EndsWith(".exe", StringComparison.OrdinalIgnoreCase)) s = s.Substring(0, s.Length - 4);
+        var clean = new StringBuilder();
+        foreach (char c in s.ToLowerInvariant()) if (char.IsLetterOrDigit(c) || c == '.' || c == '_' || c == '-') clean.Append(c);
+        name = clean.ToString();
+      }
+      CloseHandle(p);
+    }
+    lastPid = pid; lastName = name;
+    return name;
   }
   static bool Fullscreen() {
     var h = GetForegroundWindow();

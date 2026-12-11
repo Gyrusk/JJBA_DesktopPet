@@ -8,6 +8,7 @@ import { bond, lineOf } from './social.js'
 import { say } from './fx.js'
 import { sparCandidate, startSpar } from './combat.js'
 import { abilityFor, useAbility, autonomousAbility } from './abilities.js'
+import { talkReady, sceneFor, groupSceneFor, playScene, standMeeting, sayAboutWorld } from './talk.js'
 
 const ACTIVITY = { calm: 0.55, normal: 1, lively: 1.6 }
 const SOCIAL = { rare: 0.4, normal: 1, often: 1.9 }
@@ -25,7 +26,7 @@ export function night() {
 
 /** Free to be asked to do something social (not grabbed, fighting, mid-air, asleep...). */
 export function available(o, { sleepingOk = false } = {}) {
-  if (o.removed || o.busy || o.frozenUntil > world.t || o.alpha < 0.9) return false
+  if (o.removed || o.benched || o.busy || o.frozenUntil > world.t || o.alpha < 0.9 || o.task?.audience) return false
   if (o.state === 'air' || o.state === 'held' || o.state === 'down' || o.state === 'act') return false
   if (o.state === 'sleep' && !sleepingOk) return false
   return true
@@ -134,7 +135,7 @@ function hopTask(s) {
   let started = false
   return task('hop', (a) => {
     if (!started) { started = true; a.jumpTo(s); return true }
-    return a.state === 'air'
+    return a.state === 'air' || (a.state === 'act' && (a.animName === 'jumpStart' || a.animName === 'land' || a.animName === 'crouch'))
   })
 }
 function standOutTask(ms) {
@@ -149,7 +150,7 @@ function standOutTask(ms) {
 
 // --- social: walk over to someone and chat; relax together; gather as a group
 function visitTask(o, b) {
-  let phase = 'go', lines = 0, nextLine = 0, giveUp = world.t + 9000
+  let phase = 'go', lines = 0, nextLine = 0, giveUp = world.t + 9000, scene = null
   const t = task('visit', (a) => {
     if (o.removed) return false
     if (phase === 'go') {
@@ -163,12 +164,20 @@ function visitTask(o, b) {
       phase = 'chat'; nextLine = world.t
       interrupt(o, 'replaced'); setTask(o, listenTask(a)); t.partner = o
       a.face(o.x); o.face(a.x)
+      if (talkReady()) {
+        const sc = (a.can.stand && o.can.stand && chance(0.2) && standMeeting(a, o)) || sceneFor(a, o)
+        if (sc) { scene = playScene(sc); giveUp = world.t + 40000 }
+      }
       return true
     }
     if (phase === 'chat') {
-      if (o.task?.with !== a) return false
+      if (o.task?.with !== a) { scene && scene.stop(); return false }
+      if (scene) {
+        if (!scene.done && world.t < giveUp) return true
+        scene = null; lines = 99
+      }
       if (world.t < nextLine) return true
-      if (lines >= 2 + Math.floor(rnd(0, 3))) {
+      if (lines >= 99 || lines >= 2 + Math.floor(rnd(0, 3))) {
         a.remember('chat', o); o.remember('chat', a)
         if (b.warmth > 0.5 && a.energy < 0.6 && chance(0.6) && a.can.sit && o.can.sit) { // relax together
           const ms = rnd(14000, 30000)
@@ -188,11 +197,11 @@ function visitTask(o, b) {
       return true
     }
     return false
-  }, { with: o })
+  }, { with: o, end: () => { if (scene) scene.stop() } })
   return t
 }
 function listenTask(who) {
-  return task('listen', (a) => { if (who.removed || who.task?.partner !== a && who.task?.with !== a) return false; if (a.state === 'idle') a.face(who.x); return world.t - a.task.t0 < 20000 }, { with: who, locked: false })
+  return task('listen', (a) => { if (who.removed || who.task?.partner !== a && who.task?.with !== a) return false; if (a.state === 'idle') a.face(who.x); return world.t - a.task.t0 < 45000 }, { with: who, locked: false })
 }
 function avoidTask(o) {
   return task('avoid', (a) => {
@@ -358,7 +367,7 @@ function watchTask(o) {
 
 /** Called every simulation step for every actor. */
 export function think(a, dt) {
-  if (a.removed || a.state === 'held' || a.frozenUntil > world.t) return
+  if (a.removed || a.benched || a.state === 'held' || a.frozenUntil > world.t) return
   if (a.task) {
     let keep = false
     try { keep = a.task.update(a, dt) } catch (e) { console.warn('task', a.task.name, e); keep = false }
@@ -368,6 +377,8 @@ export function think(a, dt) {
   if (world.t < a.nextThink || (a.state !== 'idle' && a.state !== 'sit')) return
   a.nextThink = world.t + rnd(2500, 6500) / actMul()
   if (world.screenshot) return
+  // now and then, a remark about the time, the crowd or what you're doing (soloLine rate-limits itself)
+  if (world.settings.bubbles !== false && chance(0.12 * socMul())) sayAboutWorld(a)
   if (a.cfg.mode === 'cursor' || (a.cfg.mode === 'follow' && a.cfg.follow)) { setTask(a, followTask()); return }
   const pickF = choose(a)
   if (!pickF) return
@@ -427,6 +438,12 @@ export function groupTick() {
     interrupt(o, 'replaced')
     setTask(o, gatherTask(x, cx, lead && o !== lead ? lead : null, ms, !!lead && bond(o.lore, lead.lore).type === 'follower'))
   }
+  // once everyone has arrived, the group has a proper conversation
+  after(6000, () => {
+    const here = members.filter((o) => !o.removed && o.task?.name === 'gather')
+    const g = here.length >= 3 && groupSceneFor(here)
+    if (g) playScene(g)
+  })
 }
 
 export { sitTask, sleepTask, poseTask, standOutTask, walkTask, wake, followTask, visitTask, restFor }

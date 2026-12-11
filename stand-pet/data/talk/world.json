@@ -1,0 +1,43 @@
+{
+  "_": "Things one character says about the world around them. solo: triggered by the time, how many are out, or the kind of app in front (only its kind; window titles are never read). Each entry: who (keys, or '*'), when, lines (picked one at a time), action.",
+  "solo": [
+    { "id": "kira-eleven", "who": ["kira"], "when": { "hour": [23, 24] }, "lines": ["Eleven o'clock. Bedtime. Without fail."], "action": "sleep" },
+    { "id": "kira-milk", "who": ["kira"], "when": { "hour": [22, 23] }, "lines": ["Time for a glass of warm milk.", "Twenty minutes of stretching, then bed."] },
+    { "id": "late", "who": "*", "when": { "hour": [1, 5] }, "lines": ["It's really late, you know.", "Go to sleep. That's an order.", "Yare yare… still up?"] },
+    { "id": "late-jotaro", "who": ["jotaro", "jotaro_p4", "jotaro_p6", "jolyne"], "when": { "hour": [1, 5] }, "lines": ["…Go to bed.", "It's late. Good grief."] },
+    { "id": "late-dio", "who": ["dio", "dio_brando", "diego"], "when": { "hour": [0, 5] }, "lines": ["Ahh. The night. My time.", "WRYYY. The perfect hour."] },
+    { "id": "morning", "who": "*", "when": { "hour": [6, 10] }, "lines": ["Good morning!", "*yawns*", "Morning already?"] },
+    { "id": "morning-giorno", "who": ["giorno"], "when": { "hour": [6, 11] }, "lines": ["Buongiorno.", "Buongiorno. Even the name says good morning."] },
+    { "id": "lunch", "who": ["mista", "okuyasu", "narancia", "josuke", "gyro", "polnareff"], "when": { "hour": [12, 14] }, "lines": ["Lunch time! Anyone hungry?", "I could really go for some pasta.", "Is there pizza? There should be pizza."] },
+    { "id": "four", "who": ["mista"], "when": { "count": 4 }, "lines": ["Wait. One, two, three… FOUR of us?! Someone leave!", "Four people on one desktop. This is bad luck, man."], "action": "away" },
+    { "id": "two", "who": ["hol_horse"], "when": { "count": 2 }, "lines": ["Just the two of us, partner. You're number one."] },
+    { "id": "crowd", "who": "*", "when": { "countAtLeast": 9 }, "lines": ["It's getting crowded in here.", "So many Stand users in one place…"] },
+
+    { "id": "app-code", "who": "*", "when": { "app": "code" }, "lines": ["*reads your code over your shoulder*", "Looks complicated.", "Is that a bug? There's a bug."] },
+    { "id": "app-code-x", "who": ["rohan", "stroheim", "fugo", "narancia", "kakyoin", "pucci", "mikitaka"], "when": { "app": "code" }, "by": { "rohan": ["Code is like manga. Flow, panels, timing.", "Hm. Your variable names lack drama."], "stroheim": ["German engineers would have finished this yesterday!"], "fugo": ["Missing semicolon. Line… somewhere. I'm calm."], "narancia": ["What's an 'undefined'? Is it like a ghost?"], "kakyoin": ["I'd rather play a game, but this is interesting."], "pucci": ["Recursion. A spiral staircase. Fascinating."], "mikitaka": ["I understand this language. It is very old."] } },
+    { "id": "app-browser", "who": "*", "when": { "app": "browser" }, "lines": ["Look something up for me?", "The internet is huge.", "*peeks at your tabs*"] },
+    { "id": "app-browser-x", "who": ["old_joseph", "joseph", "rohan", "dio"], "when": { "app": "browser" }, "by": { "old_joseph": ["Hermit Purple works on the internet too, you know!", "Search 'Joseph Joestar handsome'."], "joseph": ["Can it tell me where Caesar went?"], "rohan": ["Research? Good. Reality is the best material."], "dio": ["Search for heaven. Go on."] } },
+    { "id": "app-music", "who": "*", "when": { "app": "music" }, "lines": ["♪", "Ooh, music.", "*taps foot*"] },
+    { "id": "app-music-x", "who": ["kira", "bruno", "giorno", "gyro", "polnareff", "jotaro", "jolyne", "pucci", "valentine", "trish"], "when": { "app": "music" }, "by": { "kira": ["Put on some Queen. For me."], "bruno": ["Sticky Fingers. Great album."], "giorno": ["Prince, maybe? Gold Experience."], "gyro": ["♪ Pizza mozzarella ♪", "Play the cheese song, man."], "polnareff": ["Ah! Music! Paris!"], "jotaro": ["…Turn it up."], "jolyne": ["Stone Free! …it's a song too, you know."], "pucci": ["Whitesnake. Fitting."], "valentine": ["Dirty Deeds Done Dirt Cheap. A classic."], "trish": ["Spice Girls? Please say Spice Girls."] } },
+    { "id": "app-video", "who": "*", "when": { "app": "video" }, "lines": ["What are we watching?", "Popcorn?", "Ooh, a show."] },
+    { "id": "app-game", "who": "*", "when": { "app": "game" }, "lines": ["A game? Let me watch.", "You can do it!", "Go go go!"] },
+    { "id": "app-game-x", "who": ["kakyoin", "joseph", "old_joseph", "okuyasu", "narancia", "dio"], "when": { "app": "game" }, "by": { "kakyoin": ["Gaming? I was undefeated, you know. Rero rero.", "Let me play next."], "joseph": ["I bet I can guess your next move!"], "old_joseph": ["When I was young we didn't have games. We had VAMPIRES."], "okuyasu": ["Whoa, the graphics! What's graphics?"], "narancia": ["Can I play?! Can I? Can I?"], "dio": ["Hmph. I prefer real conquest."] } },
+    { "id": "app-office", "who": "*", "when": { "app": "office" }, "lines": ["Paperwork. Yare yare.", "Work, work, work.", "You're doing great."] },
+    { "id": "app-office-x", "who": ["kira", "fugo", "valentine"], "when": { "app": "office" }, "by": { "kira": ["An office job. Quiet. Respectable. I approve."], "fugo": ["Your spreadsheet has a formula error."], "valentine": ["Documents. The backbone of a nation."] } },
+    { "id": "app-text", "who": ["rohan", "koichi", "jotaro_p4"], "when": { "app": "text" }, "by": { "rohan": ["A blank page! My favourite.", "Write something interesting. I'll be reading."], "koichi": ["Are you writing a diary? I won't read it!"], "jotaro_p4": ["Notes. Good habit."] } },
+    { "id": "app-calc", "who": ["narancia", "fugo", "mista", "pucci", "shigechi"], "when": { "app": "calc" }, "by": { "narancia": ["Ask it what 16 times 55 is!"], "fugo": ["I can do that faster in my head."], "mista": ["Don't type a four. Please."], "pucci": ["Is it prime? Please be prime."], "shigechi": ["Count my coins! Count my coins!"] } },
+    { "id": "app-chat", "who": "*", "when": { "app": "chat" }, "lines": ["Who are you talking to?", "Say hi from me!", "*pretends not to read*"] },
+    { "id": "app-art", "who": ["rohan", "jonathan", "yukako"], "when": { "app": "art" }, "by": { "rohan": ["Let me see. Hm. The linework needs confidence.", "Not bad. Not Rohan Kishibe, but not bad."], "jonathan": ["How lovely!"], "yukako": ["Draw Koichi-kun."] } },
+    { "id": "app-terminal", "who": "*", "when": { "app": "terminal" }, "lines": ["Hacker stuff?", "Green text. Very serious.", "*squints at the terminal*"] }
+  ],
+  "fallback": {
+    "g": ["Hey, {B}.", "Oh, hi.", "Hello."],
+    "t": ["Nice day, huh?", "This desktop's pretty comfy.", "I wonder what's in that folder."],
+    "r": ["Huh.", "Interesting.", "Really?"],
+    "i": ["…", "Hm.", "Hmm…"],
+    "f": ["Good to see you."], "v": ["Tch.", "What do you want?"],
+    "s": ["z z z…", "Zzz…"], "wk": ["*yawn*", "Huh?", "Mm."],
+    "h": ["Hey!", "Put me down!", "Whoa!"], "win": ["Hah!"], "lose": ["Ugh."],
+    "w": ["Ooh.", "Whoa!", "…", "Hm."]
+  }
+}

@@ -12,9 +12,16 @@ const CANDIDATES = {
   standUp: () => [12],
   lie: (e) => [5110, e.anims.lie],
   getup: (e) => [e.anims.getup, 5120],
-  jumpUp: (e) => [e.anims.jumpUp, 41, 40],
-  fall: (e) => [e.anims.fall, 5050, 44, 41],
+  // controlled jumps and falls: MUGEN's jump set (40 take-off, 41/42 rising, 44/45 coming down, 47 landing)
+  jumpStart: () => [40],
+  jumpUp: (e) => [e.anims.jumpUp, 41, 42],
+  jumpFwd: () => [42, 41],
+  jumpDown: () => [44, 45, 41],
+  jumpFwdDown: () => [45, 44, 42],
   land: (e) => [e.anims.land, 47],
+  crouch: (e) => [11, e.anims.crouch, 10],
+  // out of control (thrown, knocked): the get-hit air set
+  fall: (e) => [e.anims.fall, 5050, 5030, 5035],
   hit: (e) => [e.anims.hit, 5000, 5005],
   airHit: (e) => [e.anims.airHit, 5030, 5035, 5000],
   bounce: (e) => [e.anims.bounce, 5100],
@@ -25,9 +32,10 @@ const CANDIDATES = {
   special: (e) => [e.anims.special],
 }
 // one-shot animations longer than this would look like a cutscene on the desktop: skipped
-const MAX_ONESHOT_MS = { taunt: 4500, intro: 4500, win: 4500, special: 3500, turn: 600, sitDown: 900, standUp: 900, getup: 2500, land: 700 }
-const LOOPING = new Set(['idle', 'walk', 'sit', 'lie', 'jumpUp', 'fall', 'dizzy'])
-const FALLBACK = { sit: 'idle', lie: 'sit', dizzy: 'idle', fall: 'airHit', airHit: 'hit', hit: 'idle', jumpUp: 'fall', bounce: 'fall', walk: 'idle' }
+const MAX_ONESHOT_MS = { taunt: 4500, intro: 4500, win: 4500, special: 3500, turn: 600, sitDown: 900, standUp: 900, getup: 2500, land: 700, jumpStart: 260 }
+const LOOPING = new Set(['idle', 'walk', 'sit', 'lie', 'jumpUp', 'jumpFwd', 'jumpDown', 'jumpFwdDown', 'crouch', 'fall', 'dizzy'])
+const FALLBACK = { sit: 'idle', lie: 'sit', dizzy: 'idle', airHit: 'hit', hit: 'idle', fall: 'airHit', jumpUp: 'jumpDown', jumpDown: 'jumpUp', bounce: 'fall', walk: 'idle', crouch: 'sit' }
+const FALLBACK2 = { jumpFwd: 'jumpUp', jumpFwdDown: 'jumpDown', jumpUp: 'idle', jumpDown: 'idle' }
 
 function lengthMs(frames) {
   let n = 0
@@ -50,6 +58,7 @@ export function resolveAnims(entry, char) {
     }
   }
   for (const [name, fb] of Object.entries(FALLBACK)) if (ids[name] == null) { ids[name] = ids[fb] ?? null; ms[name] = ms[fb] }
+  for (const [name, fb] of Object.entries(FALLBACK2)) if (ids[name] == null) { ids[name] = ids[fb] ?? null; ms[name] = ms[fb] }
   if (ids.idle == null) ids.idle = Number(Object.keys(char.air)[0]) // something, rather than nothing
   if (ids.walk == null) ids.walk = ids.idle
   return { ids, ms }

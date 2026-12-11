@@ -21,7 +21,8 @@ const DEFAULTS = {
   windowPlatforms: true,
   typingReactions: false,    // needs a global keyboard hook, so it is opt-in
   idleReactions: true,       // they doze off when you are away, perk up when you are back
-  hideInFullscreen: true,
+  hideInFullscreen: true,    // (v2.0; replaced by fullscreenMode)
+  fullscreenMode: 'audience', // audience: a few sit in the corner and watch (games: hidden) | hide | normal
   dnd: false,                // do not disturb: no sounds, no bubbles, no confrontations
   paused: false,
   hidden: false,
@@ -47,6 +48,7 @@ function sanitize(s, petIds) {
   o.social = oneOf(o.social, ['rare', 'normal', 'often'], 'normal')
   o.combat = oneOf(o.combat, ['peaceful', 'ambient', 'active', 'manual'], 'ambient')
   o.batterySaver = oneOf(o.batterySaver, ['auto', 'on', 'off'], 'auto')
+  o.fullscreenMode = oneOf(o.fullscreenMode, ['audience', 'hide', 'normal'], 'audience')
   o.fpsCap = oneOf(String(o.fpsCap), ['auto', '60', '30'], 'auto')
   o.schedule = { ...DEFAULTS.schedule, ...(o.schedule || {}) }
   for (const k of ['cinematic', 'bubbles', 'physics', 'throwing', 'windowPlatforms', 'typingReactions', 'idleReactions', 'hideInFullscreen', 'dnd', 'paused', 'hidden', 'muted']) o[k] = !!o[k]
