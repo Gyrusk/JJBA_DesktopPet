@@ -1,0 +1,583 @@
+[
+ {
+  "name": "Avalon",
+  "image": "made_in_mugen/stages/Avalon_sff/0_11.png",
+  "w": 2274,
+  "h": 840,
+  "hd": true
+ },
+ {
+  "name": "Awakening",
+  "image": "made_in_mugen/stages/Awakening_sff/1_3.png",
+  "w": 1857,
+  "h": 450,
+  "hd": true
+ },
+ {
+  "name": "Cairo",
+  "image": "made_in_mugen/stages/Cairo_sff/combined.png",
+  "w": 2975,
+  "h": 1086,
+  "hd": true
+ },
+ {
+  "name": "Cairo Streets Dusk",
+  "image": "made_in_mugen/stages/Cairo Streets Dusk_sff/0_0.png",
+  "w": 1792,
+  "h": 312,
+  "hd": true
+ },
+ {
+  "name": "Cape Canaveral",
+  "image": "made_in_mugen/stages/Cape Canaveral_sff/combined.png",
+  "w": 2560,
+  "h": 720,
+  "hd": true
+ },
+ {
+  "name": "Island Beach",
+  "image": "made_in_mugen/stages/Island Beach_sff/0_0.png",
+  "w": 1700,
+  "h": 719,
+  "hd": true
+ },
+ {
+  "name": "Joestar Residence",
+  "image": "made_in_mugen/stages/Joestar Residence_sff/combined.png",
+  "w": 2560,
+  "h": 720,
+  "hd": true
+ },
+ {
+  "name": "Kira's House",
+  "image": "made_in_mugen/stages/Kira's House_sff/combined.png",
+  "w": 6714,
+  "h": 1968,
+  "hd": true
+ },
+ {
+  "name": "Metallica",
+  "image": "made_in_mugen/stages/Metallica_sff/combined.png",
+  "w": 1920,
+  "h": 1080,
+  "hd": true
+ },
+ {
+  "name": "Morioh",
+  "image": "made_in_mugen/stages/Morioh_sff/combined.png",
+  "w": 3735,
+  "h": 1123,
+  "hd": true
+ },
+ {
+  "name": "Outside The Coliseum",
+  "image": "made_in_mugen/stages/Outside The Coliseum_sff/combined.png",
+  "w": 1920,
+  "h": 1080,
+  "hd": true
+ },
+ {
+  "name": "Philadelphia Coastline",
+  "image": "made_in_mugen/stages/Philadelphia Coastline_sff/combined.png",
+  "w": 2560,
+  "h": 720,
+  "hd": true
+ },
+ {
+  "name": "stage0-720",
+  "image": "made_in_mugen/stages/stage0-720_sff/0_0.png",
+  "w": 3200,
+  "h": 1072,
+  "hd": true
+ },
+ {
+  "name": "The Coliseum",
+  "image": "made_in_mugen/stages/The Coliseum_sff/combined.png",
+  "w": 1600,
+  "h": 900,
+  "hd": true
+ },
+ {
+  "name": "Train Station",
+  "image": "made_in_mugen/stages/Train Station_sff/combined.png",
+  "w": 2000,
+  "h": 610,
+  "hd": true
+ },
+ {
+  "name": "Ultra Security House Unit",
+  "image": "made_in_mugen/stages/Ultra Security House Unit_sff/combined.png",
+  "w": 2159,
+  "h": 750,
+  "hd": true
+ },
+ {
+  "name": "Air Supplena Island",
+  "image": "made_in_mugen/stages/Air Supplena Island_sff/0_0.png",
+  "w": 1208,
+  "h": 570,
+  "hd": false
+ },
+ {
+  "name": "Airplane",
+  "image": "made_in_mugen/stages/Airplane_sff/0_0.png",
+  "w": 1280,
+  "h": 256,
+  "hd": false
+ },
+ {
+  "name": "Airport",
+  "image": "made_in_mugen/stages/Airport_sff/1_8.png",
+  "w": 752,
+  "h": 358,
+  "hd": false
+ },
+ {
+  "name": "Alessi's Town",
+  "image": "made_in_mugen/stages/Alessi's Town_sff/combined.png",
+  "w": 1010,
+  "h": 720,
+  "hd": false
+ },
+ {
+  "name": "Aztec Ruins",
+  "image": "made_in_mugen/stages/Aztec Ruins_sff/1_2.png",
+  "w": 752,
+  "h": 359,
+  "hd": false
+ },
+ {
+  "name": "Blue Moonlight",
+  "image": "made_in_mugen/stages/Blue Moonlight_sff/0_1.png",
+  "w": 528,
+  "h": 272,
+  "hd": false
+ },
+ {
+  "name": "Bohemian Rhapsody",
+  "image": "made_in_mugen/stages/Bohemian Rhapsody_sff/0_0.png",
+  "w": 1181,
+  "h": 572,
+  "hd": false
+ },
+ {
+  "name": "Caesar's Rest",
+  "image": "made_in_mugen/stages/Caesar's Rest_sff/1_1.png",
+  "w": 1280,
+  "h": 720,
+  "hd": false
+ },
+ {
+  "name": "Cairo Streets",
+  "image": "made_in_mugen/stages/Cairo Streets_sff/1_0.png",
+  "w": 512,
+  "h": 332,
+  "hd": false
+ },
+ {
+  "name": "Calcutta",
+  "image": "made_in_mugen/stages/Calcutta_sff/combined.png",
+  "w": 1280,
+  "h": 720,
+  "hd": false
+ },
+ {
+  "name": "Chariot Requiem",
+  "image": "made_in_mugen/stages/Chariot Requiem_sff/0_0.png",
+  "w": 640,
+  "h": 192,
+  "hd": false
+ },
+ {
+  "name": "Chariot Requiem EX",
+  "image": "made_in_mugen/stages/Chariot Requiem EX_sff/0_0.png",
+  "w": 640,
+  "h": 192,
+  "hd": false
+ },
+ {
+  "name": "Cliffside",
+  "image": "made_in_mugen/stages/Cliffside_sff/0_0.png",
+  "w": 1060,
+  "h": 380,
+  "hd": false
+ },
+ {
+  "name": "Clocktower",
+  "image": "made_in_mugen/stages/Clocktower_sff/0_0.png",
+  "w": 1024,
+  "h": 320,
+  "hd": false
+ },
+ {
+  "name": "Coffin Room",
+  "image": "made_in_mugen/stages/Coffin Room_sff/0_0.png",
+  "w": 912,
+  "h": 272,
+  "hd": false
+ },
+ {
+  "name": "Cytec Denka",
+  "image": "made_in_mugen/stages/Cytec Denka_sff/0_0.png",
+  "w": 1400,
+  "h": 520,
+  "hd": false
+ },
+ {
+  "name": "Dead Man's Questions",
+  "image": "made_in_mugen/stages/Dead Man's Questions_sff/10_0.png",
+  "w": 729,
+  "h": 264,
+  "hd": false
+ },
+ {
+  "name": "Desert Ruins",
+  "image": "made_in_mugen/stages/Desert Ruins_sff/1_0.png",
+  "w": 712,
+  "h": 360,
+  "hd": false
+ },
+ {
+  "name": "Deserted Town",
+  "image": "made_in_mugen/stages/Deserted Town_sff/0_0.png",
+  "w": 1400,
+  "h": 260,
+  "hd": false
+ },
+ {
+  "name": "Dio's Castle",
+  "image": "made_in_mugen/stages/Dio's Castle_sff/combined.png",
+  "w": 1487,
+  "h": 600,
+  "hd": false
+ },
+ {
+  "name": "Dream World",
+  "image": "made_in_mugen/stages/Dream World_sff/1_0.png",
+  "w": 928,
+  "h": 224,
+  "hd": false
+ },
+ {
+  "name": "Enya's Hotel",
+  "image": "made_in_mugen/stages/Enya's Hotel_sff/0_3.png",
+  "w": 768,
+  "h": 371,
+  "hd": false
+ },
+ {
+  "name": "G.D.ST Passage",
+  "image": "made_in_mugen/stages/G.D.ST Passage_sff/0_1.png",
+  "w": 806,
+  "h": 262,
+  "hd": false
+ },
+ {
+  "name": "German Base",
+  "image": "made_in_mugen/stages/German Base_sff/0_1.png",
+  "w": 766,
+  "h": 448,
+  "hd": false
+ },
+ {
+  "name": "Higashikata Mansion",
+  "image": "made_in_mugen/stages/Higashikata Mansion_sff/0_0.png",
+  "w": 1280,
+  "h": 720,
+  "hd": false
+ },
+ {
+  "name": "Island Beach Night",
+  "image": "made_in_mugen/stages/Island Beach Night_sff/1_0.png",
+  "w": 1184,
+  "h": 256,
+  "hd": false
+ },
+ {
+  "name": "Italy",
+  "image": "made_in_mugen/stages/Italy_sff/1_3.png",
+  "w": 683,
+  "h": 142,
+  "hd": false
+ },
+ {
+  "name": "Italy Streets",
+  "image": "made_in_mugen/stages/Italy Streets_sff/0_0.png",
+  "w": 768,
+  "h": 352,
+  "hd": false
+ },
+ {
+  "name": "Jotaro's Cell",
+  "image": "made_in_mugen/stages/Jotaro's Cell_sff/0_0.png",
+  "w": 680,
+  "h": 249,
+  "hd": false
+ },
+ {
+  "name": "kfm",
+  "image": "made_in_mugen/stages/kfm_sff/0_0.png",
+  "w": 480,
+  "h": 130,
+  "hd": false
+ },
+ {
+  "name": "Libya Desert",
+  "image": "made_in_mugen/stages/Libya Desert_sff/4_0.png",
+  "w": 639,
+  "h": 201,
+  "hd": false
+ },
+ {
+  "name": "Misty Stairs",
+  "image": "made_in_mugen/stages/Misty Stairs_sff/2_0.png",
+  "w": 560,
+  "h": 420,
+  "hd": false
+ },
+ {
+  "name": "Mittelbirge",
+  "image": "made_in_mugen/stages/Mittelbirge_sff/0_0.png",
+  "w": 944,
+  "h": 240,
+  "hd": false
+ },
+ {
+  "name": "Moonlit Desert",
+  "image": "made_in_mugen/stages/Moonlit Desert_sff/2_0.png",
+  "w": 1024,
+  "h": 113,
+  "hd": false
+ },
+ {
+  "name": "Mukadeya",
+  "image": "made_in_mugen/stages/Mukadeya_sff/2_1.png",
+  "w": 850,
+  "h": 300,
+  "hd": false
+ },
+ {
+  "name": "Naples",
+  "image": "made_in_mugen/stages/Naples_sff/0_0.png",
+  "w": 1207,
+  "h": 554,
+  "hd": false
+ },
+ {
+  "name": "Nazi Chalet",
+  "image": "made_in_mugen/stages/Nazi Chalet_sff/combined.png",
+  "w": 1280,
+  "h": 720,
+  "hd": false
+ },
+ {
+  "name": "Niji's House",
+  "image": "made_in_mugen/stages/Niji's House_sff/0_19.png",
+  "w": 768,
+  "h": 358,
+  "hd": false
+ },
+ {
+  "name": "NYC Alley",
+  "image": "made_in_mugen/stages/NYC Alley_sff/combined.png",
+  "w": 1527,
+  "h": 854,
+  "hd": false
+ },
+ {
+  "name": "NYC Streets",
+  "image": "made_in_mugen/stages/NYC Streets_sff/2_1.png",
+  "w": 1475,
+  "h": 680,
+  "hd": false
+ },
+ {
+  "name": "Outside The Mansion",
+  "image": "made_in_mugen/stages/Outside The Mansion_sff/combined.png",
+  "w": 900,
+  "h": 615,
+  "hd": false
+ },
+ {
+  "name": "Owson",
+  "image": "made_in_mugen/stages/Owson_sff/combined.png",
+  "w": 1321,
+  "h": 700,
+  "hd": false
+ },
+ {
+  "name": "Paradise Alley",
+  "image": "made_in_mugen/stages/Paradise Alley_sff/0_0.png",
+  "w": 800,
+  "h": 600,
+  "hd": false
+ },
+ {
+  "name": "Passione Yacht",
+  "image": "made_in_mugen/stages/Passione Yacht_sff/98_0.png",
+  "w": 864,
+  "h": 460,
+  "hd": false
+ },
+ {
+  "name": "Polnareff Land",
+  "image": "made_in_mugen/stages/Polnareff Land_sff/0_0.png",
+  "w": 740,
+  "h": 374,
+  "hd": false
+ },
+ {
+  "name": "Polpo's Cell",
+  "image": "made_in_mugen/stages/Polpo's Cell_sff/2_12.png",
+  "w": 624,
+  "h": 249,
+  "hd": false
+ },
+ {
+  "name": "Prison Yard",
+  "image": "made_in_mugen/stages/Prison Yard_sff/0_0.png",
+  "w": 864,
+  "h": 240,
+  "hd": false
+ },
+ {
+  "name": "Red Moonlight",
+  "image": "made_in_mugen/stages/Red Moonlight_sff/0_1.png",
+  "w": 528,
+  "h": 272,
+  "hd": false
+ },
+ {
+  "name": "Riverside",
+  "image": "made_in_mugen/stages/Riverside_sff/0_0.png",
+  "w": 536,
+  "h": 240,
+  "hd": false
+ },
+ {
+  "name": "Rome",
+  "image": "made_in_mugen/stages/Rome_sff/3_0.png",
+  "w": 1348,
+  "h": 737,
+  "hd": false
+ },
+ {
+  "name": "Sewer",
+  "image": "made_in_mugen/stages/Sewer_sff/1_0.png",
+  "w": 1024,
+  "h": 96,
+  "hd": false
+ },
+ {
+  "name": "Sickbay",
+  "image": "made_in_mugen/stages/Sickbay_sff/3_0.png",
+  "w": 768,
+  "h": 216,
+  "hd": false
+ },
+ {
+  "name": "Sickbay Night",
+  "image": "made_in_mugen/stages/Sickbay Night_sff/0_6.png",
+  "w": 768,
+  "h": 224,
+  "hd": false
+ },
+ {
+  "name": "Steel Ball Run",
+  "image": "made_in_mugen/stages/Steel Ball Run_sff/1_2.png",
+  "w": 1475,
+  "h": 422,
+  "hd": false
+ },
+ {
+  "name": "Super Fly",
+  "image": "made_in_mugen/stages/Super Fly_sff/combined.png",
+  "w": 1280,
+  "h": 720,
+  "hd": false
+ },
+ {
+  "name": "Tarrot Cards",
+  "image": "made_in_mugen/stages/Tarrot Cards_sff/1_1.png",
+  "w": 512,
+  "h": 320,
+  "hd": false
+ },
+ {
+  "name": "The JoJo Stage",
+  "image": "made_in_mugen/stages/The JoJo Stage_sff/combined.png",
+  "w": 1280,
+  "h": 720,
+  "hd": false
+ },
+ {
+  "name": "The Lobby",
+  "image": "made_in_mugen/stages/The Lobby_sff/1_3.png",
+  "w": 1280,
+  "h": 320,
+  "hd": false
+ },
+ {
+  "name": "The New Realm",
+  "image": "made_in_mugen/stages/The New Realm_sff/1_0.png",
+  "w": 528,
+  "h": 272,
+  "hd": false
+ },
+ {
+  "name": "The Tunnel",
+  "image": "made_in_mugen/stages/The Tunnel_sff/8_1.png",
+  "w": 800,
+  "h": 300,
+  "hd": false
+ },
+ {
+  "name": "Tiger Balm Gardens",
+  "image": "made_in_mugen/stages/Tiger Balm Gardens_sff/0_0.png",
+  "w": 1024,
+  "h": 336,
+  "hd": false
+ },
+ {
+  "name": "Tohth",
+  "image": "made_in_mugen/stages/Tohth_sff/0_2.png",
+  "w": 769,
+  "h": 242,
+  "hd": false
+ },
+ {
+  "name": "Training",
+  "image": "made_in_mugen/stages/Training_sff/0_0.png",
+  "w": 1480,
+  "h": 170,
+  "hd": false
+ },
+ {
+  "name": "Traintop Duel",
+  "image": "made_in_mugen/stages/Traintop Duel_sff/1_0.png",
+  "w": 752,
+  "h": 148,
+  "hd": false
+ },
+ {
+  "name": "Venice",
+  "image": "made_in_mugen/stages/Venice_sff/9_0.png",
+  "w": 725,
+  "h": 409,
+  "hd": false
+ },
+ {
+  "name": "Wall Eyes",
+  "image": "made_in_mugen/stages/Wall Eyes_sff/combined.png",
+  "w": 1460,
+  "h": 1080,
+  "hd": false
+ },
+ {
+  "name": "Waterfalls",
+  "image": "made_in_mugen/stages/Waterfalls_sff/1_0.png",
+  "w": 800,
+  "h": 336,
+  "hd": false
+ }
+]

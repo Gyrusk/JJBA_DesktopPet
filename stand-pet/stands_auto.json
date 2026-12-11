@@ -1,0 +1,849 @@
+{
+ "made_in_mugen/abbacchio": {
+  "name": "Moody Blues",
+  "auto": true,
+  "special": 1800,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11002,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/alessi": {
+  "name": "Sethan",
+  "auto": true,
+  "special": 2212,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11100,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/avdol": {
+  "name": "Magician's Red",
+  "auto": true,
+  "special": 1400,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11005,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/black_polnareff": {
+  "name": "Silver Chariot",
+  "auto": false,
+  "special": 1025
+ },
+ "made_in_mugen/black_sabbath": {
+  "name": "Black Sabbath",
+  "auto": false,
+  "special": 1102
+ },
+ "made_in_mugen/blackmore": {
+  "name": "Catch the Rainbow",
+  "auto": false,
+  "special": 3001
+ },
+ "made_in_mugen/bruno": {
+  "name": "Sticky Fingers",
+  "auto": true,
+  "special": 1914,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11400,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/bug_eaten": {
+  "name": "Killer Queen (Sheer Heart Attack)",
+  "auto": false,
+  "special": null
+ },
+ "made_in_mugen/caesar": {
+  "name": "Bubble Launcher",
+  "auto": false,
+  "special": 3280
+ },
+ "made_in_mugen/chaka": {
+  "name": "Anubis",
+  "auto": true,
+  "special": 3000,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 13001,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/cioccolata": {
+  "name": "Green Day",
+  "auto": false,
+  "special": 1410
+ },
+ "made_in_mugen/dio": {
+  "name": "The World",
+  "auto": true,
+  "special": 3600,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11050,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/dio_p6": {
+  "name": "The World",
+  "auto": true,
+  "special": 1195,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11700,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/death_thirteen": {
+  "name": "Death Thirteen",
+  "auto": false,
+  "special": 3000
+ },
+ "made_in_mugen/devo": {
+  "name": "Ebony Devil",
+  "auto": true,
+  "special": 3010,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 13100,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/diavolo": {
+  "name": "King Crimson",
+  "auto": false,
+  "special": 3040
+ },
+ "made_in_mugen/diego": {
+  "name": "The World",
+  "auto": true,
+  "special": 3600,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11050,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/dio_brando": {
+  "name": "Vampirism",
+  "auto": false,
+  "special": 1352
+ },
+ "made_in_mugen/early_josuke": {
+  "name": "Crazy Diamond",
+  "auto": true,
+  "special": 3020,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11000,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/emporio": {
+  "name": "Burning Down the House",
+  "auto": false,
+  "special": 2999
+ },
+ "made_in_mugen/enya": {
+  "name": "Justice",
+  "auto": false,
+  "special": 2056
+ },
+ "made_in_mugen/fugo": {
+  "name": "Purple Haze",
+  "auto": true,
+  "special": 2912,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11303,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/funny_valentine": {
+  "name": "D4C",
+  "auto": false,
+  "special": 3085
+ },
+ "made_in_mugen/ghiaccio": {
+  "name": "White Album",
+  "auto": false,
+  "special": 1100
+ },
+ "made_in_mugen/giorno": {
+  "name": "Gold Experience",
+  "auto": true,
+  "special": 1421,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 13500,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/gray_fly": {
+  "name": "Tower of Gray",
+  "auto": true,
+  "special": 1220,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": null,
+  "rush": null,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/gyro_zeppeli": {
+  "name": "Ball Breaker",
+  "auto": false,
+  "special": 1450
+ },
+ "made_in_mugen/hol_horse": {
+  "name": "Emperor",
+  "auto": true,
+  "special": 3000,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": null,
+  "rush": null,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/hol_horse_and_boingo": {
+  "name": "Emperor",
+  "auto": true,
+  "special": 3000,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": null,
+  "rush": null,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/iggy": {
+  "name": "The Fool",
+  "auto": true,
+  "special": 3050,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11250,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/imposter_captain_tennille": {
+  "name": "Goo Goo Dolls",
+  "auto": false,
+  "special": 1201
+ },
+ "made_in_mugen/johnny": {
+  "name": "Tusk",
+  "auto": false,
+  "special": 3050
+ },
+ "made_in_mugen/johnny_act_4": {
+  "name": "Tusk Act 4",
+  "auto": false,
+  "special": 3203
+ },
+ "made_in_mugen/jolyne": {
+  "name": "Stone Free",
+  "auto": true,
+  "special": 3080,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11500,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/jonathan_(asb)": {
+  "name": "Hamon",
+  "auto": false,
+  "special": 3352
+ },
+ "made_in_mugen/joseph": {
+  "name": "Hamon",
+  "auto": false,
+  "special": 1002
+ },
+ "made_in_mugen/josuke": {
+  "name": "Crazy Diamond",
+  "auto": true,
+  "special": 3020,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11000,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/jotaro": {
+  "name": "Star Platinum",
+  "auto": true,
+  "special": 3200,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 13351,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/jotaro_p4": {
+  "name": "Star Platinum",
+  "auto": true,
+  "special": 3020,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11000,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/jotaro_p6": {
+  "name": "Star Platinum",
+  "auto": true,
+  "special": 3200,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 13351,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/judgement": {
+  "name": "Judgement",
+  "auto": false,
+  "special": 2003
+ },
+ "made_in_mugen/kakyoin": {
+  "name": "Hierophant Green",
+  "auto": true,
+  "special": null,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11000,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/kars": {
+  "name": "Pillar Man",
+  "auto": false,
+  "special": 1200
+ },
+ "made_in_mugen/keicho": {
+  "name": "Bad Company",
+  "auto": false,
+  "special": 1102
+ },
+ "made_in_mugen/kenzo": {
+  "name": "Dragon's Dream",
+  "auto": false,
+  "special": 3200
+ },
+ "made_in_mugen/khan": {
+  "name": "Anubis",
+  "auto": false,
+  "special": 3000
+ },
+ "made_in_mugen/kira": {
+  "name": "Killer Queen",
+  "auto": true,
+  "special": 3103,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11000,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/koichi": {
+  "name": "Echoes Act 3",
+  "auto": true,
+  "special": 1167,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11005,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/kosaku": {
+  "name": "Killer Queen",
+  "auto": true,
+  "special": 3014,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11406,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/limp_bizkit": {
+  "name": "Limp Bizkit",
+  "auto": false,
+  "special": null
+ },
+ "made_in_mugen/lisa_lisa": {
+  "name": "Hamon",
+  "auto": false,
+  "special": 3210
+ },
+ "made_in_mugen/maraiah": {
+  "name": "Bastet",
+  "auto": false,
+  "special": 3000
+ },
+ "made_in_mugen/midler": {
+  "name": "High Priestess",
+  "auto": true,
+  "special": 1230,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 13000,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/mikitaka": {
+  "name": "Earth Wind and Fire",
+  "auto": false,
+  "special": 3000
+ },
+ "made_in_mugen/mista": {
+  "name": "Sex Pistols",
+  "auto": false,
+  "special": 3010
+ },
+ "made_in_mugen/narancia": {
+  "name": "Aerosmith",
+  "auto": true,
+  "special": 1220,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": null,
+  "rush": null,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/narciso_anasui": {
+  "name": "Diver Down",
+  "auto": false,
+  "special": 1501
+ },
+ "made_in_mugen/new_kakyoin": {
+  "name": "Hierophant Green",
+  "auto": true,
+  "special": null,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11000,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/notorious_big": {
+  "name": "Notorious B.I.G",
+  "auto": false,
+  "special": 2403
+ },
+ "made_in_mugen/nukesaku": {
+  "name": "\u2014",
+  "auto": false,
+  "special": 2142
+ },
+ "made_in_mugen/oingo_and_boingo": {
+  "name": "Khnum & Tohth",
+  "auto": true,
+  "special": 3005,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": null,
+  "rush": null,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/okuyasu": {
+  "name": "The Hand",
+  "auto": true,
+  "special": 1201,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11200,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/old_joseph": {
+  "name": "Hermit Purple",
+  "auto": false,
+  "special": 1002
+ },
+ "made_in_mugen/pesci": {
+  "name": "Beach Boy",
+  "auto": false,
+  "special": 1112
+ },
+ "made_in_mugen/pet_shop": {
+  "name": "Horus",
+  "auto": false,
+  "special": 1000
+ },
+ "made_in_mugen/polnareff": {
+  "name": "Silver Chariot",
+  "auto": true,
+  "special": 2002,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 12200,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/polnareff_p5": {
+  "name": "Silver Chariot Requiem",
+  "auto": true,
+  "special": 2002,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11310,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/prosciutto": {
+  "name": "The Grateful Dead",
+  "auto": true,
+  "special": 3202,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11302,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/pucci": {
+  "name": "Whitesnake",
+  "auto": true,
+  "special": 1510,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 13300,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/revealed_rubber": {
+  "name": "Yellow Temperance",
+  "auto": false,
+  "special": 1205
+ },
+ "made_in_mugen/ringo": {
+  "name": "Mandom",
+  "auto": true,
+  "special": 3300,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": null,
+  "rush": null,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/risotto": {
+  "name": "Aerosmith",
+  "auto": false,
+  "special": 1025
+ },
+ "made_in_mugen/rohan": {
+  "name": "Heaven's Door",
+  "auto": true,
+  "special": 3300,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11068,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/rubber_soul": {
+  "name": "Yellow Temperance",
+  "auto": false,
+  "special": 3001
+ },
+ "made_in_mugen/santana": {
+  "name": "Pillar Man",
+  "auto": false,
+  "special": 3000
+ },
+ "made_in_mugen/secco": {
+  "name": "Oasis",
+  "auto": false,
+  "special": 3101
+ },
+ "made_in_mugen/shadow_dio": {
+  "name": "The World",
+  "auto": false,
+  "special": 3400
+ },
+ "made_in_mugen/shigechi": {
+  "name": "Harvest",
+  "auto": false,
+  "special": 1501
+ },
+ "made_in_mugen/steely_dan": {
+  "name": "Lovers",
+  "auto": true,
+  "special": 2220,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11070,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/stroheim": {
+  "name": "German Science",
+  "auto": false,
+  "special": 3100
+ },
+ "made_in_mugen/terunosuke": {
+  "name": "Surface",
+  "auto": false,
+  "special": 1501
+ },
+ "made_in_mugen/the_boss": {
+  "name": "King Crimson",
+  "auto": true,
+  "special": 3014,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11406,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/trish": {
+  "name": "Spice Girl",
+  "auto": true,
+  "special": 1201,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 13300,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/ultimate_kars": {
+  "name": "Ultimate Life Form",
+  "auto": false,
+  "special": 3076
+ },
+ "made_in_mugen/vanilla_ice": {
+  "name": "Cream",
+  "auto": true,
+  "special": 3002,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 12201,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "made_in_mugen/wang_chan": {
+  "name": "Vampirism",
+  "auto": false,
+  "special": null
+ },
+ "made_in_mugen/weather": {
+  "name": "Weather Report",
+  "auto": false,
+  "special": 1025
+ },
+ "made_in_mugen/william_zeppeli": {
+  "name": "Hamon",
+  "auto": false,
+  "special": 1018
+ },
+ "made_in_mugen/yukako": {
+  "name": "Love Deluxe",
+  "auto": false,
+  "special": 3000
+ },
+ "made_in_mugen/yuya": {
+  "name": "Highway Star",
+  "auto": false,
+  "special": 1101
+ },
+ "amarimono/ghiaccio": {
+  "name": "White Album",
+  "auto": false,
+  "special": 1100
+ },
+ "amarimono/giorno": {
+  "name": "Gold Experience",
+  "auto": true,
+  "special": 1421,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 13300,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "amarimono/kawajirikosaku": {
+  "name": "Killer Queen",
+  "auto": true,
+  "special": 3014,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11406,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "amarimono/kira": {
+  "name": "Killer Queen",
+  "auto": true,
+  "special": 3103,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11000,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "amarimono/diavolo_daibouken": {
+  "name": "King Crimson",
+  "auto": false,
+  "special": 3365
+ },
+ "amarimono/fugo": {
+  "name": "Purple Haze",
+  "auto": true,
+  "special": 3000,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11303,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "amarimono/jolyne_asb": {
+  "name": "Stone Free",
+  "auto": true,
+  "special": 3080,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11500,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "amarimono/jonathan_asb": {
+  "name": "Hamon",
+  "auto": false,
+  "special": 3352
+ },
+ "amarimono/koiti_act3": {
+  "name": "Echoes Act 3",
+  "auto": true,
+  "special": 1167,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11005,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "amarimono/leone_abbacchio": {
+  "name": "Moody Blues",
+  "auto": true,
+  "special": 1800,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11002,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "amarimono/mista": {
+  "name": "Sex Pistols",
+  "auto": false,
+  "special": 3010
+ },
+ "amarimono/prosciutto__aniki": {
+  "name": "The Grateful Dead",
+  "auto": true,
+  "special": 3202,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11302,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "amarimono/requiem_giorno": {
+  "name": "Gold Experience Requiem",
+  "auto": true,
+  "special": 1401,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 13500,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "amarimono/rohan": {
+  "name": "Heaven's Door",
+  "auto": true,
+  "special": 3300,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11068,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "amarimono/s_diavolo": {
+  "name": "King Crimson",
+  "auto": true,
+  "special": 3014,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 11406,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "amarimono/trish_una": {
+  "name": "Spice Girl",
+  "auto": true,
+  "special": 1201,
+  "idle": 10000,
+  "summon": 10000,
+  "walk": 10020,
+  "rush": 13300,
+  "offsetX": -38,
+  "offsetY": -6
+ },
+ "amarimono/zeppeli": {
+  "name": "Hamon",
+  "auto": false,
+  "special": 3001
+ }
+}

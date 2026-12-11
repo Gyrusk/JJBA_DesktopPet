@@ -1,0 +1,1 @@
+[[3000,"cmd","stand"],[8000,"js","({lively_fps: Math.round(window.__pet.fps), paints: 0})","pet"],[8200,"cmd","stand"],[12000,"js","(window.__p0=performance.now(),window.__c0=0,1)","pet"],[20000,"js","({idle_fps: Math.round(window.__pet.fps)})","pet"],[20200,"shot",null,"after"],[21000,"quit"]]

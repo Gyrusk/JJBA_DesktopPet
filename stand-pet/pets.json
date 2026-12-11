@@ -1,0 +1,10662 @@
+[
+ {
+  "id": "made_in_mugen/abbacchio",
+  "name": "Abbacchio",
+  "author": "amarimono",
+  "sff": "made_in_mugen/chars/Abbacchio/abbacchio_sff",
+  "air": "made_in_mugen/chars/Abbacchio/abbacchio_air.json",
+  "snd": "made_in_mugen/chars/Abbacchio/abbacchio_snd",
+  "portrait": "made_in_mugen/chars/Abbacchio/abbacchio_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Abbacchio/abbacchio_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1800
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Moody Blues",
+   "special": 1800,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11002,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/alessi",
+  "name": "Alessi",
+  "author": "Nimame",
+  "sff": "made_in_mugen/chars/Alessi/alessi_sff",
+  "air": "made_in_mugen/chars/Alessi/alessi_air.json",
+  "snd": "made_in_mugen/chars/Alessi/alessi_snd",
+  "portrait": "made_in_mugen/chars/Alessi/alessi_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Alessi/alessi_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 2212
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     21
+    ],
+    [
+     5000,
+     2
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "win": [
+    [
+     100,
+     15
+    ],
+    [
+     100,
+     5
+    ],
+    [
+     100,
+     16
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     21
+    ],
+    [
+     100,
+     23
+    ]
+   ],
+   "special": [
+    [
+     100,
+     19
+    ],
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     15
+    ]
+   ],
+   "super": [
+    [
+     100,
+     24
+    ],
+    [
+     100,
+     15
+    ],
+    [
+     100,
+     7
+    ],
+    [
+     100,
+     11
+    ],
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     6
+    ],
+    [
+     100,
+     14
+    ],
+    [
+     100,
+     13
+    ],
+    [
+     100,
+     4
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Sethan",
+   "special": 2212,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11100,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/avdol",
+  "name": "Avdol",
+  "author": "Nimame",
+  "sff": "made_in_mugen/chars/Avdol/avdul_sff",
+  "air": "made_in_mugen/chars/Avdol/avdul_air.json",
+  "snd": "made_in_mugen/chars/Avdol/avdul_snd",
+  "portrait": "made_in_mugen/chars/Avdol/avdul_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Avdol/avdul_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1400
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     8
+    ],
+    [
+     100,
+     19
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     100,
+     22
+    ],
+    [
+     100,
+     23
+    ]
+   ],
+   "win": [
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     21
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     8
+    ],
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     22
+    ]
+   ],
+   "special": [
+    [
+     100,
+     11
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     100,
+     15
+    ],
+    [
+     100,
+     9
+    ]
+   ],
+   "super": [
+    [
+     100,
+     14
+    ],
+    [
+     100,
+     11
+    ],
+    [
+     100,
+     12
+    ],
+    [
+     100,
+     4
+    ],
+    [
+     100,
+     22
+    ],
+    [
+     100,
+     8
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Magician's Red",
+   "special": 1400,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11005,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/black_polnareff",
+  "name": "Black Polnareff",
+  "author": "Warusaki3",
+  "sff": "made_in_mugen/chars/Black Polnareff/blackpolnareff_sff",
+  "air": "made_in_mugen/chars/Black Polnareff/blackpolnareff_air.json",
+  "snd": "made_in_mugen/chars/Black Polnareff/blackpolnareff_snd",
+  "portrait": "made_in_mugen/chars/Black Polnareff/blackpolnareff_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Black Polnareff/blackpolnareff_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1025
+  },
+  "voices": {
+   "intro": [
+    [
+     2500,
+     0
+    ],
+    [
+     190,
+     0
+    ]
+   ],
+   "win": [
+    [
+     180,
+     0
+    ],
+    [
+     8700,
+     0
+    ],
+    [
+     181,
+     0
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     182,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ],
+    [
+     195,
+     1
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "special": [
+    [
+     1000,
+     0
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1300,
+     2
+    ]
+   ],
+   "super": [
+    [
+     1000,
+     0
+    ],
+    [
+     6000,
+     0
+    ],
+    [
+     3000,
+     0
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     5100,
+     0
+    ],
+    [
+     3100,
+     0
+    ],
+    [
+     3100,
+     1
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Silver Chariot"
+ },
+ {
+  "id": "made_in_mugen/black_sabbath",
+  "name": "Black Sabbath",
+  "author": "Torimochi (Edited By Naza15)",
+  "sff": "made_in_mugen/chars/Black Sabbath/BS_sff",
+  "air": "made_in_mugen/chars/Black Sabbath/BS_air.json",
+  "snd": "made_in_mugen/chars/Black Sabbath/BS_snd",
+  "portrait": "made_in_mugen/chars/Black Sabbath/BS_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Black Sabbath/BS_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1102
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Black Sabbath"
+ },
+ {
+  "id": "made_in_mugen/blackmore",
+  "name": "Blackmore",
+  "author": "chiyuri",
+  "sff": "made_in_mugen/chars/Blackmore/blackmore_sff",
+  "air": "made_in_mugen/chars/Blackmore/blackmore_air.json",
+  "snd": "made_in_mugen/chars/Blackmore/blackmore_snd",
+  "portrait": "made_in_mugen/chars/Blackmore/blackmore_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Blackmore/blackmore_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3001
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Catch the Rainbow"
+ },
+ {
+  "id": "made_in_mugen/bruno",
+  "name": "Bruno",
+  "author": "Mr.Giang",
+  "sff": "made_in_mugen/chars/Bruno/buch_sff",
+  "air": "made_in_mugen/chars/Bruno/buch_air.json",
+  "snd": "made_in_mugen/chars/Bruno/buch_snd",
+  "portrait": "made_in_mugen/chars/Bruno/buch_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Bruno/buch_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1914
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     191,
+     0
+    ],
+    [
+     191,
+     1
+    ],
+    [
+     191,
+     2
+    ],
+    [
+     191,
+     3
+    ],
+    [
+     191,
+     4
+    ],
+    [
+     191,
+     5
+    ],
+    [
+     192,
+     1
+    ],
+    [
+     192,
+     0
+    ]
+   ],
+   "super": [],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Sticky Fingers",
+   "special": 1914,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11400,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/bug_eaten",
+  "name": "Bug-Eaten",
+  "author": "Torimochi",
+  "sff": "made_in_mugen/chars/Bug Eaten/ratt_sff",
+  "air": "made_in_mugen/chars/Bug Eaten/ratt_air.json",
+  "snd": "made_in_mugen/chars/Bug Eaten/ratt_snd",
+  "portrait": "made_in_mugen/chars/Bug Eaten/ratt_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Bug Eaten/ratt_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Killer Queen (Sheer Heart Attack)"
+ },
+ {
+  "id": "made_in_mugen/caesar",
+  "name": "Caesar",
+  "author": "TY0402AR",
+  "sff": "made_in_mugen/chars/Caesar/caesar_sff",
+  "air": "made_in_mugen/chars/Caesar/caesar_air.json",
+  "snd": "made_in_mugen/chars/Caesar/caesar_snd",
+  "portrait": "made_in_mugen/chars/Caesar/caesar_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Caesar/caesar_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3280
+  },
+  "voices": {
+   "intro": [
+    [
+     192,
+     0
+    ],
+    [
+     192,
+     1
+    ],
+    [
+     192,
+     2
+    ]
+   ],
+   "win": [
+    [
+     180,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ],
+    [
+     196,
+     0
+    ]
+   ],
+   "special": [],
+   "super": [
+    [
+     1900,
+     0
+    ],
+    [
+     3200,
+     3
+    ],
+    [
+     3200,
+     2
+    ],
+    [
+     3200,
+     4
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Bubble Launcher"
+ },
+ {
+  "id": "made_in_mugen/chaka",
+  "name": "Chaka",
+  "author": "Nimame",
+  "sff": "made_in_mugen/chars/Chaka/chaka_sff",
+  "air": "made_in_mugen/chars/Chaka/chaka_air.json",
+  "snd": "made_in_mugen/chars/Chaka/chaka_snd",
+  "portrait": "made_in_mugen/chars/Chaka/chaka_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Chaka/chaka_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3000
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     5
+    ],
+    [
+     100,
+     15
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "win": [
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     20
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     15
+    ]
+   ],
+   "special": [
+    [
+     100,
+     22
+    ],
+    [
+     100,
+     23
+    ],
+    [
+     100,
+     24
+    ]
+   ],
+   "super": [
+    [
+     100,
+     6
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     100,
+     25
+    ],
+    [
+     100,
+     8
+    ],
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     7
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     100,
+     3
+    ],
+    [
+     100,
+     11
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Anubis",
+   "special": 3000,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 13001,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/cioccolata",
+  "name": "Cioccolata",
+  "author": "BlackDrifterz",
+  "sff": "made_in_mugen/chars/Cioccolata/Cioccolata1_sff",
+  "air": "made_in_mugen/chars/Cioccolata/Cioccolata_air.json",
+  "snd": "made_in_mugen/chars/Cioccolata/Cioccolata_snd",
+  "portrait": "made_in_mugen/chars/Cioccolata/Cioccolata1_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Cioccolata/Cioccolata1_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1410
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Green Day"
+ },
+ {
+  "id": "made_in_mugen/dio",
+  "name": "DIO",
+  "author": "Warusaki3",
+  "sff": "made_in_mugen/chars/DIO/dio_sff",
+  "air": "made_in_mugen/chars/DIO/dio_air.json",
+  "snd": "made_in_mugen/chars/DIO/dio_snd",
+  "portrait": "made_in_mugen/chars/DIO/dio_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/DIO/dio_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3600
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ],
+    [
+     190,
+     3
+    ],
+    [
+     190,
+     6
+    ],
+    [
+     190,
+     7
+    ],
+    [
+     8000,
+     10
+    ],
+    [
+     190,
+     1
+    ],
+    [
+     190,
+     4
+    ],
+    [
+     3300,
+     3
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1000,
+     1
+    ],
+    [
+     1000,
+     2
+    ],
+    [
+     3300,
+     1
+    ]
+   ],
+   "win": [
+    [
+     180,
+     0
+    ],
+    [
+     181,
+     0
+    ],
+    [
+     5100,
+     1
+    ]
+   ],
+   "taunt": [
+    [
+     181,
+     0
+    ],
+    [
+     195,
+     0
+    ],
+    [
+     1200,
+     0
+    ]
+   ],
+   "special": [
+    [
+     4005,
+     1
+    ],
+    [
+     4005,
+     2
+    ],
+    [
+     4005,
+     3
+    ],
+    [
+     4005,
+     4
+    ],
+    [
+     4005,
+     5
+    ],
+    [
+     4005,
+     6
+    ],
+    [
+     4005,
+     7
+    ],
+    [
+     4005,
+     8
+    ],
+    [
+     4005,
+     9
+    ],
+    [
+     4005,
+     10
+    ],
+    [
+     1000,
+     2
+    ],
+    [
+     5100,
+     1
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     1
+    ],
+    [
+     3000,
+     2
+    ],
+    [
+     3100,
+     0
+    ],
+    [
+     3100,
+     2
+    ],
+    [
+     3100,
+     1
+    ],
+    [
+     3200,
+     2
+    ],
+    [
+     3200,
+     0
+    ],
+    [
+     3200,
+     1
+    ],
+    [
+     3200,
+     3
+    ],
+    [
+     850,
+     3
+    ],
+    [
+     820,
+     1
+    ]
+   ],
+   "hurt": [
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "The World",
+   "special": 3600,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11050,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/dio_p6",
+  "name": "DIO P6",
+  "author": "Ditchu",
+  "sff": "made_in_mugen/chars/DIO P6/dio2_sff",
+  "air": "made_in_mugen/chars/DIO P6/dio2_air.json",
+  "snd": "made_in_mugen/chars/DIO P6/dio2_snd",
+  "portrait": "made_in_mugen/chars/DIO P6/dio2_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/DIO P6/dio2_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1195
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     1911,
+     0
+    ],
+    [
+     1912,
+     0
+    ],
+    [
+     1928,
+     0
+    ],
+    [
+     1914,
+     0
+    ],
+    [
+     1915,
+     0
+    ],
+    [
+     1919,
+     0
+    ],
+    [
+     1920,
+     0
+    ],
+    [
+     1921,
+     0
+    ],
+    [
+     1922,
+     0
+    ],
+    [
+     1923,
+     0
+    ],
+    [
+     1924,
+     0
+    ]
+   ],
+   "super": [],
+   "hurt": []
+  },
+  "stand": {
+   "name": "The World",
+   "special": 1195,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11700,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/death_thirteen",
+  "name": "DEATH 13",
+  "author": "GOKUHI",
+  "sff": "made_in_mugen/chars/Death Thirteen/death13_sff",
+  "air": "made_in_mugen/chars/Death Thirteen/death13_air.json",
+  "snd": "made_in_mugen/chars/Death Thirteen/death13_snd",
+  "portrait": "made_in_mugen/chars/Death Thirteen/death13_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Death Thirteen/death13_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3000
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Death Thirteen"
+ },
+ {
+  "id": "made_in_mugen/devo",
+  "name": "Devo",
+  "author": "Nimame",
+  "sff": "made_in_mugen/chars/Devo/devo_sff",
+  "air": "made_in_mugen/chars/Devo/devo_air.json",
+  "snd": "made_in_mugen/chars/Devo/devo_snd",
+  "portrait": "made_in_mugen/chars/Devo/devo_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Devo/devo_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3010
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     17
+    ],
+    [
+     190,
+     1
+    ],
+    [
+     100,
+     15
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "win": [
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     15
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     9
+    ],
+    [
+     190,
+     0
+    ]
+   ],
+   "special": [
+    [
+     100,
+     18
+    ],
+    [
+     100,
+     14
+    ],
+    [
+     100,
+     2
+    ]
+   ],
+   "super": [
+    [
+     100,
+     15
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     6
+    ],
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     18
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     100,
+     21
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Ebony Devil",
+   "special": 3010,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 13100,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/diavolo",
+  "name": "Diavolo",
+  "author": "Ditchu",
+  "sff": "made_in_mugen/chars/Diavolo/s_diavolo_sff",
+  "air": "made_in_mugen/chars/Diavolo/s_diavolo_air.json",
+  "snd": "made_in_mugen/chars/Diavolo/s_diavolo_snd",
+  "portrait": "made_in_mugen/chars/Diavolo/s_diavolo_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Diavolo/s_diavolo_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3040
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ],
+    [
+     190,
+     1
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ],
+    [
+     182,
+     0
+    ],
+    [
+     183,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     3
+    ]
+   ],
+   "special": [
+    [
+     100,
+     1
+    ],
+    [
+     1410,
+     0
+    ],
+    [
+     1700,
+     0
+    ],
+    [
+     1703,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1201,
+     0
+    ],
+    [
+     1400,
+     0
+    ],
+    [
+     1401,
+     0
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     100,
+     2
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3090,
+     0
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     3300,
+     1
+    ],
+    [
+     3300,
+     2
+    ],
+    [
+     3300,
+     3
+    ],
+    [
+     3200,
+     0
+    ],
+    [
+     3400,
+     0
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ]
+   ]
+  },
+  "stand": null,
+  "standName": "King Crimson"
+ },
+ {
+  "id": "made_in_mugen/diego",
+  "name": "AU Diego",
+  "author": "Redastrin",
+  "sff": "made_in_mugen/chars/Diego/dio_sff",
+  "air": "made_in_mugen/chars/Diego/dio_air.json",
+  "snd": "made_in_mugen/chars/Diego/dio_snd",
+  "portrait": "made_in_mugen/chars/Diego/dio_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Diego/dio_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3600
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ],
+    [
+     190,
+     1
+    ],
+    [
+     190,
+     6
+    ],
+    [
+     8000,
+     10
+    ],
+    [
+     190,
+     4
+    ],
+    [
+     3300,
+     3
+    ],
+    [
+     190,
+     3
+    ],
+    [
+     190,
+     7
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1000,
+     1
+    ],
+    [
+     1000,
+     2
+    ]
+   ],
+   "win": [
+    [
+     180,
+     0
+    ],
+    [
+     181,
+     0
+    ],
+    [
+     5100,
+     1
+    ]
+   ],
+   "taunt": [
+    [
+     181,
+     0
+    ],
+    [
+     195,
+     0
+    ],
+    [
+     1200,
+     0
+    ]
+   ],
+   "special": [
+    [
+     1000,
+     2
+    ],
+    [
+     5100,
+     1
+    ],
+    [
+     181,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1200,
+     2
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     820,
+     2
+    ],
+    [
+     1200,
+     1
+    ],
+    [
+     1400,
+     0
+    ],
+    [
+     190,
+     5
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     3000,
+     2
+    ],
+    [
+     3100,
+     0
+    ],
+    [
+     3100,
+     2
+    ],
+    [
+     3100,
+     1
+    ],
+    [
+     3200,
+     2
+    ],
+    [
+     3200,
+     0
+    ],
+    [
+     3200,
+     1
+    ],
+    [
+     3200,
+     3
+    ],
+    [
+     850,
+     3
+    ]
+   ],
+   "hurt": [
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "The World",
+   "special": 3600,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11050,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/dio_brando",
+  "name": "Dio Brando",
+  "author": "0011",
+  "sff": "made_in_mugen/chars/Dio Brando/1stDIO_sff",
+  "air": "made_in_mugen/chars/Dio Brando/1stDIO_air.json",
+  "snd": "made_in_mugen/chars/Dio Brando/1stDIO_snd",
+  "portrait": "made_in_mugen/chars/Dio Brando/1stDIO_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Dio Brando/1stDIO_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1352
+  },
+  "voices": {
+   "intro": [
+    [
+     120,
+     1
+    ],
+    [
+     190,
+     0
+    ],
+    [
+     191,
+     0
+    ],
+    [
+     191,
+     1
+    ],
+    [
+     105,
+     28
+    ]
+   ],
+   "win": [
+    [
+     120,
+     0
+    ],
+    [
+     105,
+     7
+    ]
+   ],
+   "taunt": [],
+   "special": [
+    [
+     190,
+     5
+    ],
+    [
+     190,
+     6
+    ],
+    [
+     190,
+     7
+    ],
+    [
+     1000,
+     5
+    ],
+    [
+     1000,
+     4
+    ],
+    [
+     1000,
+     6
+    ],
+    [
+     1000,
+     0
+    ]
+   ],
+   "super": [
+    [
+     1000,
+     3
+    ],
+    [
+     1000,
+     4
+    ],
+    [
+     1000,
+     8
+    ],
+    [
+     121,
+     10
+    ],
+    [
+     1000,
+     2
+    ],
+    [
+     1000,
+     6
+    ],
+    [
+     1000,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Vampirism"
+ },
+ {
+  "id": "made_in_mugen/early_josuke",
+  "name": "Early Josuke",
+  "author": "sarami",
+  "sff": "made_in_mugen/chars/Early Josuke/josuke_sff",
+  "air": "made_in_mugen/chars/Early Josuke/josuke_air.json",
+  "snd": "made_in_mugen/chars/Early Josuke/josukeB_snd",
+  "portrait": "made_in_mugen/chars/Early Josuke/josuke_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Early Josuke/josuke_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3020
+  },
+  "voices": {
+   "intro": [
+    [
+     765,
+     0
+    ],
+    [
+     765,
+     1
+    ],
+    [
+     765,
+     2
+    ],
+    [
+     765,
+     3
+    ],
+    [
+     765,
+     4
+    ],
+    [
+     765,
+     5
+    ],
+    [
+     765,
+     6
+    ]
+   ],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Crazy Diamond",
+   "special": 3020,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11000,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/emporio",
+  "name": "Emporio",
+  "author": "sarami",
+  "sff": "made_in_mugen/chars/Emporio/Emporio_sff",
+  "air": "made_in_mugen/chars/Emporio/Emporio_air.json",
+  "snd": "made_in_mugen/chars/Emporio/Emporio_snd",
+  "portrait": "made_in_mugen/chars/Emporio/Emporio_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Emporio/Emporio_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 2999
+  },
+  "voices": {
+   "intro": [
+    [
+     191,
+     0
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     196,
+     0
+    ]
+   ],
+   "special": [
+    [
+     100,
+     19
+    ],
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     14
+    ],
+    [
+     100,
+     6
+    ],
+    [
+     100,
+     8
+    ],
+    [
+     200,
+     0
+    ],
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     13
+    ],
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     12
+    ]
+   ],
+   "super": [
+    [
+     100,
+     19
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     150,
+     0
+    ],
+    [
+     3060,
+     0
+    ],
+    [
+     100,
+     13
+    ],
+    [
+     100,
+     15
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Burning Down the House"
+ },
+ {
+  "id": "made_in_mugen/enya",
+  "name": "Enya",
+  "author": "Corntortillas",
+  "sff": "made_in_mugen/chars/Enya/Enya_sff",
+  "air": "made_in_mugen/chars/Enya/Enya_air.json",
+  "snd": "made_in_mugen/chars/Enya/Enya_snd",
+  "portrait": "made_in_mugen/chars/Enya/Enya_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Enya/Enya_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 2056
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     0
+    ]
+   ],
+   "win": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "taunt": [],
+   "special": [
+    [
+     100,
+     3
+    ],
+    [
+     100,
+     6
+    ],
+    [
+     100,
+     2
+    ]
+   ],
+   "super": [
+    [
+     100,
+     3
+    ],
+    [
+     100,
+     14
+    ],
+    [
+     100,
+     4
+    ],
+    [
+     100,
+     6
+    ],
+    [
+     100,
+     7
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Justice"
+ },
+ {
+  "id": "made_in_mugen/fugo",
+  "name": "Fugo",
+  "author": "amarimono",
+  "sff": "made_in_mugen/chars/Fugo/fugo_sff",
+  "air": "made_in_mugen/chars/Fugo/fugo_air.json",
+  "snd": "made_in_mugen/chars/Fugo/fugo_snd",
+  "portrait": "made_in_mugen/chars/Fugo/fugo_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Fugo/fugo_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 2912
+  },
+  "voices": {
+   "intro": [],
+   "win": [
+    [
+     300,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     300,
+     0
+    ]
+   ],
+   "special": [
+    [
+     100,
+     1
+    ]
+   ],
+   "super": [
+    [
+     200,
+     0
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Purple Haze",
+   "special": 2912,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11303,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/funny_valentine",
+  "name": "Valentine",
+  "author": "Knightmare",
+  "sff": "made_in_mugen/chars/Funny Valentine/Funny_Valentine_sff",
+  "air": "made_in_mugen/chars/Funny Valentine/Funny_Valentine_air.json",
+  "snd": "made_in_mugen/chars/Funny Valentine/Funny_Valentine_snd",
+  "portrait": "made_in_mugen/chars/Funny Valentine/Funny_Valentine_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Funny Valentine/Funny_Valentine_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3085
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "D4C"
+ },
+ {
+  "id": "made_in_mugen/ghiaccio",
+  "name": "Ghiaccio",
+  "author": "amarimono",
+  "sff": "made_in_mugen/chars/Ghiaccio/Ghiaccio_sff",
+  "air": "made_in_mugen/chars/Ghiaccio/Ghiaccio_air.json",
+  "snd": "made_in_mugen/chars/Ghiaccio/Ghiaccio_snd",
+  "portrait": "made_in_mugen/chars/Ghiaccio/Ghiaccio_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Ghiaccio/Ghiaccio_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1100
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [
+    [
+     410,
+     5
+    ]
+   ],
+   "special": [
+    [
+     410,
+     3
+    ],
+    [
+     410,
+     0
+    ],
+    [
+     410,
+     4
+    ]
+   ],
+   "super": [
+    [
+     410,
+     2
+    ],
+    [
+     410,
+     3
+    ],
+    [
+     410,
+     1
+    ],
+    [
+     410,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "White Album"
+ },
+ {
+  "id": "made_in_mugen/giorno",
+  "name": "Giorno",
+  "author": "\u00dc\u0082",
+  "sff": "made_in_mugen/chars/Giorno/Giorno_sff",
+  "air": "made_in_mugen/chars/Giorno/Giorno_air.json",
+  "snd": "made_in_mugen/chars/Giorno/Giorno_snd",
+  "portrait": "made_in_mugen/chars/Giorno/Giorno_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Giorno/Giorno_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1421
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     21
+    ],
+    [
+     100,
+     31
+    ],
+    [
+     100,
+     35
+    ],
+    [
+     100,
+     36
+    ]
+   ],
+   "win": [
+    [
+     100,
+     31
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     39
+    ]
+   ],
+   "special": [
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     4
+    ],
+    [
+     100,
+     14
+    ],
+    [
+     100,
+     24
+    ],
+    [
+     100,
+     30
+    ],
+    [
+     100,
+     18
+    ],
+    [
+     100,
+     13
+    ],
+    [
+     100,
+     38
+    ],
+    [
+     100,
+     47
+    ],
+    [
+     5100,
+     2
+    ]
+   ],
+   "super": [
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     15
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     100,
+     11
+    ],
+    [
+     100,
+     24
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     200,
+     0
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ],
+    [
+     100,
+     13
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Gold Experience",
+   "special": 1421,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 13500,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/gray_fly",
+  "name": "Gray Fly",
+  "author": "haruwo",
+  "sff": "made_in_mugen/chars/Gray Fly/gray_sff",
+  "air": "made_in_mugen/chars/Gray Fly/gray_air.json",
+  "snd": "made_in_mugen/chars/Gray Fly/gray_snd",
+  "portrait": "made_in_mugen/chars/Gray Fly/gray_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Gray Fly/gray_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1220
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     6
+    ]
+   ],
+   "win": [
+    [
+     100,
+     2
+    ],
+    [
+     100,
+     5
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     5
+    ]
+   ],
+   "special": [
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     4
+    ],
+    [
+     200,
+     4
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     200,
+     5
+    ],
+    [
+     200,
+     7
+    ]
+   ],
+   "super": [
+    [
+     100,
+     5
+    ],
+    [
+     200,
+     5
+    ],
+    [
+     100,
+     3
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     100,
+     0
+    ],
+    [
+     200,
+     4
+    ],
+    [
+     200,
+     7
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Tower of Gray",
+   "special": 1220,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": null,
+   "rush": null,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/gyro_zeppeli",
+  "name": "Gyro",
+  "author": "Team Passione Muzzarela",
+  "sff": "made_in_mugen/chars/Gyro Zeppeli/Gyro_sff",
+  "air": "made_in_mugen/chars/Gyro Zeppeli/Gyro_air.json",
+  "snd": "made_in_mugen/chars/Gyro Zeppeli/Gyro_snd",
+  "portrait": "made_in_mugen/chars/Gyro Zeppeli/Gyro_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Gyro Zeppeli/Gyro_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1450
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": [
+    [
+     5000,
+     0
+    ]
+   ]
+  },
+  "stand": null,
+  "standName": "Ball Breaker"
+ },
+ {
+  "id": "made_in_mugen/hol_horse",
+  "name": "Hol Horse",
+  "author": "y.y",
+  "sff": "made_in_mugen/chars/Hol Horse/hol_sff",
+  "air": "made_in_mugen/chars/Hol Horse/hol_air.json",
+  "snd": "made_in_mugen/chars/Hol Horse/H_hol_snd",
+  "portrait": "made_in_mugen/chars/Hol Horse/hol_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Hol Horse/hol_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3000
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Emperor",
+   "special": 3000,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": null,
+   "rush": null,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/hol_horse_and_boingo",
+  "name": "Hol & Boingo",
+  "author": "y.y",
+  "sff": "made_in_mugen/chars/Hol Horse and Boingo/hol_sff",
+  "air": "made_in_mugen/chars/Hol Horse and Boingo/hol_air.json",
+  "snd": "made_in_mugen/chars/Hol Horse and Boingo/H_hol_snd",
+  "portrait": "made_in_mugen/chars/Hol Horse and Boingo/hol_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Hol Horse and Boingo/hol_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3000
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Emperor",
+   "special": 3000,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": null,
+   "rush": null,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/iggy",
+  "name": "Iggy",
+  "author": "Gal129",
+  "sff": "made_in_mugen/chars/Iggy/iggy_sff",
+  "air": "made_in_mugen/chars/Iggy/iggy_air.json",
+  "snd": "made_in_mugen/chars/Iggy/iggy_snd",
+  "portrait": "made_in_mugen/chars/Iggy/iggy_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Iggy/iggy_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3050
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     3000,
+     0
+    ]
+   ],
+   "super": [],
+   "hurt": [
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "The Fool",
+   "special": 3050,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11250,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/imposter_captain_tennille",
+  "name": "Imposter Tennille",
+  "author": "\u00dc\u0082",
+  "sff": "made_in_mugen/chars/Imposter Captain Tennille/Captain Tennille_sff",
+  "air": "made_in_mugen/chars/Imposter Captain Tennille/Captain Tennille_air.json",
+  "snd": "made_in_mugen/chars/Imposter Captain Tennille/Captain Tennille_snd",
+  "portrait": "made_in_mugen/chars/Imposter Captain Tennille/Captain Tennille_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Imposter Captain Tennille/Captain Tennille_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1201
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     21
+    ],
+    [
+     100,
+     33
+    ]
+   ],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     100,
+     24
+    ],
+    [
+     100,
+     25
+    ],
+    [
+     100,
+     27
+    ]
+   ],
+   "super": [
+    [
+     200,
+     0
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ],
+    [
+     100,
+     20
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Goo Goo Dolls"
+ },
+ {
+  "id": "made_in_mugen/johnny",
+  "name": "Johnny",
+  "author": "salami",
+  "sff": "made_in_mugen/chars/Johnny/johnny_sff",
+  "air": "made_in_mugen/chars/Johnny/johnny_air.json",
+  "snd": "made_in_mugen/chars/Johnny/johnny_snd",
+  "portrait": "made_in_mugen/chars/Johnny/johnny_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Johnny/johnny_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3050
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     200,
+     0
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ],
+    [
+     200,
+     7
+    ],
+    [
+     200,
+     8
+    ],
+    [
+     200,
+     9
+    ],
+    [
+     200,
+     15
+    ],
+    [
+     200,
+     10
+    ],
+    [
+     200,
+     3
+    ],
+    [
+     200,
+     6
+    ],
+    [
+     200,
+     16
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "super": [
+    [
+     200,
+     19
+    ],
+    [
+     300,
+     5
+    ],
+    [
+     310,
+     0
+    ],
+    [
+     310,
+     1
+    ],
+    [
+     310,
+     2
+    ],
+    [
+     310,
+     3
+    ],
+    [
+     310,
+     5
+    ],
+    [
+     300,
+     6
+    ],
+    [
+     310,
+     6
+    ],
+    [
+     300,
+     11
+    ],
+    [
+     300,
+     8
+    ],
+    [
+     310,
+     7
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ]
+   ]
+  },
+  "stand": null,
+  "standName": "Tusk"
+ },
+ {
+  "id": "made_in_mugen/johnny_act_4",
+  "name": "Johnny Act 4",
+  "author": "Redastrin",
+  "sff": "made_in_mugen/chars/Johnny Act 4/giorno_sff",
+  "air": "made_in_mugen/chars/Johnny Act 4/giorno_air.json",
+  "snd": "made_in_mugen/chars/Johnny Act 4/giorno_snd",
+  "portrait": "made_in_mugen/chars/Johnny Act 4/giorno_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Johnny Act 4/giorno_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3203
+  },
+  "voices": {
+   "intro": [
+    [
+     1000,
+     0
+    ],
+    [
+     4000,
+     14
+    ]
+   ],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     4000,
+     12
+    ],
+    [
+     3000,
+     3
+    ],
+    [
+     4000,
+     5
+    ],
+    [
+     3000,
+     4
+    ],
+    [
+     4000,
+     23
+    ],
+    [
+     4000,
+     16
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     1
+    ],
+    [
+     3000,
+     7
+    ],
+    [
+     3000,
+     8
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Tusk Act 4"
+ },
+ {
+  "id": "made_in_mugen/jolyne",
+  "name": "Jolyne",
+  "author": "\u00dc\u0082",
+  "sff": "made_in_mugen/chars/Jolyne/jolyne_cujoh_sff",
+  "air": "made_in_mugen/chars/Jolyne/jolyne_cujoh_air.json",
+  "snd": "made_in_mugen/chars/Jolyne/jolyne_cujoh_snd",
+  "portrait": "made_in_mugen/chars/Jolyne/jolyne_cujoh_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Jolyne/jolyne_cujoh_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3080
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     1
+    ],
+    [
+     100,
+     21
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ],
+    [
+     182,
+     1
+    ],
+    [
+     183,
+     0
+    ],
+    [
+     183,
+     1
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ]
+   ],
+   "special": [
+    [
+     300,
+     0
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     100,
+     10
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     2001,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     3000,
+     2
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     3300,
+     1
+    ],
+    [
+     3300,
+     2
+    ],
+    [
+     3300,
+     3
+    ],
+    [
+     3300,
+     4
+    ],
+    [
+     3300,
+     5
+    ],
+    [
+     3400,
+     0
+    ],
+    [
+     3410,
+     0
+    ],
+    [
+     3410,
+     1
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "Stone Free",
+   "special": 3080,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11500,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/jonathan_(asb)",
+  "name": "Jonathan (ASB)",
+  "author": "amarimono (edited by Iver Stone)",
+  "sff": "made_in_mugen/chars/Jonathan (ASB)/jonathanASB_sff",
+  "air": "made_in_mugen/chars/Jonathan (ASB)/jonathanASB_air.json",
+  "snd": "made_in_mugen/chars/Jonathan (ASB)/jonathanASB_snd",
+  "portrait": "made_in_mugen/chars/Jonathan (ASB)/jonathanASB_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Jonathan (ASB)/jonathanASB_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3352
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ],
+    [
+     196,
+     0
+    ]
+   ],
+   "special": [
+    [
+     1000,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     420,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1900,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     3300,
+     1
+    ],
+    [
+     3300,
+     2
+    ],
+    [
+     3300,
+     3
+    ],
+    [
+     3300,
+     4
+    ],
+    [
+     3600,
+     1
+    ],
+    [
+     810,
+     0
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ]
+   ]
+  },
+  "stand": null,
+  "standName": "Hamon"
+ },
+ {
+  "id": "made_in_mugen/joseph",
+  "name": "Joseph",
+  "author": "Nimame",
+  "sff": "made_in_mugen/chars/Joseph/JOJO_sff",
+  "air": "made_in_mugen/chars/Joseph/JOJO_air.json",
+  "snd": "made_in_mugen/chars/Joseph/JOJO_snd",
+  "portrait": "made_in_mugen/chars/Joseph/JOJO_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Joseph/JOJO_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1002
+  },
+  "voices": {
+   "intro": [
+    [
+     191,
+     1
+    ],
+    [
+     191,
+     2
+    ],
+    [
+     102,
+     3
+    ],
+    [
+     102,
+     4
+    ]
+   ],
+   "win": [
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     23
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     7
+    ],
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     14
+    ],
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     18
+    ],
+    [
+     100,
+     22
+    ]
+   ],
+   "special": [
+    [
+     1003,
+     100
+    ],
+    [
+     10003,
+     0
+    ],
+    [
+     10003,
+     1
+    ],
+    [
+     10003,
+     2
+    ],
+    [
+     10003,
+     3
+    ],
+    [
+     100,
+     25
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     12
+    ],
+    [
+     102,
+     5
+    ],
+    [
+     100,
+     1
+    ]
+   ],
+   "super": [
+    [
+     100,
+     4
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     3200,
+     2
+    ],
+    [
+     1550,
+     3
+    ],
+    [
+     3200,
+     0
+    ],
+    [
+     3200,
+     1
+    ]
+   ],
+   "hurt": [
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  "stand": null,
+  "standName": "Hamon"
+ },
+ {
+  "id": "made_in_mugen/josuke",
+  "name": "Josuke",
+  "author": "280",
+  "sff": "made_in_mugen/chars/Josuke/ASB_JOSUKE_sff",
+  "air": "made_in_mugen/chars/Josuke/ASB_JOSUKE_air.json",
+  "snd": "made_in_mugen/chars/Josuke/ASB_JOSUKE_snd",
+  "portrait": "made_in_mugen/chars/Josuke/ASB_JOSUKE_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Josuke/ASB_JOSUKE_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3020
+  },
+  "voices": {
+   "intro": [
+    [
+     500,
+     2
+    ],
+    [
+     500,
+     17
+    ],
+    [
+     500,
+     21
+    ],
+    [
+     500,
+     23
+    ],
+    [
+     500,
+     24
+    ],
+    [
+     500,
+     25
+    ],
+    [
+     500,
+     20
+    ],
+    [
+     500,
+     22
+    ],
+    [
+     500,
+     26
+    ]
+   ],
+   "win": [
+    [
+     500,
+     3
+    ]
+   ],
+   "taunt": [],
+   "special": [
+    [
+     500,
+     2
+    ],
+    [
+     500,
+     17
+    ],
+    [
+     500,
+     21
+    ],
+    [
+     500,
+     23
+    ],
+    [
+     500,
+     24
+    ],
+    [
+     500,
+     1
+    ],
+    [
+     500,
+     0
+    ]
+   ],
+   "super": [
+    [
+     500,
+     7
+    ],
+    [
+     500,
+     0
+    ],
+    [
+     500,
+     9
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Crazy Diamond",
+   "special": 3020,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11000,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/jotaro",
+  "name": "Jotaro Kujo",
+  "author": "Mr.Giang + Warusaki3",
+  "sff": "made_in_mugen/chars/Jotaro/jotaro_sff",
+  "air": "made_in_mugen/chars/Jotaro/jotaro_air.json",
+  "snd": "made_in_mugen/chars/Jotaro/jotaro_snd",
+  "portrait": "made_in_mugen/chars/Jotaro/jotaro_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Jotaro/jotaro_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3200
+  },
+  "voices": {
+   "intro": [
+    [
+     180,
+     0
+    ],
+    [
+     190,
+     0
+    ],
+    [
+     190,
+     3
+    ],
+    [
+     195,
+     0
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1000,
+     1
+    ],
+    [
+     1000,
+     2
+    ],
+    [
+     3000,
+     0
+    ],
+    [
+     190,
+     1
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ],
+    [
+     180,
+     0
+    ],
+    [
+     182,
+     0
+    ],
+    [
+     182,
+     1
+    ],
+    [
+     183,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     180,
+     0
+    ]
+   ],
+   "special": [
+    [
+     1100,
+     0
+    ],
+    [
+     1100,
+     1
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1200,
+     1
+    ],
+    [
+     1200,
+     2
+    ],
+    [
+     3200,
+     2
+    ],
+    [
+     3200,
+     6
+    ]
+   ],
+   "super": [
+    [
+     3200,
+     6
+    ],
+    [
+     3200,
+     0
+    ],
+    [
+     3200,
+     3
+    ],
+    [
+     3000,
+     0
+    ],
+    [
+     850,
+     3
+    ],
+    [
+     3100,
+     0
+    ],
+    [
+     3100,
+     1
+    ],
+    [
+     3100,
+     2
+    ],
+    [
+     900,
+     0
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     3300,
+     1
+    ],
+    [
+     1100,
+     0
+    ]
+   ],
+   "hurt": [
+    [
+     5100,
+     0
+    ]
+   ],
+   "rush": [
+    [
+     1100,
+     0
+    ]
+   ],
+   "summon": [
+    [
+     3000,
+     0
+    ]
+   ],
+   "timestop": [
+    [
+     3200,
+     0
+    ],
+    [
+     3200,
+     1
+    ]
+   ]
+  },
+  "stand": {
+   "name": "Star Platinum",
+   "special": 3200,
+   "idle": 10000,
+   "summon": 11010,
+   "walk": 10020,
+   "rush": 11060,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/jotaro_p4",
+  "name": "Jotaro P4",
+  "author": "y.y, jake",
+  "sff": "made_in_mugen/chars/Jotaro P4/4thjotaro_sff",
+  "air": "made_in_mugen/chars/Jotaro P4/jotaro_air.json",
+  "snd": "made_in_mugen/chars/Jotaro P4/jotaro_snd",
+  "portrait": "made_in_mugen/chars/Jotaro P4/4thjotaro_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Jotaro P4/4thjotaro_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3020
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [
+    [
+     900,
+     0
+    ],
+    [
+     3000,
+     0
+    ],
+    [
+     3300,
+     1
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Star Platinum",
+   "special": 3020,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11000,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/jotaro_p6",
+  "name": "Jotaro P6",
+  "author": "Warusaki3",
+  "sff": "made_in_mugen/chars/Jotaro P6/jotaro_sff",
+  "air": "made_in_mugen/chars/Jotaro P6/jotaro_air.json",
+  "snd": "made_in_mugen/chars/Jotaro P6/jotaro_snd",
+  "portrait": "made_in_mugen/chars/Jotaro P6/jotaro_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Jotaro P6/jotaro_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3200
+  },
+  "voices": {
+   "intro": [
+    [
+     180,
+     0
+    ],
+    [
+     190,
+     0
+    ],
+    [
+     190,
+     3
+    ],
+    [
+     195,
+     0
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1000,
+     1
+    ],
+    [
+     1000,
+     2
+    ],
+    [
+     3000,
+     0
+    ],
+    [
+     190,
+     1
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ],
+    [
+     180,
+     0
+    ],
+    [
+     182,
+     0
+    ],
+    [
+     182,
+     1
+    ],
+    [
+     183,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     180,
+     0
+    ]
+   ],
+   "special": [
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1200,
+     1
+    ],
+    [
+     1200,
+     2
+    ],
+    [
+     3200,
+     2
+    ]
+   ],
+   "super": [
+    [
+     5100,
+     0
+    ],
+    [
+     3200,
+     0
+    ],
+    [
+     3200,
+     1
+    ],
+    [
+     5000,
+     1
+    ],
+    [
+     3000,
+     0
+    ],
+    [
+     850,
+     3
+    ],
+    [
+     3100,
+     0
+    ],
+    [
+     3100,
+     1
+    ],
+    [
+     3100,
+     2
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     3200,
+     3
+    ],
+    [
+     3200,
+     2
+    ]
+   ],
+   "hurt": [
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "Star Platinum",
+   "special": 3200,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 13351,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/judgement",
+  "name": "Judgement",
+  "author": "Corntortillas",
+  "sff": "made_in_mugen/chars/Judgement/cameo_sff",
+  "air": "made_in_mugen/chars/Judgement/cameo_air.json",
+  "snd": "made_in_mugen/chars/Judgement/cameo_snd",
+  "portrait": "made_in_mugen/chars/Judgement/cameo_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Judgement/cameo_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 2003
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     1
+    ]
+   ],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     100,
+     0
+    ]
+   ],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Judgement"
+ },
+ {
+  "id": "made_in_mugen/kakyoin",
+  "name": "Kakyoin",
+  "author": "Izumo",
+  "sff": "made_in_mugen/chars/Kakyoin/kakyoin_sff",
+  "air": "made_in_mugen/chars/Kakyoin/kakyoin_air.json",
+  "snd": "made_in_mugen/chars/Kakyoin/kakyoin_snd",
+  "portrait": "made_in_mugen/chars/Kakyoin/kakyoin_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Kakyoin/kakyoin_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Hierophant Green",
+   "special": null,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11000,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/kars",
+  "name": "Kars",
+  "author": "Kei166 & Stanley45",
+  "sff": "made_in_mugen/chars/Kars/CK_sff",
+  "air": "made_in_mugen/chars/Kars/CK_air.json",
+  "snd": "made_in_mugen/chars/Kars/CK_snd",
+  "portrait": "made_in_mugen/chars/Kars/CK_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Kars/CK_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1200
+  },
+  "voices": {
+   "intro": [
+    [
+     1901,
+     0
+    ],
+    [
+     1901,
+     1
+    ]
+   ],
+   "win": [],
+   "taunt": [
+    [
+     1900,
+     3
+    ]
+   ],
+   "special": [
+    [
+     1000,
+     5
+    ],
+    [
+     1000,
+     8
+    ],
+    [
+     1000,
+     6
+    ],
+    [
+     1000,
+     7
+    ],
+    [
+     1900,
+     8
+    ],
+    [
+     1900,
+     9
+    ],
+    [
+     1900,
+     10
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     1000,
+     8
+    ],
+    [
+     1000,
+     6
+    ],
+    [
+     400,
+     1
+    ],
+    [
+     1000,
+     5
+    ],
+    [
+     1000,
+     7
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Pillar Man"
+ },
+ {
+  "id": "made_in_mugen/keicho",
+  "name": "Keicho",
+  "author": "Heal The World",
+  "sff": "made_in_mugen/chars/Keicho/Keityou_sff",
+  "air": "made_in_mugen/chars/Keicho/Keityou_air.json",
+  "snd": "made_in_mugen/chars/Keicho/Keityou_snd",
+  "portrait": "made_in_mugen/chars/Keicho/Keityou_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Keicho/Keityou_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1102
+  },
+  "voices": {
+   "intro": [
+    [
+     1911,
+     0
+    ],
+    [
+     1912,
+     0
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ],
+    [
+     182,
+     0
+    ],
+    [
+     183,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ]
+   ],
+   "special": [
+    [
+     1910,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     2200,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3100,
+     1
+    ],
+    [
+     3100,
+     2
+    ],
+    [
+     1200,
+     1
+    ],
+    [
+     800,
+     0
+    ],
+    [
+     4000,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Bad Company"
+ },
+ {
+  "id": "made_in_mugen/kenzo",
+  "name": "Kenzo",
+  "author": "Heal_The_World",
+  "sff": "made_in_mugen/chars/Kenzo/kenzo_sff",
+  "air": "made_in_mugen/chars/Kenzo/kenzo_air.json",
+  "snd": "made_in_mugen/chars/Kenzo/kenzo_snd",
+  "portrait": "made_in_mugen/chars/Kenzo/kenzo_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Kenzo/kenzo_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3200
+  },
+  "voices": {
+   "intro": [],
+   "win": [
+    [
+     182,
+     0
+    ]
+   ],
+   "taunt": [],
+   "special": [
+    [
+     192,
+     0
+    ],
+    [
+     192,
+     1
+    ],
+    [
+     192,
+     2
+    ],
+    [
+     192,
+     3
+    ],
+    [
+     1100,
+     1
+    ],
+    [
+     1300,
+     0
+    ]
+   ],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Dragon's Dream"
+ },
+ {
+  "id": "made_in_mugen/khan",
+  "name": "Khan",
+  "author": "Nimame",
+  "sff": "made_in_mugen/chars/Khan/khan_sff",
+  "air": "made_in_mugen/chars/Khan/khan_air.json",
+  "snd": "made_in_mugen/chars/Khan/khan_snd",
+  "portrait": "made_in_mugen/chars/Khan/khan_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Khan/khan_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3000
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     0
+    ]
+   ],
+   "win": [
+    [
+     100,
+     3
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     13
+    ]
+   ],
+   "special": [
+    [
+     100,
+     6
+    ],
+    [
+     100,
+     14
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     100,
+     9
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     100,
+     12
+    ],
+    [
+     100,
+     8
+    ]
+   ],
+   "super": [
+    [
+     100,
+     3
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     100,
+     11
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Anubis"
+ },
+ {
+  "id": "made_in_mugen/kira",
+  "name": "Kira",
+  "author": "\u00dc\u0082, Jake W",
+  "sff": "made_in_mugen/chars/Kira/ASB/killa_sff",
+  "air": "made_in_mugen/chars/Kira/ASB/killa_air.json",
+  "snd": "made_in_mugen/chars/Kira/ASB/killa_snd",
+  "portrait": "made_in_mugen/chars/Kira/ASB/killa_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Kira/ASB/killa_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3103
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     21
+    ],
+    [
+     100,
+     23
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     100,
+     25
+    ]
+   ],
+   "win": [
+    [
+     100,
+     14
+    ],
+    [
+     100,
+     17
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     12
+    ],
+    [
+     100,
+     25
+    ]
+   ],
+   "special": [
+    [
+     100,
+     18
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     13
+    ]
+   ],
+   "super": [
+    [
+     100,
+     6
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     100,
+     7
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     100,
+     12
+    ],
+    [
+     250,
+     2
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     250,
+     3
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Killer Queen",
+   "special": 3103,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11000,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/koichi",
+  "name": "Koichi",
+  "author": "amarimono",
+  "sff": "made_in_mugen/chars/Koichi/koiti_sff",
+  "air": "made_in_mugen/chars/Koichi/koiti_air.json",
+  "snd": "made_in_mugen/chars/Koichi/koiti_snd",
+  "portrait": "made_in_mugen/chars/Koichi/koiti_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Koichi/koiti_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1167
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ]
+   ],
+   "win": [
+    [
+     180,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ]
+   ],
+   "special": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     6
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1301,
+     0
+    ],
+    [
+     100,
+     11
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     3310,
+     0
+    ],
+    [
+     100,
+     0
+    ],
+    [
+     13000,
+     0
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     4000,
+     0
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "Echoes Act 3",
+   "special": 1167,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11005,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/kosaku",
+  "name": "Kosaku",
+  "author": "\u00dc\u0082",
+  "sff": "made_in_mugen/chars/Kosaku/Kawajiri_sff",
+  "air": "made_in_mugen/chars/Kosaku/Kawajiri_air.json",
+  "snd": "made_in_mugen/chars/Kosaku/Kawajiri_snd",
+  "portrait": "made_in_mugen/chars/Kosaku/Kawajiri_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Kosaku/Kawajiri_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3014
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     21
+    ],
+    [
+     192,
+     0
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ],
+    [
+     182,
+     0
+    ],
+    [
+     183,
+     0
+    ],
+    [
+     183,
+     1
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ],
+    [
+     195,
+     1
+    ]
+   ],
+   "special": [
+    [
+     1000,
+     0
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     1005,
+     0
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     100,
+     10
+    ],
+    [
+     2200,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     100,
+     13
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     300,
+     2
+    ],
+    [
+     3010,
+     3
+    ],
+    [
+     3000,
+     2
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     3100,
+     0
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     1005,
+     0
+    ],
+    [
+     3300,
+     0
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "Killer Queen",
+   "special": 3014,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11406,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/lisa_lisa",
+  "name": "Lisa Lisa",
+  "author": "Heal The World",
+  "sff": "made_in_mugen/chars/Lisa Lisa/Elizabeth_sff",
+  "air": "made_in_mugen/chars/Lisa Lisa/Elizabeth_air.json",
+  "snd": "made_in_mugen/chars/Lisa Lisa/Elizabeth_snd",
+  "portrait": "made_in_mugen/chars/Lisa Lisa/Elizabeth_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Lisa Lisa/Elizabeth_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3210
+  },
+  "voices": {
+   "intro": [
+    [
+     191,
+     0
+    ]
+   ],
+   "win": [
+    [
+     182,
+     0
+    ],
+    [
+     182,
+     1
+    ]
+   ],
+   "taunt": [
+    [
+     196,
+     0
+    ],
+    [
+     196,
+     1
+    ],
+    [
+     197,
+     0
+    ],
+    [
+     197,
+     1
+    ],
+    [
+     197,
+     2
+    ],
+    [
+     197,
+     3
+    ]
+   ],
+   "special": [
+    [
+     192,
+     0
+    ],
+    [
+     193,
+     0
+    ],
+    [
+     1913,
+     0
+    ],
+    [
+     194,
+     0
+    ],
+    [
+     1932,
+     0
+    ],
+    [
+     1933,
+     0
+    ],
+    [
+     1935,
+     0
+    ],
+    [
+     1936,
+     0
+    ],
+    [
+     1937,
+     0
+    ],
+    [
+     1938,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3100,
+     0
+    ],
+    [
+     3100,
+     1
+    ],
+    [
+     3100,
+     2
+    ],
+    [
+     4000,
+     0
+    ],
+    [
+     4000,
+     2
+    ],
+    [
+     4000,
+     1
+    ],
+    [
+     3200,
+     0
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     3300,
+     1
+    ]
+   ],
+   "hurt": [
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  "stand": null,
+  "standName": "Hamon"
+ },
+ {
+  "id": "made_in_mugen/maraiah",
+  "name": "Mariah",
+  "author": "rei",
+  "sff": "made_in_mugen/chars/Maraiah/maraiah_sff",
+  "air": "made_in_mugen/chars/Maraiah/maraiah_air.json",
+  "snd": "made_in_mugen/chars/Maraiah/maraiah_snd",
+  "portrait": "made_in_mugen/chars/Maraiah/maraiah_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Maraiah/maraiah_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3000
+  },
+  "voices": {
+   "intro": [],
+   "win": [
+    [
+     180,
+     0
+    ],
+    [
+     180,
+     1
+    ],
+    [
+     180,
+     2
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ]
+   ],
+   "special": [
+    [
+     180,
+     1
+    ],
+    [
+     1200,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     3100,
+     0
+    ],
+    [
+     3100,
+     1
+    ]
+   ],
+   "hurt": [
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  "stand": null,
+  "standName": "Bastet"
+ },
+ {
+  "id": "made_in_mugen/midler",
+  "name": "Midler",
+  "author": "montana",
+  "sff": "made_in_mugen/chars/Midler/midler_sff",
+  "air": "made_in_mugen/chars/Midler/midler_air.json",
+  "snd": "made_in_mugen/chars/Midler/midler_snd",
+  "portrait": "made_in_mugen/chars/Midler/midler_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Midler/midler_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1230
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": {
+   "name": "High Priestess",
+   "special": 1230,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 13000,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/mikitaka",
+  "name": "Mikitaka",
+  "author": "Inverse",
+  "sff": "made_in_mugen/chars/Mikitaka/slash_sff",
+  "air": "made_in_mugen/chars/Mikitaka/slash_air.json",
+  "snd": "made_in_mugen/chars/Mikitaka/slash_snd",
+  "portrait": "made_in_mugen/chars/Mikitaka/slash_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Mikitaka/slash_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3000
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Earth Wind and Fire"
+ },
+ {
+  "id": "made_in_mugen/mista",
+  "name": "Mista",
+  "author": "amarimono",
+  "sff": "made_in_mugen/chars/Mista/mista_G_sff",
+  "air": "made_in_mugen/chars/Mista/mista_air.json",
+  "snd": "made_in_mugen/chars/Mista/mista_snd",
+  "portrait": "made_in_mugen/chars/Mista/mista_G_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Mista/mista_G_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3010
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [
+    [
+     400,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Sex Pistols"
+ },
+ {
+  "id": "made_in_mugen/narancia",
+  "name": "Narancia",
+  "author": "Redastrin",
+  "sff": "made_in_mugen/chars/Narancia/gray_sff",
+  "air": "made_in_mugen/chars/Narancia/gray_air.json",
+  "snd": "made_in_mugen/chars/Narancia/gray_snd",
+  "portrait": "made_in_mugen/chars/Narancia/gray_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Narancia/gray_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1220
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     6
+    ]
+   ],
+   "win": [
+    [
+     100,
+     5
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     5
+    ]
+   ],
+   "special": [
+    [
+     200,
+     4
+    ],
+    [
+     200,
+     5
+    ],
+    [
+     200,
+     7
+    ]
+   ],
+   "super": [
+    [
+     100,
+     5
+    ],
+    [
+     200,
+     5
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     4
+    ],
+    [
+     200,
+     7
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Aerosmith",
+   "special": 1220,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": null,
+   "rush": null,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/narciso_anasui",
+  "name": "Narciso Anasui",
+  "author": "mysh_2002",
+  "sff": "made_in_mugen/chars/Narciso Anasui/Sprite_sff",
+  "air": "made_in_mugen/chars/Narciso Anasui/Anim_air.json",
+  "snd": "made_in_mugen/chars/Narciso Anasui/Sound_snd",
+  "portrait": "made_in_mugen/chars/Narciso Anasui/Sprite_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Narciso Anasui/Sprite_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1501
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     950,
+     1
+    ]
+   ],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Diver Down"
+ },
+ {
+  "id": "made_in_mugen/new_kakyoin",
+  "name": "New Kakyoin",
+  "author": "Nimame (edited by Iver Stone)",
+  "sff": "made_in_mugen/chars/New Kakyoin/kakyoin_sff",
+  "air": "made_in_mugen/chars/New Kakyoin/kakyoin_air.json",
+  "snd": "made_in_mugen/chars/New Kakyoin/kakyoin_snd",
+  "portrait": "made_in_mugen/chars/New Kakyoin/kakyoin_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/New Kakyoin/kakyoin_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Hierophant Green",
+   "special": null,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11000,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/notorious_big",
+  "name": "Notorious B.I.G",
+  "author": "Rizotto",
+  "sff": "made_in_mugen/chars/Notorious Big/Notorious_sff",
+  "air": "made_in_mugen/chars/Notorious Big/Notorious_air.json",
+  "snd": "made_in_mugen/chars/Notorious Big/Notorious_snd",
+  "portrait": "made_in_mugen/chars/Notorious Big/Notorious_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Notorious Big/Notorious_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 2403
+  },
+  "voices": {
+   "intro": [
+    [
+     1400,
+     0
+    ]
+   ],
+   "win": [
+    [
+     110,
+     1
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ]
+   ],
+   "special": [],
+   "super": [
+    [
+     110,
+     1
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Notorious B.I.G"
+ },
+ {
+  "id": "made_in_mugen/nukesaku",
+  "name": "Nukesaku",
+  "author": "ngi",
+  "sff": "made_in_mugen/chars/Nukesaku/nukesaku_sff",
+  "air": "made_in_mugen/chars/Nukesaku/nukesaku_air.json",
+  "snd": "made_in_mugen/chars/Nukesaku/nukesaku_snd",
+  "portrait": "made_in_mugen/chars/Nukesaku/nukesaku_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Nukesaku/nukesaku_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 2142
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     12
+    ]
+   ],
+   "win": [
+    [
+     6058,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     5000,
+     2
+    ]
+   ],
+   "special": [
+    [
+     6051,
+     0
+    ],
+    [
+     100,
+     0
+    ],
+    [
+     800,
+     0
+    ],
+    [
+     5000,
+     0
+    ],
+    [
+     106,
+     0
+    ],
+    [
+     103,
+     0
+    ],
+    [
+     6053,
+     0
+    ]
+   ],
+   "super": [
+    [
+     100,
+     12
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "\u2014"
+ },
+ {
+  "id": "made_in_mugen/oingo_and_boingo",
+  "name": "Oingo & Boingo",
+  "author": "Heal The World",
+  "sff": "made_in_mugen/chars/Oingo and Boingo/oingo_sff",
+  "air": "made_in_mugen/chars/Oingo and Boingo/oingo_air.json",
+  "snd": "made_in_mugen/chars/Oingo and Boingo/oingo_snd",
+  "portrait": "made_in_mugen/chars/Oingo and Boingo/oingo_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Oingo and Boingo/oingo_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3005
+  },
+  "voices": {
+   "intro": [
+    [
+     194,
+     0
+    ]
+   ],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     1000,
+     0
+    ],
+    [
+     1000,
+     1
+    ]
+   ],
+   "super": [
+    [
+     3040,
+     0
+    ],
+    [
+     3041,
+     0
+    ],
+    [
+     3040,
+     1
+    ],
+    [
+     3040,
+     2
+    ],
+    [
+     3041,
+     1
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Khnum & Tohth",
+   "special": 3005,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": null,
+   "rush": null,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/okuyasu",
+  "name": "Okuyasu",
+  "author": "SmartPlus50",
+  "sff": "made_in_mugen/chars/Okuyasu/Okuyasu_sff",
+  "air": "made_in_mugen/chars/Okuyasu/Okuyasu_air.json",
+  "snd": "made_in_mugen/chars/Okuyasu/Okuyasu_snd",
+  "portrait": "made_in_mugen/chars/Okuyasu/Okuyasu_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Okuyasu/Okuyasu_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1201
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     21
+    ],
+    [
+     1900,
+     1
+    ],
+    [
+     100,
+     35
+    ],
+    [
+     1900,
+     6
+    ]
+   ],
+   "win": [],
+   "taunt": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     15
+    ]
+   ],
+   "special": [
+    [
+     1900,
+     0
+    ],
+    [
+     1900,
+     5
+    ],
+    [
+     1900,
+     7
+    ],
+    [
+     1900,
+     8
+    ],
+    [
+     1900,
+     9
+    ],
+    [
+     1900,
+     10
+    ],
+    [
+     1901,
+     0
+    ],
+    [
+     1901,
+     1
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     29
+    ],
+    [
+     100,
+     20
+    ]
+   ],
+   "super": [
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     28
+    ],
+    [
+     100,
+     13
+    ],
+    [
+     100,
+     15
+    ],
+    [
+     100,
+     5
+    ],
+    [
+     200,
+     0
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     29
+    ],
+    [
+     100,
+     20
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "The Hand",
+   "special": 1201,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11200,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/old_joseph",
+  "name": "Old Joseph",
+  "author": "Nimame",
+  "sff": "made_in_mugen/chars/Old Joseph/joseph_sff",
+  "air": "made_in_mugen/chars/Old Joseph/joseph_air.json",
+  "snd": "made_in_mugen/chars/Old Joseph/joseph_snd",
+  "portrait": "made_in_mugen/chars/Old Joseph/joseph_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Old Joseph/joseph_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1002
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     18
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "win": [
+    [
+     100,
+     13
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     18
+    ],
+    [
+     100,
+     19
+    ]
+   ],
+   "special": [
+    [
+     100,
+     20
+    ],
+    [
+     100,
+     13
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     100,
+     17
+    ]
+   ],
+   "super": [
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     5
+    ],
+    [
+     100,
+     7
+    ],
+    [
+     100,
+     8
+    ],
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     11
+    ],
+    [
+     100,
+     14
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     100,
+     17
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Hermit Purple"
+ },
+ {
+  "id": "made_in_mugen/pesci",
+  "name": "Pesci",
+  "author": "mysh_2002",
+  "sff": "made_in_mugen/chars/Pesci/Sprite_sff",
+  "air": "made_in_mugen/chars/Pesci/Anim_air.json",
+  "snd": "made_in_mugen/chars/Pesci/Sound_snd",
+  "portrait": "made_in_mugen/chars/Pesci/Sprite_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Pesci/Sprite_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1112
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     950,
+     1
+    ]
+   ],
+   "super": [
+    [
+     950,
+     2
+    ]
+   ],
+   "hurt": [
+    [
+     5110,
+     0
+    ]
+   ]
+  },
+  "stand": null,
+  "standName": "Beach Boy"
+ },
+ {
+  "id": "made_in_mugen/pet_shop",
+  "name": "Pet Shop",
+  "author": "rei",
+  "sff": "made_in_mugen/chars/Pet Shop/petshop_sff",
+  "air": "made_in_mugen/chars/Pet Shop/petshop_air.json",
+  "snd": "made_in_mugen/chars/Pet Shop/petshop_snd",
+  "portrait": "made_in_mugen/chars/Pet Shop/petshop_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Pet Shop/petshop_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1000
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [
+    [
+     3000,
+     0
+    ]
+   ],
+   "hurt": [
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  "stand": null,
+  "standName": "Horus"
+ },
+ {
+  "id": "made_in_mugen/polnareff",
+  "name": "Polnareff",
+  "author": "Nimame",
+  "sff": "made_in_mugen/chars/Polnareff/polnareff_sff",
+  "air": "made_in_mugen/chars/Polnareff/polnareff_air.json",
+  "snd": "made_in_mugen/chars/Polnareff/polnareff_snd",
+  "portrait": "made_in_mugen/chars/Polnareff/polnareff_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Polnareff/polnareff_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 2002
+  },
+  "voices": {
+   "intro": [
+    [
+     1907,
+     0
+    ]
+   ],
+   "win": [
+    [
+     183,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     196,
+     0
+    ]
+   ],
+   "special": [
+    [
+     10900,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1900,
+     0
+    ],
+    [
+     1901,
+     0
+    ],
+    [
+     1902,
+     0
+    ],
+    [
+     1903,
+     0
+    ],
+    [
+     1904,
+     0
+    ],
+    [
+     1905,
+     0
+    ],
+    [
+     1906,
+     0
+    ],
+    [
+     1908,
+     0
+    ],
+    [
+     1909,
+     0
+    ],
+    [
+     1911,
+     0
+    ]
+   ],
+   "super": [],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Silver Chariot",
+   "special": 2002,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 12200,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/polnareff_p5",
+  "name": "Polnareff P5",
+  "author": "Heal the World",
+  "sff": "made_in_mugen/chars/Polnareff P5/polnareff_sff",
+  "air": "made_in_mugen/chars/Polnareff P5/polnareff_air.json",
+  "snd": "made_in_mugen/chars/Polnareff P5/polnareff_snd",
+  "portrait": "made_in_mugen/chars/Polnareff P5/polnareff_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Polnareff P5/polnareff_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 2002
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     1900,
+     0
+    ],
+    [
+     1901,
+     0
+    ],
+    [
+     1920,
+     0
+    ],
+    [
+     1930,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3003,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Silver Chariot Requiem",
+   "special": 2002,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11310,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/prosciutto",
+  "name": "Prosciutto",
+  "author": "amarimono",
+  "sff": "made_in_mugen/chars/Prosciutto/aniki_sff",
+  "air": "made_in_mugen/chars/Prosciutto/aniki_air.json",
+  "snd": "made_in_mugen/chars/Prosciutto/aniki_snd",
+  "portrait": "made_in_mugen/chars/Prosciutto/aniki_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Prosciutto/aniki_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3202
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     410,
+     0
+    ],
+    [
+     410,
+     1
+    ]
+   ],
+   "super": [
+    [
+     200,
+     0
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "The Grateful Dead",
+   "special": 3202,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11302,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/pucci",
+  "name": "Pucci",
+  "author": "0011",
+  "sff": "made_in_mugen/chars/Pucci/pucci_sff",
+  "air": "made_in_mugen/chars/Pucci/pucci_air.json",
+  "snd": "made_in_mugen/chars/Pucci/pucci_snd",
+  "portrait": "made_in_mugen/chars/Pucci/pucci_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Pucci/pucci_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1510
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     55
+    ],
+    [
+     100,
+     56
+    ],
+    [
+     100,
+     57
+    ]
+   ],
+   "win": [],
+   "taunt": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     60
+    ]
+   ],
+   "special": [
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     15
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     54
+    ],
+    [
+     100,
+     23
+    ],
+    [
+     100,
+     51
+    ],
+    [
+     100,
+     28
+    ],
+    [
+     100,
+     53
+    ],
+    [
+     100,
+     71
+    ],
+    [
+     100,
+     49
+    ]
+   ],
+   "super": [
+    [
+     100,
+     96
+    ],
+    [
+     100,
+     99
+    ],
+    [
+     100,
+     102
+    ],
+    [
+     100,
+     100
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     69
+    ],
+    [
+     100,
+     70
+    ],
+    [
+     100,
+     61
+    ],
+    [
+     100,
+     51
+    ],
+    [
+     100,
+     47
+    ],
+    [
+     100,
+     72
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Whitesnake",
+   "special": 1510,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 13300,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/revealed_rubber",
+  "name": "Revealed Rubber",
+  "author": "bad darkness+supersandia2",
+  "sff": "made_in_mugen/chars/Revealed Rubber/rubber_sff",
+  "air": "made_in_mugen/chars/Revealed Rubber/rubber_air.json",
+  "snd": "made_in_mugen/chars/Revealed Rubber/rubber_snd",
+  "portrait": "made_in_mugen/chars/Revealed Rubber/rubber_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Revealed Rubber/rubber_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1205
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Yellow Temperance"
+ },
+ {
+  "id": "made_in_mugen/ringo",
+  "name": "Ringo",
+  "author": "Ghostly",
+  "sff": "made_in_mugen/chars/Ringo/ringo_sff",
+  "air": "made_in_mugen/chars/Ringo/ringo_air.json",
+  "snd": "made_in_mugen/chars/Ringo/ringo_snd",
+  "portrait": "made_in_mugen/chars/Ringo/ringo_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Ringo/ringo_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3300
+  },
+  "voices": {
+   "intro": [
+    [
+     195,
+     1
+    ]
+   ],
+   "win": [
+    [
+     3200,
+     0
+    ],
+    [
+     182,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ]
+   ],
+   "special": [
+    [
+     2000,
+     0
+    ],
+    [
+     520,
+     0
+    ]
+   ],
+   "super": [
+    [
+     2500,
+     0
+    ],
+    [
+     6000,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     3000,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Mandom",
+   "special": 3300,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": null,
+   "rush": null,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/risotto",
+  "name": "Nero",
+  "author": "metallica",
+  "sff": "made_in_mugen/chars/Risotto/rizotto_sff",
+  "air": "made_in_mugen/chars/Risotto/rizotto_air.json",
+  "snd": "made_in_mugen/chars/Risotto/rizotto_snd",
+  "portrait": "made_in_mugen/chars/Risotto/rizotto_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Risotto/rizotto_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1025
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Aerosmith"
+ },
+ {
+  "id": "made_in_mugen/rohan",
+  "name": "Rohan",
+  "author": "amarimono",
+  "sff": "made_in_mugen/chars/Rohan/rohan_sff",
+  "air": "made_in_mugen/chars/Rohan/rohan_air.json",
+  "snd": "made_in_mugen/chars/Rohan/rohan_snd",
+  "portrait": "made_in_mugen/chars/Rohan/rohan_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Rohan/rohan_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3300
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ],
+    [
+     192,
+     0
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ],
+    [
+     182,
+     0
+    ],
+    [
+     183,
+     0
+    ],
+    [
+     183,
+     1
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ],
+    [
+     196,
+     0
+    ]
+   ],
+   "special": [
+    [
+     1000,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1500,
+     0
+    ],
+    [
+     1600,
+     0
+    ],
+    [
+     5200,
+     0
+    ],
+    [
+     2000,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     8000,
+     0
+    ],
+    [
+     8000,
+     1
+    ],
+    [
+     8001,
+     0
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     3300,
+     3
+    ],
+    [
+     3300,
+     1
+    ],
+    [
+     3300,
+     2
+    ],
+    [
+     3500,
+     0
+    ],
+    [
+     1300,
+     0
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ],
+    [
+     5150,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "Heaven's Door",
+   "special": 3300,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11068,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/rubber_soul",
+  "name": "Rubber Soul",
+  "author": "HReio",
+  "sff": "made_in_mugen/chars/Rubber Soul/Sys/rubber_sff",
+  "air": "made_in_mugen/chars/Rubber Soul/Sys/rubber_air.json",
+  "snd": "made_in_mugen/chars/Rubber Soul/Sys/rubber_snd",
+  "portrait": "made_in_mugen/chars/Rubber Soul/Sys/rubber_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Rubber Soul/Sys/rubber_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3001
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Yellow Temperance"
+ },
+ {
+  "id": "made_in_mugen/santana",
+  "name": "Santana",
+  "author": "Ryder The JoJo & Ditchu",
+  "sff": "made_in_mugen/chars/Santana/santana_sff",
+  "air": "made_in_mugen/chars/Santana/santana_air.json",
+  "snd": "made_in_mugen/chars/Santana/Santana_snd",
+  "portrait": "made_in_mugen/chars/Santana/santana_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Santana/santana_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3000
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Pillar Man"
+ },
+ {
+  "id": "made_in_mugen/secco",
+  "name": "Secco",
+  "author": "Heal The World",
+  "sff": "made_in_mugen/chars/Secco/Secco_sff",
+  "air": "made_in_mugen/chars/Secco/Secco_air.json",
+  "snd": "made_in_mugen/chars/Secco/Secco_snd",
+  "portrait": "made_in_mugen/chars/Secco/Secco_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Secco/Secco_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3101
+  },
+  "voices": {
+   "intro": [],
+   "win": [
+    [
+     183,
+     1
+    ]
+   ],
+   "taunt": [
+    [
+     196,
+     0
+    ],
+    [
+     196,
+     1
+    ],
+    [
+     197,
+     0
+    ],
+    [
+     197,
+     1
+    ],
+    [
+     197,
+     2
+    ],
+    [
+     197,
+     3
+    ]
+   ],
+   "special": [
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1400,
+     0
+    ],
+    [
+     1401,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3100,
+     0
+    ],
+    [
+     3100,
+     1
+    ],
+    [
+     3100,
+     3
+    ],
+    [
+     3100,
+     2
+    ],
+    [
+     4100,
+     0
+    ],
+    [
+     3200,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Oasis"
+ },
+ {
+  "id": "made_in_mugen/shadow_dio",
+  "name": "Shadow DIO V2",
+  "author": "Warusaki3",
+  "sff": "made_in_mugen/chars/Shadow DIO/shadowdio_sff",
+  "air": "made_in_mugen/chars/Shadow DIO/shadowdio_air.json",
+  "snd": "made_in_mugen/chars/Shadow DIO/shadowdio_snd",
+  "portrait": "made_in_mugen/chars/Shadow DIO/shadowdio_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Shadow DIO/shadowdio_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3400
+  },
+  "voices": {
+   "intro": [],
+   "win": [
+    [
+     180,
+     0
+    ],
+    [
+     181,
+     0
+    ],
+    [
+     181,
+     1
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ]
+   ],
+   "special": [
+    [
+     1000,
+     0
+    ],
+    [
+     1000,
+     1
+    ],
+    [
+     1400,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1150,
+     0
+    ],
+    [
+     1300,
+     1
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1400,
+     1
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     181,
+     0
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     3100,
+     1
+    ],
+    [
+     3100,
+     0
+    ],
+    [
+     3200,
+     0
+    ],
+    [
+     3200,
+     1
+    ],
+    [
+     3200,
+     3
+    ],
+    [
+     3200,
+     2
+    ],
+    [
+     190,
+     1
+    ],
+    [
+     1400,
+     0
+    ],
+    [
+     3300,
+     0
+    ]
+   ],
+   "hurt": [
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  "stand": null,
+  "standName": "The World"
+ },
+ {
+  "id": "made_in_mugen/shigechi",
+  "name": "Shigechi",
+  "author": "mysh_2002",
+  "sff": "made_in_mugen/chars/Shigechi/Sprite_sff",
+  "air": "made_in_mugen/chars/Shigechi/Anim_air.json",
+  "snd": "made_in_mugen/chars/Shigechi/Sound_snd",
+  "portrait": "made_in_mugen/chars/Shigechi/Sprite_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Shigechi/Sprite_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1501
+  },
+  "voices": {
+   "intro": [
+    [
+     101,
+     2
+    ]
+   ],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Harvest"
+ },
+ {
+  "id": "made_in_mugen/steely_dan",
+  "name": "Steely Dan",
+  "author": "0011",
+  "sff": "made_in_mugen/chars/Steely Dan/SteelyDan_sff",
+  "air": "made_in_mugen/chars/Steely Dan/SteelyDan_air.json",
+  "snd": "made_in_mugen/chars/Steely Dan/SteelyDan_snd",
+  "portrait": "made_in_mugen/chars/Steely Dan/SteelyDan_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Steely Dan/SteelyDan_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 2220
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Lovers",
+   "special": 2220,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11070,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/stroheim",
+  "name": "Stroheim",
+  "author": "Revamp by: Ditchu, Original by: Heal The World",
+  "sff": "made_in_mugen/chars/Stroheim/stroheim_sff",
+  "air": "made_in_mugen/chars/Stroheim/stroheim_air.json",
+  "snd": "made_in_mugen/chars/Stroheim/stroheim_snd",
+  "portrait": "made_in_mugen/chars/Stroheim/stroheim_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Stroheim/stroheim_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3100
+  },
+  "voices": {
+   "intro": [],
+   "win": [
+    [
+     181,
+     0
+    ]
+   ],
+   "taunt": [],
+   "special": [
+    [
+     2210,
+     0
+    ],
+    [
+     1910,
+     0
+    ],
+    [
+     191,
+     0
+    ],
+    [
+     1920,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3230,
+     0
+    ],
+    [
+     3110,
+     2
+    ],
+    [
+     3020,
+     1
+    ],
+    [
+     4100,
+     0
+    ],
+    [
+     1000,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "German Science"
+ },
+ {
+  "id": "made_in_mugen/terunosuke",
+  "name": "Terunosuke",
+  "author": "Torimochi",
+  "sff": "made_in_mugen/chars/Terunosuke/enigma_sff",
+  "air": "made_in_mugen/chars/Terunosuke/enigma_air.json",
+  "snd": "made_in_mugen/chars/Terunosuke/terunosuke2_snd",
+  "portrait": "made_in_mugen/chars/Terunosuke/enigma_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Terunosuke/enigma_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1501
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [
+    [
+     195,
+     0
+    ]
+   ],
+   "special": [
+    [
+     191,
+     1
+    ],
+    [
+     900,
+     0
+    ],
+    [
+     2000,
+     0
+    ],
+    [
+     2000,
+     1
+    ]
+   ],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Surface"
+ },
+ {
+  "id": "made_in_mugen/the_boss",
+  "name": "The Boss",
+  "author": "amarimono",
+  "sff": "made_in_mugen/chars/The Boss/s_diavolo_sff",
+  "air": "made_in_mugen/chars/The Boss/s_diavolo_air.json",
+  "snd": "made_in_mugen/chars/The Boss/s_diavolo_snd",
+  "portrait": "made_in_mugen/chars/The Boss/s_diavolo_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/The Boss/s_diavolo_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3014
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ],
+    [
+     190,
+     1
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ],
+    [
+     182,
+     0
+    ],
+    [
+     183,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     3
+    ]
+   ],
+   "special": [
+    [
+     100,
+     1
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1400,
+     0
+    ],
+    [
+     1401,
+     0
+    ],
+    [
+     1410,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1201,
+     0
+    ],
+    [
+     1700,
+     0
+    ],
+    [
+     1703,
+     0
+    ],
+    [
+     100,
+     2
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3090,
+     0
+    ],
+    [
+     3200,
+     0
+    ],
+    [
+     3400,
+     0
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     3300,
+     1
+    ],
+    [
+     3300,
+     2
+    ],
+    [
+     3300,
+     3
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "King Crimson",
+   "special": 3014,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11406,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/trish",
+  "name": "Trish",
+  "author": "\u00dc\u0082",
+  "sff": "made_in_mugen/chars/Trish/tr_sff",
+  "air": "made_in_mugen/chars/Trish/tr_air.json",
+  "snd": "made_in_mugen/chars/Trish/tr_snd",
+  "portrait": "made_in_mugen/chars/Trish/tr_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Trish/tr_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1201
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     21
+    ],
+    [
+     100,
+     31
+    ],
+    [
+     100,
+     33
+    ]
+   ],
+   "win": [],
+   "taunt": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     15
+    ]
+   ],
+   "special": [
+    [
+     100,
+     20
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     29
+    ],
+    [
+     100,
+     24
+    ],
+    [
+     100,
+     25
+    ],
+    [
+     100,
+     27
+    ],
+    [
+     100,
+     7
+    ]
+   ],
+   "super": [
+    [
+     100,
+     5
+    ],
+    [
+     200,
+     0
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ],
+    [
+     100,
+     13
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     29
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     28
+    ],
+    [
+     100,
+     38
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Spice Girl",
+   "special": 1201,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 13300,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/ultimate_kars",
+  "name": "Ultimate Kars",
+  "author": "JJJ",
+  "sff": "made_in_mugen/chars/Ultimate Kars/kars_sff",
+  "air": "made_in_mugen/chars/Ultimate Kars/kars_air.json",
+  "snd": "made_in_mugen/chars/Ultimate Kars/kars_snd",
+  "portrait": "made_in_mugen/chars/Ultimate Kars/kars_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Ultimate Kars/kars_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3076
+  },
+  "voices": {
+   "intro": [
+    [
+     192,
+     0
+    ],
+    [
+     190,
+     2
+    ],
+    [
+     1900,
+     0
+    ],
+    [
+     1901,
+     0
+    ],
+    [
+     1900,
+     1
+    ],
+    [
+     1901,
+     1
+    ]
+   ],
+   "win": [
+    [
+     180,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     10
+    ],
+    [
+     1900,
+     2
+    ],
+    [
+     1900,
+     3
+    ]
+   ],
+   "special": [
+    [
+     1900,
+     6
+    ],
+    [
+     1900,
+     8
+    ],
+    [
+     1900,
+     7
+    ],
+    [
+     1900,
+     9
+    ],
+    [
+     1900,
+     10
+    ],
+    [
+     1901,
+     0
+    ],
+    [
+     1901,
+     1
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1150,
+     0
+    ],
+    [
+     1155,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     3010,
+     0
+    ],
+    [
+     3450,
+     0
+    ],
+    [
+     3010,
+     1
+    ],
+    [
+     110,
+     0
+    ],
+    [
+     3100,
+     0
+    ],
+    [
+     3100,
+     1
+    ],
+    [
+     3100,
+     2
+    ],
+    [
+     3200,
+     0
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ],
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  "stand": null,
+  "standName": "Ultimate Life Form"
+ },
+ {
+  "id": "made_in_mugen/vanilla_ice",
+  "name": "Vanilla Ice",
+  "author": "Warusaki3",
+  "sff": "made_in_mugen/chars/Vanilla Ice/vanillaice_sff",
+  "air": "made_in_mugen/chars/Vanilla Ice/vanillaice_air.json",
+  "snd": "made_in_mugen/chars/Vanilla Ice/vanillaice_snd",
+  "portrait": "made_in_mugen/chars/Vanilla Ice/vanillaice_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Vanilla Ice/vanillaice_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3002
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ],
+    [
+     1000,
+     2
+    ],
+    [
+     191,
+     0
+    ],
+    [
+     192,
+     0
+    ]
+   ],
+   "win": [
+    [
+     180,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     3200,
+     0
+    ],
+    [
+     195,
+     1
+    ]
+   ],
+   "special": [
+    [
+     1000,
+     1
+    ],
+    [
+     1000,
+     2
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1000,
+     3
+    ],
+    [
+     5100,
+     1
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     3000,
+     2
+    ],
+    [
+     3100,
+     0
+    ],
+    [
+     1000,
+     1
+    ],
+    [
+     1000,
+     2
+    ],
+    [
+     3200,
+     0
+    ],
+    [
+     1000,
+     3
+    ],
+    [
+     4000,
+     0
+    ],
+    [
+     5100,
+     2
+    ]
+   ],
+   "hurt": [
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "Cream",
+   "special": 3002,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 12201,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "made_in_mugen/wang_chan",
+  "name": "Wang Chan",
+  "author": "papparapa",
+  "sff": "made_in_mugen/chars/Wang Chan/666_sff",
+  "air": "made_in_mugen/chars/Wang Chan/666_air.json",
+  "snd": "made_in_mugen/chars/Wang Chan/666_snd",
+  "portrait": "made_in_mugen/chars/Wang Chan/666_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Wang Chan/666_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Vampirism"
+ },
+ {
+  "id": "made_in_mugen/weather",
+  "name": "Weather",
+  "author": "Mugenid",
+  "sff": "made_in_mugen/chars/Weather/Weather_sff",
+  "air": "made_in_mugen/chars/Weather/Weather_air.json",
+  "snd": "made_in_mugen/chars/Weather/Weather_snd",
+  "portrait": "made_in_mugen/chars/Weather/Weather_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Weather/Weather_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1025
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ]
+   ],
+   "win": [
+    [
+     180,
+     0
+    ],
+    [
+     8700,
+     0
+    ],
+    [
+     181,
+     0
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     182,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ],
+    [
+     195,
+     1
+    ],
+    [
+     300,
+     0
+    ]
+   ],
+   "special": [
+    [
+     1000,
+     0
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1300,
+     2
+    ]
+   ],
+   "super": [
+    [
+     1000,
+     0
+    ],
+    [
+     6000,
+     0
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     5100,
+     0
+    ],
+    [
+     3100,
+     0
+    ],
+    [
+     3100,
+     1
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Weather Report"
+ },
+ {
+  "id": "made_in_mugen/william_zeppeli",
+  "name": "W. Zeppeli",
+  "author": "Elecbyte",
+  "sff": "made_in_mugen/chars/William Zeppeli/zeppeli_sff",
+  "air": "made_in_mugen/chars/William Zeppeli/zeppeli_air.json",
+  "snd": "made_in_mugen/chars/William Zeppeli/zeppeli_snd",
+  "portrait": "made_in_mugen/chars/William Zeppeli/zeppeli_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/William Zeppeli/zeppeli_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1018
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Hamon"
+ },
+ {
+  "id": "made_in_mugen/yukako",
+  "name": "Yukako",
+  "author": "Heal The World",
+  "sff": "made_in_mugen/chars/Yukako/Yukako_sff",
+  "air": "made_in_mugen/chars/Yukako/Yukako_air.json",
+  "snd": "made_in_mugen/chars/Yukako/Yukako_snd",
+  "portrait": "made_in_mugen/chars/Yukako/Yukako_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Yukako/Yukako_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3000
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     1000,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1300,
+     1
+    ],
+    [
+     1300,
+     2
+    ],
+    [
+     1400,
+     0
+    ],
+    [
+     2200,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3001,
+     0
+    ],
+    [
+     3002,
+     0
+    ],
+    [
+     4000,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Love Deluxe"
+ },
+ {
+  "id": "made_in_mugen/yuya",
+  "name": "Yuya",
+  "author": "mysh_2002",
+  "sff": "made_in_mugen/chars/Yuya/Sprite_sff",
+  "air": "made_in_mugen/chars/Yuya/Anim_air.json",
+  "snd": "made_in_mugen/chars/Yuya/Sound_snd",
+  "portrait": "made_in_mugen/chars/Yuya/Sprite_sff/9000_1.png",
+  "icon": "made_in_mugen/chars/Yuya/Sprite_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1101
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Highway Star"
+ },
+ {
+  "id": "amarimono/ghiaccio",
+  "name": "Ghiaccio",
+  "author": "amarimono",
+  "sff": "amarimono/Ghiaccio/Ghiaccio_sff",
+  "air": "amarimono/Ghiaccio/Ghiaccio_air.json",
+  "snd": "amarimono/Ghiaccio/Ghiaccio_snd",
+  "portrait": "amarimono/Ghiaccio/Ghiaccio_sff/9000_1.png",
+  "icon": "amarimono/Ghiaccio/Ghiaccio_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1100
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [
+    [
+     410,
+     5
+    ]
+   ],
+   "special": [
+    [
+     410,
+     3
+    ],
+    [
+     410,
+     0
+    ],
+    [
+     410,
+     4
+    ]
+   ],
+   "super": [
+    [
+     410,
+     2
+    ],
+    [
+     410,
+     3
+    ],
+    [
+     410,
+     1
+    ],
+    [
+     410,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "White Album"
+ },
+ {
+  "id": "amarimono/giorno",
+  "name": "Giorno Giovanna",
+  "author": "amarimono",
+  "sff": "amarimono/Giorno/Giorno_sff",
+  "air": "amarimono/Giorno/Giorno_air.json",
+  "snd": "amarimono/Giorno/Giorno_snd",
+  "portrait": "amarimono/Giorno/Giorno_sff/9000_1.png",
+  "icon": "amarimono/Giorno/Giorno_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1421
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     21
+    ],
+    [
+     100,
+     31
+    ]
+   ],
+   "win": [
+    [
+     100,
+     32
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     6
+    ]
+   ],
+   "special": [
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     14
+    ],
+    [
+     100,
+     24
+    ],
+    [
+     100,
+     30
+    ],
+    [
+     100,
+     18
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     100,
+     47
+    ],
+    [
+     100,
+     38
+    ]
+   ],
+   "super": [
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     45
+    ],
+    [
+     100,
+     11
+    ],
+    [
+     100,
+     24
+    ],
+    [
+     100,
+     15
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     200,
+     0
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ],
+    [
+     100,
+     13
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Gold Experience",
+   "special": 1421,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 13300,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "amarimono/kawajirikosaku",
+  "name": "KawajiriKosaku",
+  "author": "\u00e3\u0081\u0082\u00e3\u0081\u00be\u00e3\u0082\u008a\u00e3\u0082\u0082\u00e3\u0081\u00ae",
+  "sff": "amarimono/KawajiriKosaku/Kawajiri_sff",
+  "air": "amarimono/KawajiriKosaku/Kawajiri_air.json",
+  "snd": "amarimono/KawajiriKosaku/Kawajiri_snd",
+  "portrait": "amarimono/KawajiriKosaku/Kawajiri_sff/9000_1.png",
+  "icon": "amarimono/KawajiriKosaku/Kawajiri_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3014
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     21
+    ],
+    [
+     192,
+     0
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ],
+    [
+     182,
+     0
+    ],
+    [
+     183,
+     0
+    ],
+    [
+     183,
+     1
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ],
+    [
+     195,
+     1
+    ]
+   ],
+   "special": [
+    [
+     1000,
+     0
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     1005,
+     0
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     100,
+     10
+    ],
+    [
+     2200,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     100,
+     13
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     300,
+     2
+    ],
+    [
+     3010,
+     3
+    ],
+    [
+     3000,
+     2
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     3100,
+     0
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     1005,
+     0
+    ],
+    [
+     3300,
+     0
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "Killer Queen",
+   "special": 3014,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11406,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "amarimono/kira",
+  "name": "Kira Yoshikage",
+  "author": "Amarimono",
+  "sff": "amarimono/Kira/ASB/killa_sff",
+  "air": "amarimono/Kira/ASB/killa_air.json",
+  "snd": "amarimono/Kira/ASB/killa_snd",
+  "portrait": "amarimono/Kira/ASB/killa_sff/9000_1.png",
+  "icon": "amarimono/Kira/ASB/killa_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3103
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     21
+    ],
+    [
+     100,
+     23
+    ],
+    [
+     255,
+     0
+    ],
+    [
+     255,
+     1
+    ],
+    [
+     255,
+     2
+    ]
+   ],
+   "win": [
+    [
+     100,
+     14
+    ],
+    [
+     100,
+     17
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     12
+    ],
+    [
+     100,
+     25
+    ],
+    [
+     255,
+     3
+    ]
+   ],
+   "special": [
+    [
+     100,
+     18
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     100,
+     10
+    ],
+    [
+     100,
+     13
+    ],
+    [
+     255,
+     7
+    ],
+    [
+     255,
+     8
+    ],
+    [
+     255,
+     9
+    ]
+   ],
+   "super": [
+    [
+     100,
+     6
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     100,
+     7
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     100,
+     12
+    ],
+    [
+     250,
+     2
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     250,
+     3
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Killer Queen",
+   "special": 3103,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11000,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "amarimono/diavolo_daibouken",
+  "name": "diavolo_daibouken",
+  "author": "amarimono",
+  "sff": "amarimono/diavolo_daibouken/dia_sff",
+  "air": "amarimono/diavolo_daibouken/dia_air.json",
+  "snd": "amarimono/diavolo_daibouken/dia_snd",
+  "portrait": "amarimono/diavolo_daibouken/dia_sff/9000_1.png",
+  "icon": "amarimono/diavolo_daibouken/dia_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3365
+  },
+  "voices": {
+   "intro": [],
+   "win": [
+    [
+     3300,
+     8
+    ]
+   ],
+   "taunt": [
+    [
+     1000,
+     1
+    ]
+   ],
+   "special": [
+    [
+     715,
+     0
+    ],
+    [
+     3300,
+     12
+    ],
+    [
+     1300,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3300,
+     0
+    ],
+    [
+     3300,
+     2
+    ],
+    [
+     8000,
+     0
+    ],
+    [
+     3300,
+     1
+    ],
+    [
+     3300,
+     3
+    ],
+    [
+     3300,
+     4
+    ],
+    [
+     3300,
+     7
+    ],
+    [
+     3300,
+     9
+    ],
+    [
+     3300,
+     5
+    ],
+    [
+     4000,
+     1
+    ],
+    [
+     4000,
+     3
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "King Crimson"
+ },
+ {
+  "id": "amarimono/fugo",
+  "name": "Fugo",
+  "author": "amarimono",
+  "sff": "amarimono/fugo/fugo_sff",
+  "air": "amarimono/fugo/fugo_air.json",
+  "snd": "amarimono/fugo/fugo_snd",
+  "portrait": "amarimono/fugo/fugo_sff/9000_1.png",
+  "icon": "amarimono/fugo/fugo_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3000
+  },
+  "voices": {
+   "intro": [],
+   "win": [
+    [
+     300,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     300,
+     0
+    ]
+   ],
+   "special": [
+    [
+     100,
+     1
+    ]
+   ],
+   "super": [
+    [
+     200,
+     0
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Purple Haze",
+   "special": 3000,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11303,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "amarimono/jolyne_asb",
+  "name": "jolyne_asb",
+  "author": "\u00e3\u0081\u0082\u00e3\u0081\u00be\u00e3\u0082\u008a\u00e3\u0082\u0082\u00e3\u0081\u00ae",
+  "sff": "amarimono/jolyne_asb/jolyne_cujoh_sff",
+  "air": "amarimono/jolyne_asb/jolyne_cujoh_air.json",
+  "snd": "amarimono/jolyne_asb/jolyne_cujoh_snd",
+  "portrait": "amarimono/jolyne_asb/jolyne_cujoh_sff/9000_1.png",
+  "icon": "amarimono/jolyne_asb/jolyne_cujoh_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3080
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     1
+    ],
+    [
+     100,
+     21
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ],
+    [
+     182,
+     1
+    ],
+    [
+     183,
+     0
+    ],
+    [
+     183,
+     1
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ]
+   ],
+   "special": [
+    [
+     1000,
+     0
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     300,
+     0
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     100,
+     10
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     2001,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     3000,
+     2
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     3300,
+     1
+    ],
+    [
+     3300,
+     2
+    ],
+    [
+     3300,
+     3
+    ],
+    [
+     3300,
+     4
+    ],
+    [
+     3300,
+     5
+    ],
+    [
+     3400,
+     0
+    ],
+    [
+     3410,
+     0
+    ],
+    [
+     3410,
+     1
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "Stone Free",
+   "special": 3080,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11500,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "amarimono/jonathan_asb",
+  "name": "jonathan_asb",
+  "author": "amarimono",
+  "sff": "amarimono/jonathan_asb/jonathan_asb_sff",
+  "air": "amarimono/jonathan_asb/jonathan_asb_air.json",
+  "snd": "amarimono/jonathan_asb/jonathan_asb_snd",
+  "portrait": "amarimono/jonathan_asb/jonathan_asb_sff/9000_1.png",
+  "icon": "amarimono/jonathan_asb/jonathan_asb_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3352
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ],
+    [
+     196,
+     0
+    ]
+   ],
+   "special": [
+    [
+     1000,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     420,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1900,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     3300,
+     1
+    ],
+    [
+     3300,
+     2
+    ],
+    [
+     3300,
+     3
+    ],
+    [
+     3300,
+     4
+    ],
+    [
+     3600,
+     1
+    ],
+    [
+     810,
+     0
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ]
+   ]
+  },
+  "stand": null,
+  "standName": "Hamon"
+ },
+ {
+  "id": "amarimono/koiti_act3",
+  "name": "Koichi Hirose",
+  "author": "amarimono",
+  "sff": "amarimono/koiti_act3/koiti_sff",
+  "air": "amarimono/koiti_act3/koiti_air.json",
+  "snd": "amarimono/koiti_act3/koiti_snd",
+  "portrait": "amarimono/koiti_act3/koiti_sff/9000_1.png",
+  "icon": "amarimono/koiti_act3/koiti_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1167
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ]
+   ],
+   "win": [
+    [
+     180,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ]
+   ],
+   "special": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     6
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1301,
+     0
+    ],
+    [
+     100,
+     11
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     3310,
+     0
+    ],
+    [
+     100,
+     0
+    ],
+    [
+     13000,
+     0
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     4000,
+     0
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "Echoes Act 3",
+   "special": 1167,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11005,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "amarimono/leone_abbacchio",
+  "name": "leone abbacchio",
+  "author": "amarimono",
+  "sff": "amarimono/leone abbacchio/abbacchio_sff",
+  "air": "amarimono/leone abbacchio/abbacchio_air.json",
+  "snd": "amarimono/leone abbacchio/abbacchio_snd",
+  "portrait": "amarimono/leone abbacchio/abbacchio_sff/9000_1.png",
+  "icon": "amarimono/leone abbacchio/abbacchio_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1800
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Moody Blues",
+   "special": 1800,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11002,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "amarimono/mista",
+  "name": "mista",
+  "author": "amarimono",
+  "sff": "amarimono/mista/mista_sff",
+  "air": "amarimono/mista/mista_air.json",
+  "snd": "amarimono/mista/mista_snd",
+  "portrait": "amarimono/mista/mista_sff/9000_1.png",
+  "icon": "amarimono/mista/mista_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3010
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [],
+   "super": [
+    [
+     400,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Sex Pistols"
+ },
+ {
+  "id": "amarimono/prosciutto__aniki",
+  "name": "prosciutto",
+  "author": "amarimono",
+  "sff": "amarimono/prosciutto _aniki/aniki_sff",
+  "air": "amarimono/prosciutto _aniki/aniki_air.json",
+  "snd": "amarimono/prosciutto _aniki/aniki_snd",
+  "portrait": "amarimono/prosciutto _aniki/aniki_sff/9000_1.png",
+  "icon": "amarimono/prosciutto _aniki/aniki_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3202
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     410,
+     0
+    ],
+    [
+     410,
+     1
+    ]
+   ],
+   "super": [
+    [
+     200,
+     0
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "The Grateful Dead",
+   "special": 3202,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11302,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "amarimono/requiem_giorno",
+  "name": "Requiem Giorno",
+  "author": "\u00e3\u0081\u0082\u00e3\u0081\u00be\u00e3\u0082\u008a\u00e3\u0082\u0082\u00e3\u0081\u00ae",
+  "sff": "amarimono/requiem Giorno/Giorno_sff",
+  "air": "amarimono/requiem Giorno/Giorno_air.json",
+  "snd": "amarimono/requiem Giorno/Giorno_snd",
+  "portrait": "amarimono/requiem Giorno/Giorno_sff/9000_1.png",
+  "icon": "amarimono/requiem Giorno/Giorno_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1401
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     21
+    ],
+    [
+     100,
+     31
+    ],
+    [
+     100,
+     35
+    ],
+    [
+     100,
+     36
+    ]
+   ],
+   "win": [
+    [
+     100,
+     31
+    ]
+   ],
+   "taunt": [
+    [
+     100,
+     39
+    ]
+   ],
+   "special": [
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     4
+    ],
+    [
+     100,
+     14
+    ],
+    [
+     100,
+     24
+    ],
+    [
+     100,
+     30
+    ],
+    [
+     100,
+     18
+    ],
+    [
+     100,
+     13
+    ],
+    [
+     100,
+     38
+    ]
+   ],
+   "super": [
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     100,
+     11
+    ],
+    [
+     100,
+     24
+    ],
+    [
+     100,
+     15
+    ],
+    [
+     100,
+     2
+    ],
+    [
+     200,
+     0
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ],
+    [
+     100,
+     13
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Gold Experience Requiem",
+   "special": 1401,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 13500,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "amarimono/rohan",
+  "name": "kishibe rohan",
+  "author": "amarimono",
+  "sff": "amarimono/rohan/rohan_sff",
+  "air": "amarimono/rohan/rohan_air.json",
+  "snd": "amarimono/rohan/rohan_snd",
+  "portrait": "amarimono/rohan/rohan_sff/9000_1.png",
+  "icon": "amarimono/rohan/rohan_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3300
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ],
+    [
+     192,
+     0
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ],
+    [
+     182,
+     0
+    ],
+    [
+     183,
+     0
+    ],
+    [
+     183,
+     1
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     0
+    ],
+    [
+     196,
+     0
+    ]
+   ],
+   "special": [
+    [
+     1000,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1500,
+     0
+    ],
+    [
+     1600,
+     0
+    ],
+    [
+     5200,
+     0
+    ],
+    [
+     2000,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3000,
+     1
+    ],
+    [
+     8000,
+     0
+    ],
+    [
+     8000,
+     1
+    ],
+    [
+     8001,
+     0
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     3300,
+     3
+    ],
+    [
+     3300,
+     1
+    ],
+    [
+     3300,
+     2
+    ],
+    [
+     3500,
+     0
+    ],
+    [
+     1300,
+     0
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ],
+    [
+     5150,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "Heaven's Door",
+   "special": 3300,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11068,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "amarimono/s_diavolo",
+  "name": "boss",
+  "author": "amarimono",
+  "sff": "amarimono/s_diavolo/s_diavolo_sff",
+  "air": "amarimono/s_diavolo/s_diavolo_air.json",
+  "snd": "amarimono/s_diavolo/s_diavolo_snd",
+  "portrait": "amarimono/s_diavolo/s_diavolo_sff/9000_1.png",
+  "icon": "amarimono/s_diavolo/s_diavolo_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3014
+  },
+  "voices": {
+   "intro": [
+    [
+     190,
+     0
+    ],
+    [
+     190,
+     1
+    ]
+   ],
+   "win": [
+    [
+     181,
+     0
+    ],
+    [
+     182,
+     0
+    ],
+    [
+     183,
+     0
+    ]
+   ],
+   "taunt": [
+    [
+     195,
+     3
+    ]
+   ],
+   "special": [
+    [
+     100,
+     1
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1400,
+     0
+    ],
+    [
+     1401,
+     0
+    ],
+    [
+     1410,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1201,
+     0
+    ],
+    [
+     1700,
+     0
+    ],
+    [
+     1703,
+     0
+    ],
+    [
+     100,
+     2
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ],
+    [
+     3090,
+     0
+    ],
+    [
+     3200,
+     0
+    ],
+    [
+     3400,
+     0
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     3300,
+     1
+    ],
+    [
+     3300,
+     2
+    ],
+    [
+     3300,
+     3
+    ]
+   ],
+   "hurt": [
+    [
+     5120,
+     0
+    ]
+   ]
+  },
+  "stand": {
+   "name": "King Crimson",
+   "special": 3014,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 11406,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "amarimono/trish_una",
+  "name": "trish una",
+  "author": "\u00e3\u0081\u0082\u00e3\u0081\u00be\u00e3\u0082\u008a\u00e3\u0082\u0082\u00e3\u0081\u00ae",
+  "sff": "amarimono/trish una/tr_sff",
+  "air": "amarimono/trish una/tr_air.json",
+  "snd": "amarimono/trish una/tr_snd",
+  "portrait": "amarimono/trish una/tr_sff/9000_1.png",
+  "icon": "amarimono/trish una/tr_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 1201
+  },
+  "voices": {
+   "intro": [
+    [
+     100,
+     21
+    ],
+    [
+     100,
+     31
+    ],
+    [
+     100,
+     33
+    ]
+   ],
+   "win": [],
+   "taunt": [
+    [
+     100,
+     0
+    ],
+    [
+     100,
+     15
+    ]
+   ],
+   "special": [
+    [
+     100,
+     20
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     1
+    ],
+    [
+     100,
+     29
+    ],
+    [
+     100,
+     24
+    ],
+    [
+     100,
+     25
+    ],
+    [
+     100,
+     27
+    ],
+    [
+     100,
+     7
+    ]
+   ],
+   "super": [
+    [
+     100,
+     5
+    ],
+    [
+     200,
+     0
+    ],
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ],
+    [
+     100,
+     13
+    ],
+    [
+     100,
+     16
+    ],
+    [
+     100,
+     29
+    ],
+    [
+     100,
+     20
+    ],
+    [
+     100,
+     9
+    ],
+    [
+     100,
+     17
+    ],
+    [
+     100,
+     28
+    ],
+    [
+     100,
+     38
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": {
+   "name": "Spice Girl",
+   "special": 1201,
+   "idle": 10000,
+   "summon": 10000,
+   "walk": 10020,
+   "rush": 13300,
+   "offsetX": -38,
+   "offsetY": -6
+  }
+ },
+ {
+  "id": "amarimono/zeppeli",
+  "name": "zeppeli",
+  "author": "Elecbyte",
+  "sff": "amarimono/zeppeli/zeppeli_sff",
+  "air": "amarimono/zeppeli/zeppeli_air.json",
+  "snd": "amarimono/zeppeli/zeppeli_snd",
+  "portrait": "amarimono/zeppeli/zeppeli_sff/9000_1.png",
+  "icon": "amarimono/zeppeli/zeppeli_sff/9000_0.png",
+  "anims": {
+   "idle": 0,
+   "walk": 20,
+   "walkBack": 21,
+   "intro": 190,
+   "win": 181,
+   "taunt": 195,
+   "crouch": 11,
+   "jumpStart": 40,
+   "jumpUp": 41,
+   "land": 47,
+   "hit": 5000,
+   "airHit": 5030,
+   "fall": 5050,
+   "bounce": 5100,
+   "lie": 5110,
+   "getup": 5120,
+   "special": 3001
+  },
+  "voices": {
+   "intro": [],
+   "win": [],
+   "taunt": [],
+   "special": [
+    [
+     1300,
+     0
+    ]
+   ],
+   "super": [
+    [
+     3000,
+     0
+    ]
+   ],
+   "hurt": []
+  },
+  "stand": null,
+  "standName": "Hamon"
+ }
+]

@@ -1,0 +1,18 @@
+# Code only. Everything else in this folder (the MUGEN packs, the extracted asset library, older
+# experiments) stays on this machine.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+!/tools/
+!/stand-pet/
+
+# generated / heavy
+stand-pet/node_modules/
+tools/__pycache__/
+**/__pycache__/
+
+# superseded experiments kept locally
+tools/cpk.py
+tools/stand_detect.py
+tools/build_roster.py

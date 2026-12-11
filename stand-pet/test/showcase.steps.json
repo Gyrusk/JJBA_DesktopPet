@@ -1,0 +1,18 @@
+[
+ [600, "update", {"petId": "made_in_mugen/jotaro", "party": ["made_in_mugen/giorno", "made_in_mugen/josuke"], "backdrop": "made_in_mugen/stages/Cairo_sff/combined.png", "seen": [], "arrowPulls": 0}],
+ [700, "js", "document.body.style.background = \"#000 url('lib://a/made_in_mugen/stages/Cairo_sff/combined.png') 50% 85% / cover\"; 1", "pet"],
+ [900, "panel"],
+ [5500, "cmd", "stand"],
+ [7400, "shot", null, "desktop"],
+ [7600, "shot", "panel", "panel-hero"],
+ [8000, "tab", "arrow"], [8300, "js", "document.querySelector('#pierce').click()", "panel"], [9800, "shot", "panel", "panel-arrow"],
+ [10000, "tab", "stages"], [12000, "shot", "panel", "panel-stages"],
+ [12200, "tab", "settings"], [12600, "js", "document.querySelector('.tab:not([hidden])').scrollTop = 520", "panel"], [13200, "shot", "panel", "panel-settings"],
+ [13400, "tab", "cast"],
+ [14000, "cmd", "stand"],
+ [15000, "update", {"party": []}],
+ [16500, "cmd", "fight"], [18100, "shot", null, "vs"], [23200, "shot", null, "clash"], [26200, "shot", null, "ko"],
+ [33000, "update", {"petId": "made_in_mugen/giorno"}], [36500, "cmd", "ability"], [37300, "shot", null, "cutin"],
+ [40000, "update", {"petId": "made_in_mugen/jotaro", "party": [], "backdrop": null, "seen": [], "arrowPulls": 0}],
+ [41000, "quit"]
+]

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Stand review</title>
+<style>
+body{margin:0;background:#f4efe4;font:12px Bahnschrift,sans-serif;color:#141014}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:6px;padding:6px}
+.c{border:2px solid #141014;background:#fff;position:relative}
+.c b{position:absolute;left:4px;top:2px;font-size:13px;z-index:1}
+.c i{position:absolute;right:4px;top:2px;font-style:normal;opacity:.7;z-index:1}
+canvas{display:block;width:100%;height:170px;image-rendering:pixelated}
+.lab{display:flex;justify-content:space-around;font-size:11px;padding:1px 0;border-top:1px solid #ccc}
+</style></head><body>
+<div class="grid" id="g"></div>
+<script>
+// Review tool. Modes:
+//   (serve the repo root: python -m http.server, then open /stand-pet/test/review.html)
+//   review.html?page=N          detected Stand (idle | summon | rush) next to each character, 12 per page
+//   review.html?char=<pet id>   every candidate animation of one character, labelled by id
+const Q = new URLSearchParams(location.search)
+const LIB = '/assets/library/'
+const imgs = new Map()
+const img = (u) => { let i = imgs.get(u); if (!i) { i = new Image(); i.src = u; imgs.set(u, i) } return i }
+async function load(e) {
+  const [air, spr] = await Promise.all([fetch(LIB + e.air).then(r => r.json()), fetch(LIB + e.sff + '/sprites.json').then(r => r.json())])
+  return { e, air, spr: new Map(spr.sprites.map(s => [s.g + '_' + s.i, s])) }
+}
+function player(ch, a) { return { ch, a, fr: ch.air[String(a)] || [], i: 0, t: 0 } }
+function step(p, ms) { if (!p.fr.length) return; p.t += ms / 16.67; for (;;) { const d = p.fr[p.i].t; if (d < 0 || p.t < d) break; p.t -= Math.max(1, d); p.i = (p.i + 1) % p.fr.length } }
+function draw(g, p, x, y, sc, flip = 1) {
+  const f = p.fr[p.i]; if (!f) return
+  const s = p.ch.spr.get(f.g + '_' + f.i); if (!s) return
+  const im = img(LIB + p.ch.e.sff + '/' + s.file); if (!im.complete) return
+  g.save(); g.imageSmoothingEnabled = false; g.translate(x + f.x * sc * flip, 0); g.scale(flip, 1)
+  g.drawImage(im, -s.ax * sc, y + (f.y - s.ay) * sc, s.w * sc, s.h * sc); g.restore()
+}
+const cells = []
+function cell(title, sub, players, labels) {
+  const d = document.createElement('div'); d.className = 'c'
+  d.innerHTML = `<b>${title}</b><i>${sub}</i><canvas></canvas><div class="lab">${labels.map(l => `<span>${l}</span>`).join('')}</div>`
+  document.getElementById('g').append(d)
+  cells.push({ cv: d.querySelector('canvas'), players })
+}
+let last = performance.now()
+function loop(now) {
+  const dt = now - last; last = now
+  for (const c of cells) {
+    const cv = c.cv, w = cv.clientWidth, h = cv.clientHeight
+    if (cv.width !== w) { cv.width = w; cv.height = h }
+    const g = cv.getContext('2d'); g.clearRect(0, 0, w, h)
+    const n = c.players.length
+    c.players.forEach((p, k) => { if (!p) return; step(p, dt); draw(g, p, (k + 0.5) * w / n, h - 6, n > 2 ? 0.8 : 1) })
+  }
+}
+;(async () => {
+  const pets = await fetch('../pets.json').then(r => r.json())
+  const det = await fetch('../stands_auto.json').then(r => r.json())
+  if (Q.get('char')) {
+    const e = pets.find(p => p.id === Q.get('char'))
+    const ch = await load(e)
+    const body = Object.keys(ch.air).map(Number)
+    const lo = +(Q.get('from') || 0), hi = +(Q.get('to') || 1e9)
+    // candidates: actions using sprites much taller than nothing, outside the common 0-999 body range
+    const cand = body.filter(a => a >= lo && a <= hi && (a >= 1000 || Q.get('all'))).filter(a => {
+      const fr = ch.air[a]; if (!fr || fr.length < 2) return false
+      const s = ch.spr.get(fr[0].g + '_' + fr[0].i); return s && s.h >= 50
+    }).slice(0, +(Q.get('n') || 60))
+    document.title = e.name
+    for (const a of cand) cell(String(a), ch.air[a].length + 'f', [player(ch, a)], [ch.air[a].slice(0, 3).map(f => f.g + '_' + f.i).join(' ')])
+  } else {
+    const page = +(Q.get('page') || 0), per = 12
+    const list = Q.get('stand') ? pets.filter(p => p.stand) : pets
+    for (const e of list.slice(page * per, page * per + per)) {
+      const d = det[e.id] || {}
+      const st = (e.stand && e.stand.idle != null) ? e.stand : d
+      const ch = await load(e)
+      cell(e.name, (st.name || '') + ' · ' + e.id.split('/').pop(), [player(ch, e.anims.idle ?? 0), st.idle != null ? player(ch, st.idle) : null, st.summon != null ? player(ch, st.summon) : null, st.rush != null ? player(ch, st.rush) : null],
+        ['body', 'idle ' + st.idle, 'sum ' + st.summon, 'rush ' + st.rush])
+    }
+  }
+  setInterval(() => loop(performance.now()), 33) // timers keep running in a background tab; rAF doesn't
+})()
+</script></body></html>

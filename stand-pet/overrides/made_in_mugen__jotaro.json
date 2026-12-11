@@ -1,0 +1,16 @@
+{
+  "name": "Jotaro Kujo",
+  "stand": {
+    "name": "Star Platinum",
+    "summon": 11010,
+    "idle": 10000,
+    "rush": 11060,
+    "offsetX": -38,
+    "offsetY": -6
+  },
+  "voices": {
+    "rush": [[1100, 0]],
+    "summon": [[3000, 0]],
+    "timestop": [[3200, 0], [3200, 1]]
+  }
+}
