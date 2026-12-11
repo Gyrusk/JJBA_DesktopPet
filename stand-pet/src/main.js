@@ -1,133 +1,91 @@
 // Stand Pet — main process.
-// One transparent, always-on-top, click-through layer covers the work area. Clicks only land when the
-// cursor is over a visible pixel of a character (the renderer decides). Abilities capture the screen
-// and play their effect on top of it.
-const { app, BrowserWindow, Tray, Menu, ipcMain, screen, globalShortcut, powerMonitor, nativeImage, protocol, net, desktopCapturer, shell } = require('electron')
+// One transparent, always-on-top, never-focused layer covers the desktop. It ignores the mouse except
+// over a character's visible pixels (the renderer decides), so the rest of your screen works as usual.
+// Menus are native Windows menus; the character manager is an ordinary window you open from the tray.
+const { app, BrowserWindow, Tray, Menu, ipcMain, screen, powerMonitor, nativeImage, protocol, net, shell } = require('electron')
 const path = require('path')
 const fs = require('fs')
 const { pathToFileURL } = require('url')
-const { execFile } = require('child_process')
+const { createStore, MAX_CHARACTERS } = require('./main/settings')
+const { startWatcher } = require('./main/watcher')
+const { loadPacks } = require('./main/packs')
 
-const { spawn } = require('child_process')
 const ROOT = path.resolve(__dirname, '..')
 // Installed: the bundled library sits next to the app (resources/library). From source: the full extracted library.
 const LIB = app.isPackaged ? path.join(process.resourcesPath, 'library') : path.resolve(ROOT, '..', 'assets', 'library')
-// files a separate process must read can't live inside app.asar
-const UNPACKED = __dirname.replace(/app\.asar(?=[\\/]|$)/, 'app.asar.unpacked')
-const PETS = JSON.parse(fs.readFileSync(path.join(ROOT, 'pets.json'), 'utf8'))
-const STAGES = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'stages.json'), 'utf8')) } catch { return [] } })()
-
-// ---------- GPU: Chromium composites the transparent layer with DirectComposition, so the pet costs the
-// desktop compositor one extra plane and never forces tearing or breaks VRR on other windows.
-// A few sprites need no discrete GPU: Windows keeps hybrid laptops on the integrated one (lower power),
-// and the frame cap drops on battery (see the renderer's pacing).
-app.commandLine.appendSwitch('enable-gpu-rasterization')
-app.commandLine.appendSwitch('enable-zero-copy')
-app.commandLine.appendSwitch('disable-renderer-backgrounding')
+const UNPACKED = __dirname.replace(/app\.asar(?=[\\/]|$)/, 'app.asar.unpacked') // files another process reads can't live in app.asar
+const PACKS = path.join(app.getPath('userData'), 'packs')
+const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')) } catch { return d } }
+const BASE_PETS = readJson(path.join(ROOT, 'pets.json'), [])
+const BASE_LORE = readJson(path.join(ROOT, 'data', 'lore.json'), { characters: {}, relations: [], groups: {}, bonds: {} })
+const ABILITIES = readJson(path.join(ROOT, 'data', 'abilities.json'), { rules: [] })
+const packs = loadPacks(PACKS, BASE_LORE)
+const LORE = packs.lore
+// a few alternate builds carry their file name as their name ("jonathan_asb"): show the real name instead
+const loreName = new Map(Object.values(LORE.characters).flatMap((c) => c.ids.map((id) => [id, c.name])))
+const PETS = [...BASE_PETS, ...packs.pets].map((p) => (/^[a-z0-9_ ]+$/.test(p.name) && loreName.has(p.id) ? { ...p, name: `${loreName.get(p.id)} (alt)` } : p))
 const APP_ICON = app.isPackaged ? process.execPath : path.join(ROOT, 'build', 'icon.ico')
 app.setAppUserModelId('StandPet')
-const SETTINGS_FILE = () => path.join(app.getPath('userData'), 'settings.json')
 
-const DEFAULTS = {
-  petId: 'made_in_mugen/jotaro',
-  party: [],
-  scale: 2,
-  volume: 0.7,
-  muted: false,
-  wander: true,
-  typingRush: true,
-  idleTaunts: true,
-  encounters: true,
-  rushKeysPerSec: 7,
-  arrowPulls: 0,
-  seen: [],
-  physics: true,
-  windowPlatforms: true,
-  hideInFullscreen: true,
-  fpsCap: 'auto', // auto = display refresh on AC, 60 on battery; or 30 / 60 / 'max'
-  backdrop: null, // stage image shown behind the panel hero
-}
+// Chromium composites the transparent layer with DirectComposition: one extra plane for the desktop
+// compositor, no forced repaints of other windows and no effect on games' VRR.
+app.commandLine.appendSwitch('enable-gpu-rasterization')
+app.commandLine.appendSwitch('disable-renderer-backgrounding')
 
-let settings = { ...DEFAULTS }
-// PET_VIDEO=<recorder.js>: render a video with the real engine; never touches the user's settings
-const VIDEO = process.env.PET_VIDEO
-if (!VIDEO) try { settings = { ...DEFAULTS, ...JSON.parse(fs.readFileSync(SETTINGS_FILE(), 'utf8')) } } catch {}
-const saveSettings = () => VIDEO || fs.writeFileSync(SETTINGS_FILE(), JSON.stringify(settings, null, 1))
-
-let pet, panel, tray
+const TEST = !!process.env.PET_SNAPSHOT
+const store = createStore(process.env.PET_SETTINGS || path.join(app.getPath('userData'), 'settings.json'), PETS, { readOnly: !!process.env.PET_READONLY })
+let settings = store.get()
+let pet = null, manager = null, tray = null, watcher = null, fullscreen = false, stats = {}
 
 protocol.registerSchemesAsPrivileged([{ scheme: 'lib', privileges: { standard: true, supportFetchAPI: true, stream: true, corsEnabled: true } }])
 
-// The pet layer spans every monitor when they share one scale factor; with mixed DPI a single
-// transparent window can't be pixel-exact on both, so it stays on the primary display.
-function layerBounds() {
+// ---------------------------------------------------------------- the layer
+// It spans every monitor when they share one scale factor; with mixed DPI a single transparent window
+// can't be pixel-exact on both, so it stays on the primary display.
+let layer = null
+function geometry() {
   const ds = screen.getAllDisplays()
   const same = ds.every((d) => d.scaleFactor === ds[0].scaleFactor)
   const use = same ? ds : [screen.getPrimaryDisplay()]
   const x = Math.min(...use.map((d) => d.bounds.x)), y = Math.min(...use.map((d) => d.bounds.y))
   const r = Math.max(...use.map((d) => d.bounds.x + d.bounds.width)), b = Math.max(...use.map((d) => d.bounds.y + d.bounds.height))
-  return { bounds: { x, y, width: r - x, height: b - y }, displays: use }
-}
-let layer = null
-function geometry() {
-  layer = layerBounds()
+  layer = { bounds: { x, y, width: r - x, height: b - y }, displays: use }
   const o = layer.bounds
   return {
     bounds: o,
-    floors: layer.displays.map((d) => ({ x1: d.workArea.x - o.x, x2: d.workArea.x + d.workArea.width - o.x, y: d.workArea.y + d.workArea.height - o.y, top: d.workArea.y - o.y })),
-    hz: Math.max(...layer.displays.map((d) => d.displayFrequency || 60)),
+    floors: use.map((d) => ({ x1: d.workArea.x - o.x, x2: d.workArea.x + d.workArea.width - o.x, y: d.workArea.y + d.workArea.height - o.y, top: d.workArea.y - o.y })),
+    hz: Math.max(...use.map((d) => d.displayFrequency || 60)),
+    mixedDpi: !same,
   }
 }
-
-function createPet() {
+function createLayer() {
   const g = geometry()
   pet = new BrowserWindow({
     ...g.bounds,
-    transparent: true, frame: false, resizable: false, movable: false, hasShadow: false,
+    transparent: true, frame: false, resizable: false, movable: false, hasShadow: false, thickFrame: false,
     skipTaskbar: true, focusable: false, alwaysOnTop: true, show: false, enableLargerThanScreen: true,
-    webPreferences: { preload: path.join(__dirname, 'preload.js'), backgroundThrottling: false },
+    webPreferences: { preload: path.join(__dirname, 'preload.js'), backgroundThrottling: false, spellcheck: false },
   })
   pet.setAlwaysOnTop(true, 'screen-saver')
   pet.setIgnoreMouseEvents(true, { forward: true })
   pet.loadFile(path.join(__dirname, 'pet.html'))
-  pet.once('ready-to-show', () => pet.showInactive())
-  const relayout = () => {
-    const g = geometry()
-    pet.setBounds(g.bounds)
-    send('geometry', g)
-  }
+  pet.once('ready-to-show', () => { if (!settings.hidden) pet.showInactive() })
+  const relayout = () => { const g = geometry(); pet.setBounds(g.bounds); send('geometry', g) }
   for (const ev of ['display-metrics-changed', 'display-added', 'display-removed']) screen.on(ev, relayout)
 }
-
-// ---------- window tops become platforms; fullscreen apps hide the layer ----------
-let watcher = null, fullscreen = false
-function startWindowWatch() {
-  const script = path.join(UNPACKED, 'native', 'windows.ps1')
-  watcher = spawn('powershell.exe', ['-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-File', script], {
-    env: { ...process.env, STANDPET_PID: String(process.pid) }, windowsHide: true, stdio: ['ignore', 'pipe', 'pipe'],
-  })
-  let buf = ''
-  watcher.stdout.on('data', (d) => {
-    buf += d
-    let nl
-    while ((nl = buf.indexOf('\n')) >= 0) {
-      const line = buf.slice(0, nl).trim(); buf = buf.slice(nl + 1)
-      if (line) try { onWindows(JSON.parse(line)) } catch {}
-    }
-  })
-  watcher.stderr.on('data', (d) => console.warn('[windows]', String(d).trim()))
-  watcher.on('exit', () => { watcher = null })
-  app.on('will-quit', () => watcher && watcher.kill())
+function showLayer() {
+  if (!pet || pet.isDestroyed()) return
+  const visible = !settings.hidden && !(settings.hideInFullscreen && fullscreen)
+  if (visible && !pet.isVisible()) pet.showInactive()
+  if (!visible && pet.isVisible()) pet.hide()
+  send('paused', !visible)
 }
+
+// ---------------------------------------------------------------- other windows: platforms + fullscreen
 function onWindows({ w, fs: fsNow }) {
   if (!pet || pet.isDestroyed() || !layer) return
-  if (settings.hideInFullscreen && fsNow !== fullscreen) {
-    fullscreen = fsNow
-    if (fullscreen) pet.hide(); else pet.showInactive()
-    send('paused', fullscreen)
-  }
+  if (fsNow !== fullscreen) { fullscreen = fsNow; showLayer() }
   const o = layer.bounds
-  // physical → DIP per monitor, then into layer coordinates; z-order is preserved (top first)
   const rects = w.map(([id, l, t, r, b]) => {
     const d = screen.screenToDipRect(null, { x: l, y: t, width: r - l, height: b - t })
     return { id, l: d.x - o.x, t: d.y - o.y, r: d.x + d.width - o.x, b: d.y + d.height - o.y }
@@ -135,7 +93,7 @@ function onWindows({ w, fs: fsNow }) {
   // the visible part of each window's top edge, after cutting away whatever lies above it
   const plats = []
   rects.forEach((win, k) => {
-    if (win.t < 90) return // maximized or hugging the top: no room to stand
+    if (win.t < 90) return // maximised or hugging the top: no room to stand
     let segs = [[win.l + 8, win.r - 8]]
     for (let j = 0; j < k; j++) {
       const a = rects[j]
@@ -143,192 +101,239 @@ function onWindows({ w, fs: fsNow }) {
     }
     for (const [x1, x2] of segs) if (x2 - x1 >= 70) plats.push({ id: win.id, x1, x2, y: win.t })
   })
+  lastPlatforms = plats
   send('platforms', plats)
 }
+let lastPlatforms = []
 
-function openPanel(tab) {
-  if (panel && !panel.isDestroyed()) {
-    panel.show(); panel.focus()
-    if (tab) panel.webContents.send('tab', tab)
-    return
-  }
-  panel = new BrowserWindow({
-    width: 1120, height: 740, minWidth: 900, minHeight: 600, frame: false, backgroundColor: '#f4efe4',
-    title: 'Stand Pet', icon: APP_ICON, show: false,
-    webPreferences: { preload: path.join(__dirname, 'preload.js') },
-  })
-  panel.loadFile(path.join(__dirname, 'panel.html'), tab ? { query: { tab } } : undefined)
-  panel.once('ready-to-show', () => panel.show())
+// ---------------------------------------------------------------- settings
+function send(ch, ...args) { for (const w of [pet, manager]) if (w && !w.isDestroyed()) w.webContents.send(ch, ...args) }
+function update(patch) {
+  const before = settings
+  settings = store.update(patch)
+  send('settings', settings)
+  if (before.hidden !== settings.hidden || before.hideInFullscreen !== settings.hideInFullscreen) showLayer()
+  if (before.typingReactions !== settings.typingReactions) typingHook(settings.typingReactions)
+  buildTray()
+}
+function addCharacter(id, extra) {
+  const uid = store.addCharacter(id, extra)
+  if (uid) { settings = store.get(); send('settings', settings); buildTray() }
+  return uid
+}
+function addRandom() {
+  const have = new Set(settings.roster.map((r) => r.id))
+  const pool = PETS.filter((p) => !have.has(p.id))
+  if (pool.length) addCharacter(pool[Math.floor(Math.random() * pool.length)].id)
+}
+const PRESETS = [
+  { name: 'Stardust Crusaders', ids: ['made_in_mugen/jotaro', 'made_in_mugen/old_joseph', 'made_in_mugen/avdol', 'made_in_mugen/kakyoin', 'made_in_mugen/polnareff', 'made_in_mugen/iggy'] },
+  { name: 'Team Bucciarati (Passione)', ids: ['made_in_mugen/giorno', 'made_in_mugen/bruno', 'made_in_mugen/abbacchio', 'made_in_mugen/mista', 'made_in_mugen/narancia', 'made_in_mugen/fugo'] },
+  { name: 'Diamond is Unbreakable', ids: ['made_in_mugen/josuke', 'made_in_mugen/okuyasu', 'made_in_mugen/koichi', 'made_in_mugen/rohan', 'made_in_mugen/jotaro_p4', 'made_in_mugen/kira'] },
+  { name: 'Joestar Family', ids: ['made_in_mugen/jonathan_(asb)', 'made_in_mugen/joseph', 'made_in_mugen/jotaro', 'made_in_mugen/josuke', 'made_in_mugen/giorno', 'made_in_mugen/jolyne'] },
+  { name: 'Villains', ids: ['made_in_mugen/dio', 'made_in_mugen/kira', 'made_in_mugen/diavolo', 'made_in_mugen/pucci', 'made_in_mugen/kars', 'made_in_mugen/funny_valentine'] },
+  { name: "DIO's Mansion", ids: ['made_in_mugen/dio', 'made_in_mugen/vanilla_ice', 'made_in_mugen/enya', 'made_in_mugen/hol_horse', 'made_in_mugen/pet_shop', 'made_in_mugen/nukesaku'] },
+].map((g) => ({ ...g, ids: g.ids.filter((id) => PETS.some((p) => p.id === id)) }))
+function spawnGroup(ids, replace = true) {
+  const keep = replace ? [] : settings.roster
+  const roster = [...keep]
+  for (const id of ids) if (roster.length < MAX_CHARACTERS) roster.push({ id })
+  update({ roster })
 }
 
+// ---------------------------------------------------------------- tray
 function trayIcon() {
-  const p = PETS.find((x) => x.id === settings.petId)
-  const f = p && p.icon ? path.join(LIB, p.icon) : null
-  const img = f && fs.existsSync(f) ? nativeImage.createFromPath(f) : nativeImage.createEmpty()
+  const first = settings.roster[0] && PETS.find((x) => x.id === settings.roster[0].id)
+  const f = first && first.icon ? path.join(LIB, first.icon) : null
+  let img = f && fs.existsSync(f) ? nativeImage.createFromPath(f) : nativeImage.createEmpty()
+  if (img.isEmpty() && fs.existsSync(path.join(ROOT, 'build', 'icon.ico'))) img = nativeImage.createFromPath(path.join(ROOT, 'build', 'icon.ico'))
   return img.isEmpty() ? img : img.resize({ width: 32, height: 32, quality: 'best' })
 }
-
 function buildTray() {
-  if (!tray) { tray = new Tray(trayIcon()); tray.on('click', () => openPanel()) }
-  else tray.setImage(trayIcon())
-  const p = PETS.find((x) => x.id === settings.petId)
-  const stand = p && (p.stand ? p.stand.name : p.standName)
-  tray.setToolTip(`Stand Pet — ${p ? p.name : ''}${stand ? ' 「' + stand + '」' : ''}`)
+  if (TEST && !process.env.PET_TRAY) return
+  if (!tray) { tray = new Tray(trayIcon()); tray.on('click', () => openManager()) } else tray.setImage(trayIcon())
+  const n = settings.roster.length
+  tray.setToolTip(`Stand Pet — ${n} on the desktop${settings.paused ? ' (paused)' : ''}`)
+  const favs = settings.favourites.map((id) => PETS.find((p) => p.id === id)).filter(Boolean)
+  const full = n >= MAX_CHARACTERS
   tray.setContextMenu(Menu.buildFromTemplate([
-    { label: p ? p.name : 'Stand Pet', enabled: false },
+    { label: 'Add Character', submenu: [
+      { label: 'Random character', enabled: !full, click: addRandom },
+      { label: 'Choose…', click: () => openManager('cast') },
+      ...(favs.length ? [{ type: 'separator' }, ...favs.map((p) => ({ label: p.name, enabled: !full, click: () => addCharacter(p.id) }))] : []),
+      { type: 'separator' },
+      ...PRESETS.concat(settings.groups).map((g) => ({ label: `Group: ${g.name}`, click: () => spawnGroup(g.ids) })),
+    ] },
+    { label: 'Manage Characters…', click: () => openManager('desk') },
     { type: 'separator' },
-    { label: p && p.stand ? `Summon ${p.stand.name}\tCtrl+Alt+S` : 'Signature move\tCtrl+Alt+S', click: () => send('cmd', 'stand') },
-    { label: 'Rush\tCtrl+Alt+O', click: () => send('cmd', 'rush') },
-    { label: 'Stand ability\tCtrl+Alt+Z', click: () => send('cmd', 'ability') },
-    { label: 'Pick a fight\tCtrl+Alt+F', click: () => send('cmd', 'fight') },
-    { label: 'Pierce with the Arrow\tCtrl+Alt+A', click: () => openPanel('arrow') },
-    { type: 'separator' },
+    { label: settings.hidden ? 'Show All' : 'Hide All', click: () => update({ hidden: !settings.hidden }) },
+    { label: settings.paused ? 'Resume' : 'Pause', click: () => update({ paused: !settings.paused }) },
+    { label: 'Peaceful Mode', type: 'checkbox', checked: settings.combat === 'peaceful', click: (i) => update({ combat: i.checked ? 'peaceful' : 'ambient' }) },
+    { label: 'Do Not Disturb', type: 'checkbox', checked: settings.dnd, click: (i) => update({ dnd: i.checked }) },
     { label: 'Mute', type: 'checkbox', checked: settings.muted, click: (i) => update({ muted: i.checked }) },
-    { label: 'Wander', type: 'checkbox', checked: settings.wander, click: (i) => update({ wander: i.checked }) },
-    { label: 'Open Stand Pet…\tCtrl+Alt+P', click: () => openPanel() },
+    { label: 'Group Photo', enabled: n > 0, click: () => send('cmd', 'photo') },
     { type: 'separator' },
-    { label: 'Quit', click: () => app.quit() },
+    { label: 'Settings…', click: () => openManager('settings') },
+    { label: 'Exit', click: () => app.quit() },
   ]))
 }
 
-function send(ch, ...args) {
-  for (const w of [pet, panel]) if (w && !w.isDestroyed()) w.webContents.send(ch, ...args)
+// ---------------------------------------------------------------- per-character context menu (native)
+function showCharacterMenu(info) {
+  const r = settings.roster.find((x) => x.uid === info.uid)
+  if (!r || !pet) return
+  const cmd = (c, a, b) => () => send('cmd', c, info.uid, a, b)
+  const patch = (p) => () => { store.patchCharacter(info.uid, p); settings = store.get(); send('settings', settings) }
+  const can = info.can
+  const actions = [
+    can.sit && { label: 'Sit', click: cmd('perform', 'sit') },
+    can.sleep && { label: 'Sleep', click: cmd('perform', 'sleep') },
+    (can.win || can.taunt) && { label: 'Pose', click: cmd('perform', 'pose') },
+    can.taunt && { label: 'Taunt', click: cmd('perform', 'taunt') },
+    { label: 'Walk', click: cmd('perform', 'walk') },
+    can.signature && { label: 'Signature Move', click: cmd('perform', 'signature') },
+  ].filter(Boolean)
+  const others = info.others
+  const fav = settings.favourites.includes(r.id)
+  const sizes = [[null, 'Default'], [1, 'Small'], [1.5, 'Medium'], [2, 'Normal'], [2.5, 'Large'], [3, 'Huge']]
+  const tpl = [
+    { label: info.stand ? `${info.name} — ${info.stand}` : info.name, enabled: false },
+    { type: 'separator' },
+    { label: 'Interact', click: cmd('interact') },
+    can.stand ? { label: info.standOut ? 'Dismiss Stand' : 'Summon Stand', click: cmd('stand') } : null,
+    info.ability ? { label: `Use Ability: ${info.ability}${info.abilityReady ? '' : ' (resting)'}`, enabled: info.abilityReady, click: cmd('ability') } : null,
+    { label: 'Perform Action', submenu: actions },
+    { label: 'Behaviour', submenu: [
+      { label: 'Autonomous', type: 'radio', checked: r.mode === 'auto', click: patch({ mode: 'auto', follow: null }) },
+      { label: 'Stay Here', type: 'radio', checked: r.mode === 'stay', click: patch({ mode: 'stay', follow: null }) },
+      { label: 'Follow Cursor', type: 'radio', checked: r.mode === 'cursor', click: patch({ mode: 'cursor', follow: null }) },
+      { label: 'Follow Character', enabled: others.length > 0, submenu: others.length ? others.map((o) => ({ label: o.name, type: 'radio', checked: r.mode === 'follow' && r.follow === o.uid, click: patch({ mode: 'follow', follow: o.uid }) })) : [{ label: 'Nobody else is here', enabled: false }] },
+      { label: 'Passive', type: 'radio', checked: r.mode === 'passive', click: patch({ mode: 'passive', follow: null }) },
+    ] },
+    others.length ? { label: 'Interact With…', submenu: others.map((o) => ({ label: `${o.name} — ${o.bond}`, submenu: [
+      { label: 'Go and chat', click: cmd('with', o.uid, 'chat') },
+      settings.combat !== 'peaceful' ? { label: o.warmth > 0.2 ? 'Friendly spar' : 'Spar', click: cmd('with', o.uid, 'spar') } : null,
+      info.ability && info.abilityReady ? { label: `Use ${info.ability} on them`, click: cmd('with', o.uid, 'ability') } : null,
+    ].filter(Boolean) })) } : null,
+    { label: 'Character Settings', submenu: [
+      { label: 'Size', submenu: sizes.map(([v, l]) => ({ label: l, type: 'radio', checked: r.scale === v, click: patch({ scale: v }) })) },
+      { label: 'Volume', submenu: [[1, '100%'], [0.6, '60%'], [0.3, '30%']].map(([v, l]) => ({ label: l, type: 'radio', checked: !r.muted && Math.abs(r.volume - v) < 0.01, click: patch({ volume: v, muted: false }) })).concat([{ label: 'Muted', type: 'radio', checked: r.muted, click: patch({ muted: true }) }]) },
+      { label: 'Favourite', type: 'checkbox', checked: fav, click: () => update({ favourites: fav ? settings.favourites.filter((x) => x !== r.id) : [...settings.favourites, r.id] }) },
+      { label: 'Open in Manager…', click: () => openManager('desk') },
+    ] },
+    { type: 'separator' },
+    { label: 'Remove', click: () => { store.removeCharacter(info.uid); settings = store.get(); send('settings', settings); buildTray() } },
+  ].filter(Boolean)
+  const menu = Menu.buildFromTemplate(tpl)
+  menu.popup(info.at ? { window: pet, x: info.at.x, y: info.at.y } : { window: pet })
+  lastMenu = menu
 }
+let lastMenu = null
 
-function update(patch) {
-  if (patch.party) patch.party = [...new Set(patch.party)].filter((id) => id !== (patch.petId || settings.petId)).slice(0, 3)
-  if (patch.petId && !settings.seen.includes(patch.petId)) patch.seen = [...settings.seen, patch.petId]
-  settings = { ...settings, ...patch }
-  if (settings.party.includes(settings.petId)) settings.party = settings.party.filter((id) => id !== settings.petId)
-  saveSettings()
-  send('settings', settings)
-  buildTray()
-}
-
-// ---------- typing speed (global keyboard hook) ----------
-function startTypingHook() {
-  let uIOhook
-  try { ({ uIOhook } = require('uiohook-napi')) } catch (e) { console.warn('keyboard hook unavailable:', e.message); return }
-  const stamps = []
-  let lastRush = 0
-  uIOhook.on('keydown', () => {
-    const now = Date.now()
-    stamps.push(now)
-    while (stamps.length && now - stamps[0] > 2000) stamps.shift()
-    const rate = stamps.length / 2
-    send('typing', rate)
-    if (settings.typingRush && rate >= settings.rushKeysPerSec && now - lastRush > 6000) {
-      lastRush = now
-      send('cmd', 'rush')
-    }
+// ---------------------------------------------------------------- manager window
+function openManager(tab) {
+  if (manager && !manager.isDestroyed()) {
+    if (manager.isMinimized()) manager.restore()
+    manager.show(); manager.focus()
+    if (tab) manager.webContents.send('tab', tab)
+    return
+  }
+  manager = new BrowserWindow({
+    width: 980, height: 680, minWidth: 760, minHeight: 520, backgroundColor: '#f7f5f0',
+    title: 'Stand Pet', icon: APP_ICON, show: false, autoHideMenuBar: true,
+    webPreferences: { preload: path.join(__dirname, 'preload.js'), spellcheck: false },
   })
-  uIOhook.start()
-  app.on('will-quit', () => uIOhook.stop())
+  manager.setMenu(null)
+  manager.loadFile(path.join(__dirname, 'manager.html'), tab ? { query: { tab } } : undefined)
+  manager.once('ready-to-show', () => manager.show())
+  manager.on('closed', () => { manager = null })
 }
 
-// ---------- user idle → taunt / welcome back ----------
+// ---------------------------------------------------------------- you, at the computer
 function startIdleWatch() {
-  let tauntedThisIdle = false
+  let away = false
   setInterval(() => {
     const idle = powerMonitor.getSystemIdleTime()
-    if (idle < 5) {
-      if (tauntedThisIdle) send('cmd', 'welcome')
-      tauntedThisIdle = false
-    } else if (settings.idleTaunts && idle > 90 && !tauntedThisIdle) {
-      tauntedThisIdle = true
-      send('cmd', 'taunt')
-    }
-  }, 2000)
+    const now = idle > 180
+    if (now !== away) { away = now; send('away', away) }
+  }, 5000)
+}
+let hook = null
+function typingHook(on) {
+  if (on && !hook) {
+    try {
+      const { uIOhook } = require('uiohook-napi')
+      const stamps = []
+      uIOhook.on('keydown', () => { const t = Date.now(); stamps.push(t); while (stamps.length && t - stamps[0] > 2000) stamps.shift(); if (stamps.length % 6 === 0) send('typing', stamps.length / 2) })
+      uIOhook.start(); hook = uIOhook
+    } catch (e) { console.warn('keyboard hook unavailable:', e.message) }
+  } else if (!on && hook) { try { hook.stop() } catch {} hook = null }
 }
 
-// ---------- wallpaper (Windows) ----------
-function setWallpaper(rel) {
-  const src = path.resolve(LIB, rel)
-  if (!src.startsWith(LIB) || !fs.existsSync(src)) return Promise.resolve(false)
-  const dst = path.join(app.getPath('userData'), 'wallpaper' + path.extname(src))
-  fs.copyFileSync(src, dst)
-  // the path travels as an environment variable, never inside the command text
-  const ps = `Add-Type -TypeDefinition 'using System.Runtime.InteropServices; public class W { [DllImport("user32.dll", CharSet=CharSet.Unicode)] public static extern int SystemParametersInfo(int a, int b, string c, int d); }'; ` +
-    `Set-ItemProperty -Path 'HKCU:\\Control Panel\\Desktop' -Name WallpaperStyle -Value 10; Set-ItemProperty -Path 'HKCU:\\Control Panel\\Desktop' -Name TileWallpaper -Value 0; ` +
-    `[W]::SystemParametersInfo(20, 0, $env:SP_WALL, 3) | Out-Null`
-  return new Promise((res) => execFile('powershell.exe', ['-NoProfile', '-NonInteractive', '-Command', ps], { env: { ...process.env, SP_WALL: dst }, windowsHide: true }, (err) => res(!err)))
-}
-
-ipcMain.handle('init', () => ({ settings, pets: PETS, stages: STAGES, geometry: geometry(), battery: powerMonitor.isOnBatteryPower(), gpu: app.getGPUFeatureStatus() }))
+// ---------------------------------------------------------------- IPC
+ipcMain.handle('init', () => ({ settings, pets: PETS, lore: LORE, abilities: ABILITIES, geometry: geometry(), platforms: lastPlatforms, battery: powerMonitor.isOnBatteryPower(), presets: PRESETS, max: MAX_CHARACTERS, packs: packs.list }))
 ipcMain.on('update', (_, patch) => update(patch))
 ipcMain.on('mouse-over-pet', (_, over) => pet && !pet.isDestroyed() && pet.setIgnoreMouseEvents(!over, { forward: true }))
-ipcMain.on('open-panel', (_, tab) => openPanel(tab))
-ipcMain.on('panel', (_, action) => {
-  if (!panel || panel.isDestroyed()) return
-  if (action === 'close') panel.close()
-  if (action === 'minimize') panel.minimize()
-})
-ipcMain.on('pet-cmd', (_, c, arg) => send('cmd', c, arg))
-// One frozen picture of every monitor in the layer, for time stop / erase / rewind effects.
-// Half resolution is plenty under the effect filters and keeps the round-trip fast.
-ipcMain.handle('capture', async () => {
-  if (!layer) return []
-  const ds = layer.displays
-  const W = Math.max(...ds.map((d) => d.bounds.width)), H = Math.max(...ds.map((d) => d.bounds.height))
-  // keep the pets themselves out of the frozen picture (WDA_EXCLUDEFROMCAPTURE), only for this one grab,
-  // so normal screenshots and recordings still show them
-  pet.setContentProtection(true)
-  let sources
-  try {
-    await new Promise((r) => setTimeout(r, 40))
-    sources = await desktopCapturer.getSources({ types: ['screen'], thumbnailSize: { width: Math.round(W * 0.6), height: Math.round(H * 0.6) } })
-  } finally { pet.setContentProtection(false) }
-  const o = layer.bounds
-  return ds.map((d, k) => {
-    const s = sources.find((x) => x.display_id === String(d.id)) || sources[k]
-    return s ? { x: d.bounds.x - o.x, y: d.bounds.y - o.y, w: d.bounds.width, h: d.bounds.height, jpg: s.thumbnail.toJPEG(82) } : null
-  }).filter(Boolean)
-})
-ipcMain.handle('set-wallpaper', (_, rel) => setWallpaper(rel))
+ipcMain.on('menu', (_, info) => showCharacterMenu(info))
+ipcMain.on('pet-cmd', (_, c, ...a) => send('cmd', c, ...a))
+ipcMain.on('positions', (_, pos) => { store.update({ roster: settings.roster.map((r) => (pos[r.uid] ? { ...r, pos: pos[r.uid] } : r)) }); settings = store.get() })
+ipcMain.on('stats', (_, s) => { stats = { ...s, watcher: watcher && watcher.kind }; if (manager && !manager.isDestroyed()) manager.webContents.send('stats', stats) })
+ipcMain.on('open-manager', (_, tab) => openManager(tab))
+ipcMain.on('window', (_, action) => { if (!manager || manager.isDestroyed()) return; if (action === 'close') manager.close(); if (action === 'minimize') manager.minimize() })
+ipcMain.handle('roster', (_, op, a, b) => rosterOp(op, a, b))
+function rosterOp(op, a, b) {
+  if (op === 'add') return addCharacter(a, b)
+  if (op === 'random') return addRandom()
+  if (op === 'remove') { store.removeCharacter(a); settings = store.get(); send('settings', settings); buildTray() }
+  if (op === 'patch') { store.patchCharacter(a, b); settings = store.get(); send('settings', settings) }
+  if (op === 'clear') update({ roster: [] })
+  if (op === 'group') spawnGroup(a, b !== false)
+  if (op === 'save-group') update({ groups: [...settings.groups.filter((g) => g.name !== a), { name: a, ids: settings.roster.map((r) => r.id) }] })
+  if (op === 'delete-group') update({ groups: settings.groups.filter((g) => g.name !== a) })
+  return true
+}
 ipcMain.handle('shortcut', () => {
   const lnk = path.join(app.getPath('desktop'), 'Stand Pet.lnk')
-  return shell.writeShortcutLink(lnk, { target: process.execPath, args: app.isPackaged ? '' : `"${ROOT}"`, cwd: app.isPackaged ? path.dirname(process.execPath) : ROOT, description: 'Stand Pet — your Stand lives on the desktop', icon: APP_ICON, iconIndex: 0, appUserModelId: 'StandPet' })
+  return shell.writeShortcutLink(lnk, { target: process.execPath, args: app.isPackaged ? '' : `"${ROOT}"`, cwd: app.isPackaged ? path.dirname(process.execPath) : ROOT, description: 'Stand Pet — JoJo characters living on your desktop', icon: APP_ICON, iconIndex: 0, appUserModelId: 'StandPet' })
 })
+ipcMain.handle('open-packs', () => { fs.mkdirSync(PACKS, { recursive: true }); return shell.openPath(PACKS) })
 
+// ---------------------------------------------------------------- boot
 app.whenReady().then(() => {
   const TYPES = { '.png': 'image/png', '.wav': 'audio/wav', '.json': 'application/json', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.mp3': 'audio/mpeg', '.ogg': 'audio/ogg' }
   protocol.handle('lib', async (req) => {
     const rel = decodeURIComponent(new URL(req.url).pathname).replace(/^\/+/, '')
-    const file = path.resolve(LIB, rel)
-    if (!file.startsWith(LIB + path.sep)) return new Response('forbidden', { status: 403 })
+    // custom packs live under the user's app-data folder: lib://a/@packs/<pack>/...
+    const root = rel.startsWith('@packs/') ? PACKS : LIB
+    const file = path.resolve(root, rel.startsWith('@packs/') ? rel.slice(7) : rel)
+    if (!file.startsWith(root + path.sep)) return new Response('forbidden', { status: 403 })
     let r
     try { r = await net.fetch(pathToFileURL(file).toString()) } catch {
-      if (process.env.PET_SNAPSHOT) console.log('[lib] missing', rel)
+      if (TEST) console.log('[lib] missing', rel)
       return new Response('not found', { status: 404, headers: { 'access-control-allow-origin': '*' } })
     }
     return new Response(r.body, { status: r.status, headers: { 'content-type': TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream', 'access-control-allow-origin': '*', 'cache-control': 'max-age=31536000, immutable' } })
   })
-  if (VIDEO) return require(path.resolve(ROOT, VIDEO))({ PETS, STAGES, LIB, ROOT, src: __dirname, update, setPanel: (w) => { panel = w }, setPet: (w) => { pet = w } })
   // Stand Pet never starts itself: clear a start-with-Windows entry an older version may have left behind
   try { app.setLoginItemSettings(app.isPackaged ? { openAtLogin: false } : { openAtLogin: false, path: process.execPath, args: [ROOT] }) } catch {}
-  createPet()
+  createLayer()
   buildTray()
-  startTypingHook()
   startIdleWatch()
-  startWindowWatch()
+  if (settings.typingReactions) typingHook(true)
+  if (!process.env.PET_NO_WATCH) watcher = startWatcher(path.join(UNPACKED, 'native'), onWindows)
   powerMonitor.on('on-battery', () => send('battery', true))
   powerMonitor.on('on-ac', () => send('battery', false))
   powerMonitor.on('lock-screen', () => send('paused', true))
-  powerMonitor.on('unlock-screen', () => send('paused', fullscreen))
-  const keys = { 'Control+Alt+S': 'stand', 'Control+Alt+O': 'rush', 'Control+Alt+Z': 'ability', 'Control+Alt+F': 'fight' }
-  for (const [k, c] of Object.entries(keys)) globalShortcut.register(k, () => send('cmd', c))
-  globalShortcut.register('Control+Alt+P', () => openPanel())
-  globalShortcut.register('Control+Alt+A', () => openPanel('arrow'))
-  if (process.env.PET_SNAPSHOT) debugRun(process.env.PET_SNAPSHOT, process.env.PET_SCRIPT || 'default')
+  powerMonitor.on('unlock-screen', () => showLayer())
+  if (TEST) debugRun(process.env.PET_SNAPSHOT)
 })
-
-app.on('window-all-closed', (e) => e.preventDefault()) // live in the tray
-app.on('will-quit', () => globalShortcut.unregisterAll())
+app.on('window-all-closed', (e) => e.preventDefault()) // lives in the tray
+app.on('will-quit', () => { store.flush(); if (watcher) watcher.stop(); typingHook(false) })
 if (!app.requestSingleInstanceLock()) app.quit()
-else app.on('second-instance', () => openPanel())
+else app.on('second-instance', () => openManager())
 
-// ---------- debug: PET_SNAPSHOT=<dir> [PET_SCRIPT=name] runs a scripted demo and saves PNGs ----------
-function debugRun(dir, script) {
+// ---------------------------------------------------------------- debug: PET_SNAPSHOT=<dir> PET_STEPS=<json | @file> runs scripted steps
+function debugRun(dir) {
   fs.mkdirSync(dir, { recursive: true })
   const shot = async (w, name) => {
     if (!w || w.isDestroyed()) return
@@ -338,16 +343,21 @@ function debugRun(dir, script) {
   }
   const log = (who) => (_e, level, msg, line, src) => { if (level >= 1 || /error|warn/i.test(msg)) console.log(`[${who}]`, msg, src ? `${path.basename(src)}:${line}` : '') }
   pet.webContents.on('console-message', log('pet'))
-  const steps = {
-    default: [[500, () => { openPanel(); panel.webContents.on('console-message', log('panel')) }], [3000, () => shot(pet, 'pet-intro')], [4500, () => shot(panel, 'panel')],
-      [5000, () => send('cmd', 'stand')], [6800, () => shot(pet, 'pet-stand')], [7200, () => send('cmd', 'rush')], [7800, () => shot(pet, 'pet-rush')], [9500, () => app.quit()]],
-  }
-  // PET_STEPS: JSON, or @file.json; a js step's code may also be @file.js
   const readArg = (v) => (typeof v === 'string' && v.startsWith('@') ? fs.readFileSync(path.resolve(ROOT, v.slice(1)), 'utf8') : v)
-  const custom = process.env.PET_STEPS ? JSON.parse(readArg(process.env.PET_STEPS)).map(([t, k, a, b]) => [t, k, k === 'js' ? readArg(a) : a, b]) : null
-  const run = custom
-    ? custom.map(([t, kind, a, b]) => [t, () => kind === 'cmd' ? send('cmd', a, b) : kind === 'shot' ? shot(a === 'panel' ? panel : pet, b) : kind === 'panel' ? (openPanel(a), panel.webContents.on('console-message', log('panel'))) : kind === 'update' ? update(a) : kind === 'tab' ? panel.webContents.send('tab', a) : kind === 'js' ? (b === 'panel' ? panel : pet).webContents.executeJavaScript(a).then((r) => r !== undefined && console.log('[js]', JSON.stringify(r)), (e) => console.log('[js error]', e.message)) : kind === 'quit' ? app.quit() : null])
-    : steps[script]
-  fs.writeFileSync(path.join(dir, 'ready.txt'), String(Date.now())) // lets an outside director sync to the step clock
-  for (const [t, fn] of run) setTimeout(fn, t)
+  const steps = JSON.parse(readArg(process.env.PET_STEPS || '[[3000,"shot","pet","pet"],[3500,"quit"]]')).map(([t, k, a, b]) => [t, k, k === 'js' || k === 'jsq' ? readArg(a) : a, b])
+  const win = (w) => (w === 'manager' ? manager : pet)
+  const run = ([, kind, a, b]) => {
+    if (kind === 'cmd') send('cmd', a, b)
+    else if (kind === 'shot') shot(win(a), b)
+    else if (kind === 'manager') { openManager(a); manager.webContents.on('console-message', log('manager')) }
+    else if (kind === 'update') update(a)
+    else if (kind === 'roster') rosterOp(...a)
+    else if (kind === 'menu') showCharacterMenu(a)
+    else if (kind === 'js') win(b).webContents.executeJavaScript(a).then((r) => r !== undefined && console.log('[js]', JSON.stringify(r)), (e) => console.log('[js error]', e.message))
+    else if (kind === 'jsq') win(b).webContents.executeJavaScript(a).then((r) => { console.log('[js]', JSON.stringify(r)); app.quit() }, (e) => { console.log('[js error]', e.message); app.quit() })
+    else if (kind === 'main') { try { const r = eval(a); if (r !== undefined) console.log('[main]', JSON.stringify(r)) } catch (e) { console.log('[main error]', e.message) } }
+    else if (kind === 'quit') app.quit()
+  }
+  fs.writeFileSync(path.join(dir, 'ready.txt'), String(Date.now())) // lets an outside script sync to the step clock
+  for (const s of steps) setTimeout(() => run(s), s[0])
 }

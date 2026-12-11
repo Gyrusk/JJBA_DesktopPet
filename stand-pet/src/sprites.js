@@ -88,6 +88,30 @@ export class Player {
   get frame() {
     return this.frames[this.i]
   }
+  /** Milliseconds until the picture changes (Infinity when it is held for good). */
+  untilChange() {
+    if (this.done || !this.frames.length) return Infinity
+    const dur = this.frames[this.i].t
+    if (dur < 0) return Infinity
+    if (this.frames.length === 1 && this.loop) return Infinity
+    return Math.max(0, (dur - this.t) * TICK_MS)
+  }
+  /** Total length of one play-through in ms (held frames count as one tick). */
+  get length() {
+    let n = 0
+    for (const f of this.frames) n += Math.max(1, f.t)
+    return n * TICK_MS
+  }
+  /** Where the current frame would be drawn, relative to the feet, without drawing it. */
+  bounds(facing, scale) {
+    const f = this.frame
+    const s = f && this.char.sprites.get(`${f.g}_${f.i}`)
+    if (!s) return null
+    const dir = facing * ((f.flip || '').toUpperCase().includes('H') ? -1 : 1)
+    const ox = f.x * scale * facing
+    const left = dir > 0 ? ox - s.ax * scale : ox - (s.w - s.ax) * scale
+    return { x: left, y: (f.y - s.ay) * scale, w: s.w * scale, h: s.h * scale }
+  }
   /** Draw with feet at (x, y). facing: 1 = right, -1 = left. Returns the drawn rect or null. */
   draw(ctx, x, y, facing, scale, alpha = 1) {
     const f = this.frame

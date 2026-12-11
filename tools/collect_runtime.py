@@ -3,8 +3,8 @@
     python -I tools/collect_runtime.py
 
 Per character: its AIR json, sprites.json, the sprites of every animation the app plays (body, Stand,
-portraits 9000_*), its voice lines and portrait/icon. Plus the shared hit sparks and hit sounds, and the
-stage backdrops. Same relative paths as assets/library, so lib:// URLs don't change.
+portraits 9000_*, and the common MUGEN actions the pets use for sitting, sleeping, turning, posing), its voice
+lines and portrait/icon. Plus the shared hit sparks and hit sounds. Same relative paths as assets/library, so lib:// URLs don't change.
 """
 import os, json, shutil
 
@@ -29,10 +29,13 @@ def sprites_for(sff, air, actions, extra_groups=(9000,)):
     for (g, i), s in by.items():
         if g in extra_groups: want(f"{sff}/{s['file']}")
 
+# MUGEN's conventional action numbers the engine falls back to (see src/engine/anims.js)
+COMMON = [0, 5, 10, 11, 12, 20, 40, 41, 44, 47, 180, 181, 190, 191, 195, 5000, 5005, 5030, 5035, 5050, 5100, 5110, 5120, 5300]
+
 def main():
     pets = json.load(open(os.path.join(APP, "pets.json"), encoding="utf-8"))
     for e in pets:
-        acts = [v for v in e["anims"].values() if v is not None]
+        acts = [v for v in e["anims"].values() if v is not None] + COMMON
         st = e.get("stand") or {}
         acts += [st[k] for k in ("idle", "summon", "walk", "rush", "special") if st.get(k) is not None]
         sprites_for(e["sff"], e["air"], acts)
@@ -41,7 +44,6 @@ def main():
             for g, i in lines: want(f"{e['snd']}/{g}_{i}.wav")
     sprites_for("made_in_mugen/data/fightfx_sff", "made_in_mugen/data/fightfx_air.json", [0, 1, 2, 3, 12, 62], ())
     for i in range(5): want(f"made_in_mugen/data/common_snd/5_{i}.wav")
-    for s in json.load(open(os.path.join(APP, "stages.json"), encoding="utf-8")): want(s["image"])
 
     if os.path.isdir(OUT): shutil.rmtree(OUT)
     size = missing = 0

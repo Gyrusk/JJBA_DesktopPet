@@ -8,7 +8,7 @@ Defaults expect the packs where they were unpacked next to this repo:
 
 Steps: decode every SFF/SND/AIR into assets/library (PNG + WAV + JSON), convert loose PCX/FNT, index the
 library, build the roster (pets.json), wire Stands for everyone (stands_auto.json), rebuild the roster
-with them, pick stage backdrops (stages.json) and draw the app icon. Pure standard library.
+with them and draw the app icon. Pure standard library.
 """
 import os, sys, subprocess, time
 
@@ -41,7 +41,6 @@ def main():
     run(sys.executable, "-I", py("build_pets.py"))
     run(sys.executable, "-I", py("assign_stands.py"))
     run(sys.executable, "-I", py("build_pets.py"))
-    run(sys.executable, "-I", py("build_stages.py"))
     run(sys.executable, "-I", py("build_icon.py"))
     print("\nReady. Now:  cd stand-pet  &&  npm install  &&  npm start")
 

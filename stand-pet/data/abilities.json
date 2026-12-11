@@ -1,0 +1,26 @@
+{
+ "_doc": "Which Stand ability each character can use. Rules are tried in order; 'match' is a case-insensitive regular expression tested against the Stand name, then the character id. Every ability only touches the pets: nothing here captures, tints or covers your real desktop. 'kind' must be one of the effects in src/engine/abilities.js; 'cooldown' is in seconds; 'label' is the menu text.",
+ "rules": [
+  { "match": "^the world|star platinum$", "kind": "timestop", "label": "Stop time", "cooldown": 60 },
+  { "match": "^king crimson", "kind": "erase", "label": "Erase time", "cooldown": 45 },
+  { "match": "sheer heart attack", "kind": "explode", "label": "Sheer Heart Attack", "cooldown": 30 },
+  { "match": "^killer queen", "kind": "explode", "label": "Detonate", "cooldown": 30 },
+  { "match": "crazy diamond", "kind": "heal", "label": "Restore", "cooldown": 20 },
+  { "match": "gold experience requiem", "kind": "zero", "label": "Return to zero", "cooldown": 60 },
+  { "match": "gold experience", "kind": "life", "label": "Give life", "cooldown": 20 },
+  { "match": "hierophant", "kind": "emerald", "label": "Emerald Splash", "cooldown": 25 },
+  { "match": "silver chariot", "kind": "slash", "label": "Sword flurry", "cooldown": 20 },
+  { "match": "made in heaven|whitesnake", "kind": "heaven", "label": "Made in Heaven", "cooldown": 60 },
+  { "match": "d4c", "kind": "swap", "label": "Dimension swap", "cooldown": 30 },
+  { "match": "echoes", "kind": "pin", "label": "Three Freeze", "cooldown": 25 },
+  { "match": "stone free", "kind": "string", "label": "String pull", "cooldown": 25 },
+  { "match": "sticky fingers", "kind": "zip", "label": "Zipper dive", "cooldown": 20 },
+  { "match": "the hand", "kind": "pull", "label": "Erase the gap", "cooldown": 25 },
+  { "match": "magician's red", "kind": "flame", "label": "Crossfire Hurricane", "cooldown": 25 },
+  { "match": "hamon|bubble launcher", "kind": "hamon", "label": "Hamon overdrive", "cooldown": 20 },
+  { "match": "heaven's door", "kind": "book", "label": "Heaven's Door", "cooldown": 30 },
+  { "match": "purple haze", "kind": "haze", "label": "Virus capsule", "cooldown": 30 },
+  { "match": "cream", "kind": "void", "label": "Void dive", "cooldown": 30 },
+  { "match": "sex pistols|emperor", "kind": "shot", "label": "Ricochet shot", "cooldown": 20 }
+ ]
+}

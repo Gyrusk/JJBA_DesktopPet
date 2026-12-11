@@ -1,0 +1,10 @@
+[
+ [100, "update", {"petId": "made_in_mugen/jotaro", "party": [], "wander": false, "encounters": false, "idleTaunts": false, "scale": 2}],
+ [3000, "js", "window.__ft = [], 'reset'", "pet"],
+ [20000, "update", {"party": ["made_in_mugen/dio", "made_in_mugen/giorno", "made_in_mugen/josuke"]}],
+ [22000, "js", "(window.__walk = setInterval(() => { for (const a of __pet.actors) if (a.state === 'idle' || a.state === 'walk') { const x = 200 + Math.random() * 1500; a.target = x; a.state = 'walk'; a.facing = Math.sign(x - a.x) || 1; a.anim('walk'); a.nextThink = 1e15 } }, 2500), 'walking')", "pet"],
+ [38000, "js", "clearInterval(window.__walk), 'stop'", "pet"],
+ [38500, "js", "JSON.stringify({ ft: window.__ft.map((t) => Math.round((performance.timeOrigin + t) * 10) / 10) })", "pet"],
+ [39000, "update", {"party": [], "wander": true, "encounters": true, "idleTaunts": true}],
+ [40000, "quit"]
+]

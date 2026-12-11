@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' lib:; img-src 'self' lib: data:; media-src lib:; connect-src lib:; style-src 'self' 'unsafe-inline'">
+<title>Stand Pet</title>
+<link rel="stylesheet" href="manager.css">
+</head>
+<body>
+<header>
+  <div class="brand">Stand Pet</div>
+  <nav role="tablist">
+    <button role="tab" data-tab="desk">On the desktop <span id="deskCount" class="count"></span></button>
+    <button role="tab" data-tab="cast">Characters</button>
+    <button role="tab" data-tab="groups">Groups</button>
+    <button role="tab" data-tab="settings">Settings</button>
+    <button role="tab" data-tab="about">About</button>
+  </nav>
+  <div class="quick">
+    <label class="chip"><input type="checkbox" id="qPause"> Paused</label>
+    <label class="chip"><input type="checkbox" id="qPeace"> Peaceful</label>
+    <label class="chip"><input type="checkbox" id="qMute"> Mute</label>
+  </div>
+</header>
+
+<main>
+  <!-- on the desktop -->
+  <section id="desk" class="tab">
+    <div class="bar">
+      <button id="addRandom">Add random</button>
+      <button id="toCast">Add character…</button>
+      <span class="grow"></span>
+      <button id="saveGroup">Save as group…</button>
+      <button id="photo">Group photo</button>
+      <button id="clearAll" class="quiet">Remove all</button>
+    </div>
+    <p id="deskEmpty" class="empty">Nobody is on your desktop. Add someone from <a href="#" data-goto="cast">Characters</a> or <a href="#" data-goto="groups">Groups</a>.</p>
+    <ul id="deskList" class="rows"></ul>
+    <p class="hint">Right-click a character on the desktop for its own menu. Drag to carry, fling to throw.</p>
+  </section>
+
+  <!-- the cast -->
+  <section id="cast" class="tab split">
+    <div class="list">
+      <div class="filters">
+        <input id="q" type="search" placeholder="Search name or Stand" aria-label="Search">
+        <select id="fPart" aria-label="Part"><option value="">All parts</option></select>
+        <select id="fStand" aria-label="Stand"><option value="">Any</option><option value="yes">Has a Stand</option><option value="no">No Stand</option></select>
+        <select id="fSide" aria-label="Type"><option value="">Everyone</option><option value="hero">Heroes</option><option value="villain">Villains</option></select>
+        <select id="fGroup" aria-label="Affiliation"><option value="">Any affiliation</option></select>
+        <label class="chip"><input type="checkbox" id="fFav"> Favourites</label>
+      </div>
+      <div id="grid" class="grid" role="listbox" aria-label="Characters"></div>
+    </div>
+    <aside id="detail" class="detail">
+      <canvas id="preview" width="300" height="260"></canvas>
+      <h2 id="dName"></h2>
+      <div id="dStand" class="sub"></div>
+      <div id="dMeta" class="meta"></div>
+      <div class="actions">
+        <button id="dAdd" class="primary">Add to desktop</button>
+        <button id="dFav" aria-pressed="false">☆ Favourite</button>
+      </div>
+      <h3>Personality</h3>
+      <div id="dTraits" class="traits"></div>
+      <h3>Notable bonds</h3>
+      <ul id="dBonds" class="bonds"></ul>
+      <div id="dAnim" class="anims"></div>
+    </aside>
+  </section>
+
+  <!-- groups -->
+  <section id="groups" class="tab">
+    <h3>Presets</h3>
+    <ul id="presetList" class="rows groups"></ul>
+    <h3>Your groups</h3>
+    <p id="noGroups" class="empty">Put a few characters on the desktop, then "Save as group…" on the first tab.</p>
+    <ul id="groupList" class="rows groups"></ul>
+  </section>
+
+  <!-- settings -->
+  <section id="settings" class="tab">
+    <div class="cols">
+      <fieldset>
+        <legend>Behaviour</legend>
+        <label>Activity <select data-k="activity"><option value="calm">Calm</option><option value="normal">Normal</option><option value="lively">Lively</option></select></label>
+        <label>Interactions <select data-k="social"><option value="rare">Rare</option><option value="normal">Normal</option><option value="often">Often</option></select></label>
+        <label>Combat <select data-k="combat"><option value="peaceful">Peaceful — never</option><option value="ambient">Ambient — rare, small spars</option><option value="active">Active — more often</option><option value="manual">Manual — only when you ask</option></select></label>
+        <label class="check"><input type="checkbox" data-k="bubbles"> Speech bubbles</label>
+        <label class="check"><input type="checkbox" data-k="idleReactions"> Doze off while you're away</label>
+        <label class="check"><input type="checkbox" data-k="schedule.enabled"> Bedtime from <input type="time" data-k="schedule.sleep"> to <input type="time" data-k="schedule.wake"></label>
+        <label class="check"><input type="checkbox" data-k="cinematic"> Cinematic moments (VS and cut-in bands)</label>
+      </fieldset>
+      <fieldset>
+        <legend>Movement</legend>
+        <label class="check"><input type="checkbox" data-k="physics"> Gravity and jumping</label>
+        <label class="check"><input type="checkbox" data-k="throwing"> Fling to throw</label>
+        <label class="check"><input type="checkbox" data-k="windowPlatforms"> Stand on top of windows</label>
+        <label>Default size <input type="range" min="1" max="4" step="0.5" data-k="scale"><output data-o="scale"></output></label>
+      </fieldset>
+      <fieldset>
+        <legend>Sound</legend>
+        <label>Volume <input type="range" min="0" max="1" step="0.05" data-k="volume"><output data-o="volume"></output></label>
+        <label class="check"><input type="checkbox" data-k="muted"> Mute everything</label>
+        <label class="check"><input type="checkbox" data-k="dnd"> Do not disturb (no sound, bubbles or spars)</label>
+      </fieldset>
+      <fieldset>
+        <legend>Performance</legend>
+        <label>Frame rate <select data-k="fpsCap"><option value="auto">Automatic</option><option value="60">60 fps at most</option><option value="30">30 fps at most</option></select></label>
+        <label>Battery saver <select data-k="batterySaver"><option value="auto">When on battery</option><option value="on">Always</option><option value="off">Never</option></select></label>
+        <label class="check"><input type="checkbox" data-k="hideInFullscreen"> Hide while a fullscreen app or game is in front</label>
+        <label class="check"><input type="checkbox" data-k="typingReactions"> React to fast typing <small>(uses a keyboard hook, off by default)</small></label>
+        <div id="perf" class="perf"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Extras</legend>
+        <button id="shortcut">Put a shortcut on the desktop</button>
+        <button id="packs">Open custom packs folder</button>
+        <div id="packList" class="hint"></div>
+        <p class="hint">Stand Pet only runs when you open it. Exit from the tray and nothing of it stays running.</p>
+      </fieldset>
+    </div>
+  </section>
+
+  <section id="about" class="tab prose">
+    <h2>Stand Pet</h2>
+    <p>JoJo characters living quietly on your desktop: on the taskbar, on top of your windows, minding their own business. Drag them around, right-click one for its menu.</p>
+    <h3>Credits</h3>
+    <p>JoJo's Bizarre Adventure and its characters belong to Hirohiko Araki / Shueisha. The sprites, animations and sounds come from fan-made MUGEN characters; each character's creator is listed with it in the Characters tab. They are kept apart from this program's source code: the app reads them from the asset library on this computer.</p>
+    <p>Not affiliated with or endorsed by anyone above. Personal use.</p>
+    <div id="authors" class="authors"></div>
+  </section>
+</main>
+<dialog id="ask"><form method="dialog"><label id="askLabel">Name</label><input id="askInput" maxlength="40"><menu><button value="cancel">Cancel</button><button id="askOk" value="ok" class="primary">Save</button></menu></form></dialog>
+<script type="module" src="manager.js"></script>
+</body>
+</html>
